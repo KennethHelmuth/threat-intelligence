@@ -1,0 +1,58 @@
+title: DNS Query to Chihi Domains
+id: 17736317-228e-4568-afdf-09c4798bafa6
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Chihi.
+date: 2026-12-01
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - ad fraud
+    - adservice
+    - android tv
+    - chihi
+    - malware.chihi
+    - pay-per-install
+    - proxy sdk
+    - residential proxy
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'tcp.sysnov.cc'
+        - 'tcp.foxdor.cc'
+        - 'admin.ioappstore.cc'
+        - 'adwien.com'
+        - '361bestmovie.com'
+        - 'xfile.kkoper.cc'
+        - 'xfile.f3tcp.cc'
+        - 'tir.halfmoon.cc'
+        - 'sdk.fhopqw.com'
+        - 'sa1.svnmo.cc'
+        - 'sa1.psnapp.org'
+        - 's92.p1xqc.cc'
+        - 'r1.fmt-stream.com'
+        - 'pv1.ta0over.cc'
+        - 'pi.sklib.fo'
+        - 'o.fecebbbk.xyz'
+        - 'node.fhopqw.com'
+        - 'm5p.fivira.cc'
+        - 'lb.nice-protect.com'
+        - 'la.moonhub.work'
+        - 'la.firehub.link'
+        - 'io.android.hxstore.tv'
+        - 'dox.halfmoon.cc'
+        - 'b9xf.techsp.cc'
+        - 'as.moonhub.work'
+        - 'apps.hifimovies.cc'
+        - 'api.y2btop.cc'
+        - 'api.xelhub.cc'
+        - 'api.xcclub.cc'
+        - 'api.virexo.cc'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium

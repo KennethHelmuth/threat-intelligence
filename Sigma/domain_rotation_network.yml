@@ -1,0 +1,57 @@
+title: Network Connection to Domain Rotation Infrastructure
+id: 7b0b14b4-05b6-4ce5-9eea-79487a602dc2
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Domain Rotation.
+date: 2026-12-01
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - domain rotation
+    - limestone networks
+    - malware.domain_rotation
+    - phishing
+    - subscription scams
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'zartfactory.art'
+        - 'yartvisionary.art'
+        - 'yartdream.art'
+        - 'xartfocus.art'
+        - 'viralebooste.site'
+        - 'vartpoint.art'
+        - 'vanrhyn.org'
+        - 'uopenpathway.org'
+        - 'trafficnewflow.site'
+        - 'traffeicbooste.site'
+        - 'speakupthisisgreatt.org'
+        - 'smartnewbuyhub.shop'
+        - 'sfgglobalharbor.org'
+        - 'sdartworld.art'
+        - 'salesspower.site'
+        - 'salesegrowthe.site'
+        - 'quickcartdeal.shop'
+        - 'qsartsqstudio.art'
+        - 'pixelnewcanvas.art'
+        - 'novaandpalette.art'
+        - 'nichegrowthe.online'
+        - 'newswiftgarden.com'
+        - 'nesvermedia.com'
+        - 'leadfocus.online'
+        - 'fastservicehub.online'
+        - 'fasteshop.site'
+        - 'fartcloud.art'
+        - 'digitalepromo.site'
+        - 'dartline.art'
+        - 'crseativemind.art'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

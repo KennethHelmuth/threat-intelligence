@@ -1,0 +1,36 @@
+title: Network Connection to Water Systems Infrastructure
+id: c9d52db8-306d-4032-b441-f3df2d564ff8
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Water Systems.
+date: 2026-12-01
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - critical infrastructure
+    - cyberav3ngers
+    - ics
+    - malware.water_systems
+    - plc
+    - scada
+    - storm-0784
+    - water systems
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationIp|contains:
+        - '5.252.179.25'
+        - '194.5.212.153'
+        - '193.187.148.113'
+        - '185.82.73.161'
+        - '175.110.121.41'
+        - '175.110.121.108'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

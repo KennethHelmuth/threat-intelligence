@@ -1,0 +1,30 @@
+title: Network Connection to Strix Infrastructure
+id: 1e5f1068-70d5-4172-9575-70a6e9649d29
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Strix.
+date: 2026-12-01
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - ai agents
+    - autonomous pentesting
+    - cairn
+    - card theft
+    - malware.strix
+    - strix
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationIp|contains:
+        - '45.32.187.213'
+        - '108.61.198.194'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

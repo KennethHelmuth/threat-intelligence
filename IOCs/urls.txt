@@ -85587,3 +85587,559 @@ http://123.188.81.99:47798/bin.sh	URLhaus	2026-11-29	status=offline threat=malwa
 http://115.57.229.55:45077/i	URLhaus	2026-11-29	status=online threat=malware_download
 http://182.127.29.127:47886/bin.sh	URLhaus	2026-11-29	status=online threat=malware_download
 http://46.158.119.131:50329/i	URLhaus	2026-11-29	status=offline threat=malware_download
+http://mrcrubsaf.fun/api	ThreatFox	2026-12-01	family=win.lumma | confidence=100% threat=botnet_cc
+http://77.239.124.117:48180/spider.aarch64	ThreatFox	2026-12-01	family=elf.mirai | confidence=100% threat=payload_delivery
+http://77.239.124.117:48180/spider.armv6l	ThreatFox	2026-12-01	family=elf.mirai | confidence=100% threat=payload_delivery
+http://77.239.124.117:48180/spider.armv7l	ThreatFox	2026-12-01	family=elf.mirai | confidence=100% threat=payload_delivery
+http://77.239.124.117:48180/spider.mips	ThreatFox	2026-12-01	family=elf.mirai | confidence=100% threat=payload_delivery
+http://77.239.124.117:48180/spider.mipsel	ThreatFox	2026-12-01	family=elf.mirai | confidence=100% threat=payload_delivery
+http://77.239.124.117:48180/spider.powerpc	ThreatFox	2026-12-01	family=elf.mirai | confidence=100% threat=payload_delivery
+http://77.239.124.117:48180/spider.x86	ThreatFox	2026-12-01	family=elf.mirai | confidence=100% threat=payload_delivery
+http://77.239.124.117:48180/spider.x86_64	ThreatFox	2026-12-01	family=elf.mirai | confidence=100% threat=payload_delivery
+http://182.113.204.116:38784/i	ThreatFox	2026-12-01	family=elf.mirai | confidence=75% threat=payload_delivery
+http://218.72.25.25:58475/Mozi.m	ThreatFox	2026-12-01	family=elf.mozi | confidence=75% threat=payload_delivery
+http://123.4.198.159:45658/i	ThreatFox	2026-12-01	family=elf.mozi | confidence=75% threat=payload_delivery
+http://60.209.229.45:53237/i	ThreatFox	2026-12-01	family=elf.mirai | confidence=75% threat=payload_delivery
+http://cg066893.tw1.ru/L1nc0In.php	ThreatFox	2026-12-01	family=win.dcrat | confidence=100% threat=botnet_cc
+https://nepalfilmcampus.com/	ThreatFox	2026-12-01	family=unknown | confidence=90% threat=payload_delivery
+http://31.77.116.92/	ThreatFox	2026-12-01	family=win.stadia | confidence=100% threat=botnet_cc
+http://2.26.150.166/	ThreatFox	2026-12-01	family=win.stadia | confidence=100% threat=botnet_cc
+http://13.143.132.220/	ThreatFox	2026-12-01	family=win.stadia | confidence=100% threat=botnet_cc
+http://194.35.226.140/	ThreatFox	2026-12-01	family=win.stadia | confidence=100% threat=botnet_cc
+http://2.26.124.104/	ThreatFox	2026-12-01	family=win.stadia | confidence=100% threat=botnet_cc
+http://2.26.225.255/	ThreatFox	2026-12-01	family=win.stadia | confidence=100% threat=botnet_cc
+http://193.148.57.111/	ThreatFox	2026-12-01	family=win.stadia | confidence=100% threat=botnet_cc
+http://91.92.43.45/	ThreatFox	2026-12-01	family=win.stadia | confidence=100% threat=botnet_cc
+http://93.152.213.215/	ThreatFox	2026-12-01	family=win.stadia | confidence=100% threat=botnet_cc
+http://193.148.57.28/	ThreatFox	2026-12-01	family=win.stadia | confidence=100% threat=botnet_cc
+http://85.137.252.254/	ThreatFox	2026-12-01	family=win.stadia | confidence=100% threat=botnet_cc
+http://85.137.253.144/	ThreatFox	2026-12-01	family=win.stadia | confidence=100% threat=botnet_cc
+https://quranfuture.com/	ThreatFox	2026-12-01	family=unknown | confidence=90% threat=payload_delivery
+https://noduki.com/gate	ThreatFox	2026-12-01	family=unknown | confidence=100% threat=botnet_cc
+http://103.116.52.140/loader.sh	ThreatFox	2026-12-01	family=elf.mirai | confidence=100% threat=payload_delivery
+http://103.116.52.140/mips	ThreatFox	2026-12-01	family=elf.mirai | confidence=100% threat=payload_delivery
+http://103.116.52.140/arm7	ThreatFox	2026-12-01	family=elf.mirai | confidence=100% threat=payload_delivery
+http://103.116.52.140/mpsl	ThreatFox	2026-12-01	family=elf.mirai | confidence=100% threat=payload_delivery
+http://103.116.52.140/arm6	ThreatFox	2026-12-01	family=elf.mirai | confidence=100% threat=payload_delivery
+http://103.116.52.140/arm5	ThreatFox	2026-12-01	family=elf.mirai | confidence=100% threat=payload_delivery
+http://103.116.52.140/aarch64	ThreatFox	2026-12-01	family=elf.mirai | confidence=100% threat=payload_delivery
+http://103.116.52.140/x86	ThreatFox	2026-12-01	family=elf.mirai | confidence=100% threat=payload_delivery
+http://103.116.52.140/x86_64	ThreatFox	2026-12-01	family=elf.mirai | confidence=100% threat=payload_delivery
+http://5.149.253.211/curl.sh	ThreatFox	2026-12-01	family=elf.mirai | confidence=100% threat=payload_delivery
+http://172.104.251.76/atomic.x86	ThreatFox	2026-12-01	family=unknown | confidence=100% threat=payload_delivery
+http://45.198.224.130/syn/f5_arm	ThreatFox	2026-12-01	family=unknown | confidence=100% threat=payload_delivery
+https://plugin-tool.pro/	ThreatFox	2026-12-01	family=unknown_stealer | confidence=85% threat=payload_delivery
+https://plugin-tool.pro/aiplug/xz8uics9bksl	ThreatFox	2026-12-01	family=unknown_stealer | confidence=85% threat=payload_delivery
+https://plugin-tool.pro/aiplug/xjq68gw6	ThreatFox	2026-12-01	family=unknown_stealer | confidence=85% threat=payload_delivery
+https://plugin-tool.pro/aiplug/fcakdkh6	ThreatFox	2026-12-01	family=unknown_stealer | confidence=85% threat=payload_delivery
+https://thisisafalsepositive.st/shard/prefireMc	ThreatFox	2026-12-01	family=unknown_stealer | confidence=75% threat=botnet_cc
+https://github.com/PondKomodoGallery/flmlplst/releases/download/1/Valorant-Loader.zip	URLhaus	2026-12-01	status=online threat=malware_download
+https://github.com/Watereuworkshop/Valorant-Hack-External/releases/download/1/Valorant-Loader.zip	URLhaus	2026-12-01	status=online threat=malware_download
+https://github.com/SilverMaintenance/Valorant-External-Cheat/releases/download/1/Valorant-Loader.zip	URLhaus	2026-12-01	status=online threat=malware_download
+https://github.com/updateemissarymodify/ugiumbnv/releases/download/1/Valorant-Loader.zip	URLhaus	2026-12-01	status=online threat=malware_download
+https://github.com/Plankaomarvel/Valorant-Hack-Undetected/releases/download/1/Valorant-Loader.zip	URLhaus	2026-12-01	status=online threat=malware_download
+http://42.55.59.219:49947/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://60.22.160.38:44448/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://42.7.195.161:47042/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://221.0.215.153:52490/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://221.0.215.153:52490/i	URLhaus	2026-12-01	status=online threat=malware_download
+http://42.227.110.163:40501/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://42.85.194.227:41093/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://182.116.123.136:41324/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://122.241.11.62:54905/i	URLhaus	2026-12-01	status=online threat=malware_download
+http://202.72.232.191:59843/i	URLhaus	2026-12-01	status=online threat=malware_download
+http://202.72.232.191:59843/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://36.69.65.143:52265/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://122.241.11.62:54905/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://182.126.245.91:58100/i	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/Xelapte/RobRunner/refs/heads/main/ZeathCheats_V2_Fixed.rar	URLhaus	2026-12-01	status=online threat=malware_download
+http://113.53.69.164:50993/i	URLhaus	2026-12-01	status=online threat=malware_download
+http://182.123.192.122:60803/i	URLhaus	2026-12-01	status=online threat=malware_download
+http://182.116.123.136:41324/i	URLhaus	2026-12-01	status=online threat=malware_download
+http://103.140.87.105:57715/i	URLhaus	2026-12-01	status=online threat=malware_download
+http://36.69.65.143:52265/i	URLhaus	2026-12-01	status=online threat=malware_download
+http://42.7.195.161:47042/i	URLhaus	2026-12-01	status=online threat=malware_download
+https://github.com/Screwpenozzle66/adobe-photoshop-2026/releases/download/v1.0.0/Photoshop.rar	URLhaus	2026-12-01	status=online threat=malware_download
+https://github.com/Screwpenozzle66/robrun-cheat/releases/download/v1.0.0/ROB.RUN.rar	URLhaus	2026-12-01	status=online threat=malware_download
+https://github.com/Screwpenozzle66/PUBG-Cheat/releases/download/v1.0.0/PUBG.Cheat.rar	URLhaus	2026-12-01	status=online threat=malware_download
+http://36.69.65.143:52265/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://202.72.232.191:59843/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://182.116.123.136:41324/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://120.84.213.71:34039/i	URLhaus	2026-12-01	status=online threat=malware_download
+http://42.228.233.143:39813/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://59.97.250.192:43523/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://154.242.28.85:43794/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://42.55.59.219:49947/i	URLhaus	2026-12-01	status=online threat=malware_download
+http://116.140.12.235:56289/bin/e6efd8bd3bf0fae2_moratorium_0.96.2.9_INSTALL.exe	URLhaus	2026-12-01	status=online threat=malware_download
+http://120.28.200.35:51816/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://116.140.12.235:56289/ri/la.bot.arm	URLhaus	2026-12-01	status=online threat=malware_download
+http://154.242.28.85:43794/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://115.49.131.55:35867/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://123.188.119.38:45329/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://42.7.195.161:47042/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://116.140.12.235:56289/ri/la.bot.arm5	URLhaus	2026-12-01	status=online threat=malware_download
+http://42.228.233.143:39813/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://120.28.200.35:51816/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://87.68.236.27:53673/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://123.188.119.38:45329/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://123.188.119.38:45329/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://87.68.236.27:53673/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://154.242.28.85:43794/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://59.97.250.192:43523/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://115.49.131.55:35867/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://42.228.233.143:39813/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://87.68.236.27:53673/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://120.28.200.35:51816/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://122.241.11.62:54905/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://161.35.14.225/c2	URLhaus	2026-12-01	status=offline threat=malware_download
+http://42.6.56.154:47798/i	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/DThiwanka/Android_Temp_cal/refs/heads/master/app/src/androidTest/java/com/example/myapplication/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/ByteSynergyLabs/ByteSynergyLabs.github.io/refs/heads/main/lib/bootstrap/css/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/i228808/cnet/refs/heads/main/out/clang-release/src/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/IT20126292/ITP-Project-2021-All-Documents-/refs/heads/main/ITP%20Project%202021%20%28All%20Documents%29/Chater%20Document/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/DThiwanka/LoginRegBtn/refs/heads/master/app/src/androidTest/java/com/example/test2/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/DThiwanka/Tute-cal/refs/heads/master/IT20129576/app/src/androidTest/java/com/example/it20129576/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/DThiwanka/Eclipse-Workspace/refs/heads/main/src/com/vogella/eclipse/ide/first/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://dogedrop.fun/pe/d50ec17b9da23b6bf54f395209070ef1.js	URLhaus	2026-12-01	status=online threat=malware_download
+https://dogedrop.fun/gooll/gooll.html	URLhaus	2026-12-01	status=online threat=malware_download
+https://dogedrop.fun/pe/0cb19f768eb8cd92.js	URLhaus	2026-12-01	status=online threat=malware_download
+https://dogedrop.fun/pe/d7e1006d30c0d1acc2e8a7853860d055.js	URLhaus	2026-12-01	status=online threat=malware_download
+https://dogedrop.fun/pe/8b53567b1cd17d6582a27d8ce4c212ff.js	URLhaus	2026-12-01	status=online threat=malware_download
+https://dogedrop.fun/pe/c6b18407988e513453a4932fe379b07a.js	URLhaus	2026-12-01	status=online threat=malware_download
+http://45.207.157.28/qkuys.sh	URLhaus	2026-12-01	status=offline threat=malware_download
+http://60.22.160.38:44448/i	URLhaus	2026-12-01	status=online threat=malware_download
+http://115.49.131.55:35867/i	URLhaus	2026-12-01	status=online threat=malware_download
+https://sajrtjcd.xyz/gooll/gooll.html	URLhaus	2026-12-01	status=online threat=malware_download
+http://171.213.148.117:53473/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/DThiwanka/Services-Android/refs/heads/master/app/src/androidTest/java/com/example/playerservices/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+http://59.97.250.192:43523/i	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/SalmanNawaz921/Data_Structures_Algroithms/refs/heads/master/Doubly-Linked-List/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+http://120.28.200.35:51816/i	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/Bhanu-9618/Clothify-Store-POS-System/refs/heads/main/src/main/java/model/dto/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/DThiwanka/FireBase-OTP-Android/refs/heads/master/app/src/androidTest/java/com/example/firebaselogin/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+http://115.49.131.55:35867/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/CODECUBE-001/codecube-open-source/refs/heads/master/cdn_modules/bootstrap%405.1.3/css/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/Olamidipupo-favour/musix/refs/heads/main/musix/assets/bootstrap/css/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/DThiwanka/CourseCrud-DesktopApp/refs/heads/main/bin/com/coursemanagement/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/amilashanaka/AXI_IP/refs/heads/main/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/amilashanaka/Ardunio_Display/refs/heads/main/WaveShare/2_4%20inch/LCD_2inch4/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/Bhanu-9618/Shop-Management-System-Thogakade/refs/heads/main/src/main/java/controller/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/amilashanaka/Ardunio_button_int/refs/heads/main/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/DThiwanka/ImgHandling/refs/heads/master/app/src/androidTest/java/com/example/aug_16/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/i228808/DoctorConsultation/refs/heads/master/src/main/java/com/proj/Bean/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/Olamidipupo-favour/pharmb/refs/heads/main/android/app/src/main/kotlin/com/example/pharmb/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/i228808/SCD_LAB_SESSIONAL/refs/heads/master/Cafe_Management_System/api-gateway/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/IT20126292/MAD_Activities_2021/refs/heads/master/app/src/androidTest/java/com/example/tempreture_cal/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+http://219.157.56.29:38379/i	URLhaus	2026-12-01	status=online threat=malware_download
+http://182.117.76.129:36663/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://161.35.14.225/c2/egx147	URLhaus	2026-12-01	status=offline threat=malware_download
+https://unostroagesdeel.cc/files/oleg.exe	URLhaus	2026-12-01	status=offline threat=malware_download
+http://221.15.78.211:42841/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://116.140.12.235:56289/check3.sh	URLhaus	2026-12-01	status=offline threat=malware_download
+http://163.142.94.18:47456/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://123.190.231.77:33189/Mozi.m	URLhaus	2026-12-01	status=offline threat=malware_download
+http://182.127.160.194:56992/Mozi.m	URLhaus	2026-12-01	status=offline threat=malware_download
+http://60.209.229.45:53237/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://120.84.212.114:56881/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://115.57.244.103:46495/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://123.12.231.182:54180/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://58.255.43.26:56944/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://123.190.231.77:33189/i	URLhaus	2026-12-01	status=online threat=malware_download
+http://42.234.100.177:40607/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://60.209.229.45:53237/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://42.177.183.71:41334/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://27.44.144.147:44234/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://117.207.113.32:34767/bin.sh	URLhaus	2026-12-01	status=offline threat=malware_download
+http://116.140.12.235:56289/lilin	URLhaus	2026-12-01	status=online threat=malware_download
+http://58.98.230.152:50741/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://196.189.104.106:19847/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://116.140.12.235:56289/c.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://222.140.196.205:55485/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://103.116.52.140/arm	URLhaus	2026-12-01	status=online threat=malware_download
+http://218.16.164.249:52879/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://156.146.24.251:59449/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://27.44.144.147:44234/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://116.140.12.235:56289/k	URLhaus	2026-12-01	status=online threat=malware_download
+http://123.190.231.77:33189/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://116.140.12.235:56289/gpon	URLhaus	2026-12-01	status=online threat=malware_download
+http://222.140.196.205:55485/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://58.255.40.166:44839/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://42.177.183.71:41334/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://39.72.83.91:49621/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://183.35.50.37:32772/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://113.230.92.254:33570/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://39.76.214.20:56777/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://113.230.92.254:33570/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://116.140.12.235:56289/d.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://116.140.12.235:56289/2.exe	URLhaus	2026-12-01	status=online threat=malware_download
+http://113.229.80.206:35893/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://115.57.244.103:46495/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://123.4.198.159:45658/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://42.56.13.125:50809/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://221.15.78.211:42841/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://221.15.78.211:42841/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://116.140.12.235:56289/multi	URLhaus	2026-12-01	status=online threat=malware_download
+http://60.3.133.135:37129/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://116.140.12.235:56289/dlink	URLhaus	2026-12-01	status=online threat=malware_download
+http://196.189.104.106:19847/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://156.146.24.251:59449/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://123.12.231.182:54180/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://27.44.144.147:44234/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://117.207.113.32:34767/Mozi.m	URLhaus	2026-12-01	status=offline threat=malware_download
+http://218.16.164.249:52879/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://196.189.104.106:19847/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://123.188.119.38:45329/i	URLhaus	2026-12-01	status=online threat=malware_download
+http://124.29.224.111:41706/Mozi.m	URLhaus	2026-12-01	status=offline threat=malware_download
+http://100.76.56.185:389/lvn3/eU	URLhaus	2026-12-01	status=offline threat=malware_download
+http://110.42.252.20:6463/linux	URLhaus	2026-12-01	status=online threat=malware_download
+https://firo.to/firo-windows.zip	URLhaus	2026-12-01	status=online threat=malware_download
+https://swapshome.com/e.php?k=2a3858c498dfd6eefdc5499459514582&n=ProvisionAgent.exe	URLhaus	2026-12-01	status=offline threat=malware_download
+https://swapshome.com/k7zq2m.php?k=2a3858c498dfd6eefdc5499459514582	URLhaus	2026-12-01	status=online threat=malware_download
+https://sear-metall.de/payload.exe	URLhaus	2026-12-01	status=online threat=malware_download
+https://tlschssl22read.cc/cdn/sync/traffic?r=fa93	URLhaus	2026-12-01	status=offline threat=malware_download
+http://59.97.250.192:43523/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://42.228.233.143:39813/i	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/amilashanaka/bs5_start/refs/heads/main/assets/css/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+http://116.139.221.126:32959/i	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/Bhanu-9618/Vortexpay-Backend/refs/heads/main/api-gateway/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/DThiwanka/SLIIT-PAF-Project-BillManagement/refs/heads/main/PaymentService/target/m2e-wtp/web-resources/META-INF/maven/com.BillService/BillService/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/mayur-keswani/cli-based-resume/refs/heads/main/sections/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/i228808/oxide/refs/heads/master/oxide-framework-core/src/auth/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/i228808/alpenmesh-edge-worker/refs/heads/master/src/bin/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/amilashanaka/Ardunio_3V-Trinket/refs/heads/main/Debounce/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+http://154.242.28.85:43794/i	URLhaus	2026-12-01	status=online threat=malware_download
+http://87.68.236.27:53673/i	URLhaus	2026-12-01	status=online threat=malware_download
+http://115.57.244.103:46495/i	URLhaus	2026-12-01	status=online threat=malware_download
+http://42.177.183.71:41334/i	URLhaus	2026-12-01	status=online threat=malware_download
+http://59.96.138.173:47920/bin.sh	URLhaus	2026-12-01	status=offline threat=malware_download
+https://raw.githubusercontent.com/amilashanaka/PYNQZ1-Dual_channel_Adc/refs/heads/main/ADC.gen/sources_1/bd/adcv3/ip/adcv3_Decim2_0_0/drivers/Decim2_v1_0/data/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/Bhanu-9618/Gym-Management_System-Backend/refs/heads/main/src/main/java/edu/icet/ecom/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/mayur-keswani/google-keep-clone/refs/heads/main/src/component/UI/Backdrop/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/Isaiaarasan/HEX_training_November-/refs/heads/main/Assignments/Day%202%20Assignments/LMS%20Assignment/com/lms/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/Bhanu-9618/Enterprise-support-desk-backend/refs/heads/dev/src/main/java/com/nipun/supportdesk/model/dto/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/Bhanu-9618/Enterprise-Book-Borrowing-System-Backend/refs/heads/main/src/main/java/edu/icet/ecom/model/dto/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/Bhanu-9618/Javafx-shop-layered-system/refs/heads/main/src/main/java/repository/ItemRepository/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/amilashanaka/Fast-Reset/refs/heads/main/Fast%20Reset/Program/Sample/Arduino-master/Arduino-master/BD7411/examples/BD7411/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/Bhanu-9618/E-Commerce-System-Backend/refs/heads/main/src/main/java/edu/icet/ecom/controller/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/Bhanu-9618/Online-Food-Ordering-System-Backend/refs/heads/main/src/main/java/edu/icet/ecom/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/Bhanu-9618/Customer-Management-System-Backend/refs/heads/main/src/main/java/edu/icet/model/entity/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+http://113.229.80.206:35893/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://113.230.92.254:33570/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://42.56.13.125:50809/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://42.56.13.125:50809/i	URLhaus	2026-12-01	status=online threat=malware_download
+http://222.140.196.205:55485/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://123.4.198.159:45658/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://117.207.113.32:34767/.i	URLhaus	2026-12-01	status=offline threat=malware_download
+http://182.127.160.194:56992/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://183.35.50.37:32772/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://39.72.83.91:49621/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://156.146.24.251:59449/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://218.16.164.249:52879/i	URLhaus	2026-12-01	status=online threat=malware_download
+http://115.57.244.103:46495/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://42.238.238.93:49045/i	URLhaus	2026-12-01	status=offline threat=malware_download
+http://183.35.50.37:32772/i	URLhaus	2026-12-01	status=online threat=malware_download
+http://218.16.164.249:52879/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://42.238.238.93:49045/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://123.190.231.77:33189/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://221.15.78.211:42841/i	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/Bhanu-9618/Shop-Management-System/refs/heads/main/thogakade_shop_management_system_2/src/main/java/controller/CustomerController/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/CODECUBE-001/CodeCube.com/refs/heads/main/img/activex%20-%20Javascript%20how%20to%20append%20data%20to%20a%20file%20-%20Stack%20Overflow_files/container_data/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+http://125.41.94.224:37080/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://42.177.183.71:41334/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+https://github.com/umbra0688/steam-deck-artwork-manager/releases/download/v4.1.9/Steam.Deck.Artwork.Manager.4.1.9.zip	URLhaus	2026-12-01	status=online threat=malware_download
+https://github.com/umbra0688/steam-deck-artwork-manager/releases/download/v1.0.6/Steam.Deck.Artwork.Manager.1.0.6.zip	URLhaus	2026-12-01	status=online threat=malware_download
+https://github.com/umbra0688/steam-deck-artwork-manager/releases/download/v2.2.3/Steam.Deck.Artwork.Manager.2.2.3.zip	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/umbra0688/steam-deck-artwork-manager/refs/heads/main/Steam-Deck-Artwork-Manager.zip	URLhaus	2026-12-01	status=online threat=malware_download
+https://github.com/umbra0688/steam-deck-artwork-manager/releases/download/v3.1.0/Steam.Deck.Artwork.Manager.3.1.0.zip	URLhaus	2026-12-01	status=online threat=malware_download
+http://123.12.231.182:54180/i	URLhaus	2026-12-01	status=online threat=malware_download
+http://123.12.231.182:54180/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://27.44.144.147:44234/i	URLhaus	2026-12-01	status=online threat=malware_download
+http://113.229.80.206:35893/i	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/Dev0518-eng/bee-swarm-macro-windows/refs/heads/main/Bee-Swarm-Simulator-Macro-for-Windows.zip	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/xeno646/windows-game-shader-injector/refs/heads/main/Windows-Game-Shader-Injector.zip	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/Orixnova0688/terraria-mod-loader-windows/refs/heads/main/Terraria-Mod-Loader.zip	URLhaus	2026-12-01	status=online threat=malware_download
+http://183.35.50.37:32772/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://42.56.13.125:50809/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/ammar3040/portfolioWithNode/refs/heads/main/views/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/Bhanu-9618/ChefAI-Planner-Backend/refs/heads/main/DTOs/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/mohamedmadyan56/Nike-Shoes-App-Front-End-Project/refs/heads/main/Shoes-App/Images/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/Olamidipupo-favour/polygloto/refs/heads/main/IMAGES/ADMISSION/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+http://110.34.29.8:34324/bin.sh	URLhaus	2026-12-01	status=offline threat=malware_download
+http://39.76.214.20:56777/i	URLhaus	2026-12-01	status=online threat=malware_download
+http://58.98.230.152:50741/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://39.76.214.20:56777/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://60.209.229.45:53237/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://42.234.100.177:40607/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://60.3.133.135:37129/i	URLhaus	2026-12-01	status=online threat=malware_download
+http://60.3.133.135:37129/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://222.140.196.205:55485/i	URLhaus	2026-12-01	status=online threat=malware_download
+http://182.127.160.194:56992/i	URLhaus	2026-12-01	status=offline threat=malware_download
+http://196.189.104.106:19847/i	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/yasitharashmika/Warehouse-Management-System/refs/heads/main/src/java/Utill/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/iftykhar/php_ccp/refs/heads/main/m2/app/class/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/gavingunapala/employee-tech-balance/refs/heads/main/src/components/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/Bhanu-9618/Virtual-Doctor-Assistant-System/refs/heads/main/img/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/ashimsarkar1512/G3-Architects-website/refs/heads/main/images/icons/public/fonts/fa-solid-600.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/Bhanu-9618/MOS-Burger/refs/heads/main/img/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/SalmanNawaz921/xCafe/refs/heads/main/src/assets/image/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/ashimsarkar1512/developer-portfolio/refs/heads/main/images/icons/public/fonts/fa-solid-600.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/Pasan-pramu/algorithms-in-java/refs/heads/main/src/Searching/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+http://113.229.80.206:35893/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://156.146.24.251:59449/i	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/mahmoudtamer0/php-dashboard/refs/heads/main/assets/css/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+http://117.207.113.32:34767/i	URLhaus	2026-12-01	status=offline threat=malware_download
+http://123.4.198.159:45658/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://113.230.92.254:33570/i	URLhaus	2026-12-01	status=online threat=malware_download
+http://39.72.83.91:49621/i	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/SalmanNawaz921/Escape_The_Maze/refs/heads/main/Escape_The_Maze/obj/Debug/TempPE/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/mohamedmadyan56/nodeProject/refs/heads/main/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/Pasan-pramu/ML_Projects/refs/heads/main/Diabetes%20Prediction/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/Pasan-pramu/Movie-Management-System/refs/heads/master/out/production/MovieBookingSystem/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/kamalafidele/waste-management/refs/heads/master/Client/out/production/Client/Desktop/Components/District/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/mohamedmadyan56/XMLHTTPREQUEST-AJAX-/refs/heads/master/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/hammad-521/creative-sydney/refs/heads/main/audios/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/SalmanNawaz921/CODSOFT/refs/heads/master/Number%20Guessing%20Game%20%28Task1%29/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/shehryar11w/Chess-GUI/refs/heads/main/Chess-GUI-main/assets/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/Saifur43/Flutter_Test/refs/heads/master/bapex_phonebook/android/app/src/main/kotlin/com/example/firebase_test/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/Allisecret/textpert/refs/heads/main/assets/css/public/fonts/fa-solid-600.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/mohamedmadyan56/fawry-task-/refs/heads/main/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/SalmanNawaz921/Restaurant_Management_System/refs/heads/main/Restaurant_Mangement_System/bin/Debug/Assets/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/SalmanNawaz921/Teacher-Evaluation-Assistant/refs/heads/main/DBMIDProject-2022-CS-138/packages/System.Text.Json.8.0.2/analyzers/dotnet/roslyn3.11/cs/cs/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/mamee13/The-Oracle-Forge-IO-officer/refs/heads/master/kb/architecture/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/basitsaiyed/CRM-Backend/refs/heads/main/internal/graphql/files/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/basitsaiyed/FileShare/refs/heads/main/auth/Oauth/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/Pasan-pramu/ds-with-python/refs/heads/main/notes%20and%20materials/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/SalmanNawaz921/Web-Dev/refs/heads/master/Alarm%20Clock/assets/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/induwara-wk/WildSphere/refs/heads/main/Induwara/assests/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/Pasan-pramu/Car-Rental-System/refs/heads/master/src/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/iftykhar/dictator-portfolio/refs/heads/main/images/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/mohamedmadyan56/mohamedmadyan56/refs/heads/main/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-01	status=online threat=malware_download
+http://39.72.83.91:49621/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://171.213.148.117:53473/i	URLhaus	2026-12-01	status=online threat=malware_download
+http://125.41.94.224:37080/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://123.14.221.120:47161/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://182.121.235.7:42289/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://183.12.171.61:37895/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://115.52.199.203:35734/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://182.121.227.27:42790/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://182.119.185.28:37391/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://58.98.230.152:50741/	URLhaus	2026-12-01	status=online threat=malware_download
+http://182.126.127.60:44485/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://163.142.86.100:50864/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://182.124.29.199:35614/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://116.140.12.235:56289/8.exe	URLhaus	2026-12-01	status=online threat=malware_download
+http://125.118.91.32:54664/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://115.63.53.166:48373/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://115.52.199.203:35734/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://120.84.213.46:32947/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://120.84.212.237:50750/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://182.117.76.129:36663/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://42.4.116.180:44513/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://196.189.35.172:33029/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://27.37.231.239:49761/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://182.119.162.210:57231/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://45.90.81.17:51703/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://115.52.199.203:35734/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://115.63.53.166:48373/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://115.63.53.166:48373/i	URLhaus	2026-12-01	status=online threat=malware_download
+http://196.189.35.172:33029/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://45.90.81.17:51703/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://39.76.214.20:56777/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+https://voxuv.com/ynw.mp3	URLhaus	2026-12-01	status=offline threat=malware_download
+https://raw.githubusercontent.com/Joeylinguo/windows-pdf-editor/refs/heads/main/Windows-PDF-Editor--Page-Organizer.zip	URLhaus	2026-12-01	status=online threat=malware_download
+http://115.49.27.206:44339/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://115.48.147.131:54905/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://115.55.252.168:45131/Mozi.m	URLhaus	2026-12-01	status=offline threat=malware_download
+http://115.230.90.61:35178/Mozi.m	URLhaus	2026-12-01	status=offline threat=malware_download
+http://42.234.100.177:40607/	URLhaus	2026-12-01	status=online threat=malware_download
+http://115.50.29.25:42479/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://113.236.81.211:49262/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://116.140.12.235:56289/7.exe	URLhaus	2026-12-01	status=online threat=malware_download
+http://116.140.12.235:56289/1.exe	URLhaus	2026-12-01	status=online threat=malware_download
+http://116.140.12.235:56289/49.elf	URLhaus	2026-12-01	status=online threat=malware_download
+http://105.224.59.247:41005/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://115.57.212.59:56082/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://112.239.99.159:42847/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://105.224.59.247:41005/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://103.190.23.91:41279/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://113.236.107.249:42804/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://115.56.167.220:39709/Mozi.m	URLhaus	2026-12-01	status=offline threat=malware_download
+http://115.49.196.135:49444/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://115.55.188.123:38930/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://112.239.122.84:49070/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://60.3.133.135:37129/bin.sh	URLhaus	2026-12-01	status=offline threat=malware_download
+http://113.236.107.249:42804/.i	URLhaus	2026-12-01	status=offline threat=malware_download
+http://105.224.59.247:41005/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://193.31.201.20:44519/i	URLhaus	2026-12-01	status=online threat=malware_download
+http://115.52.199.203:35734/i	URLhaus	2026-12-01	status=online threat=malware_download
+http://196.251.107.48/m2/d1umaMkpnuQVzSKF.exe	URLhaus	2026-12-01	status=online threat=malware_download
+https://floating-ark.com/whalefall-2026-bdrip-7%F0%9D%9F%B80%F0%9D%9A%99-torrent/	URLhaus	2026-12-01	status=offline threat=malware_download
+http://196.251.107.48/m2/9Aa5suYtJj5CQywQ.exe	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/GhostPirateBob/upscalemp3_v2-v3.7.zip/refs/heads/main/upscalemp3_v2-v3.7.zip	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/zickieloox/cursor-token-manager-master/refs/heads/main/img/cursor_manager_token_v1.9.zip	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/zickieloox/cursor-token-manager-master/refs/heads/main/src/styles/cursor_token_manager_1.0-beta.1.zip	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/zickieloox/cursor-token-manager-master/refs/heads/main/src/token-cursor-manager-v2.3.zip	URLhaus	2026-12-01	status=online threat=malware_download
+http://196.189.35.172:33029/i	URLhaus	2026-12-01	status=online threat=malware_download
+http://115.63.53.166:48373/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://196.189.35.172:33029/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://27.37.100.69:48152/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+https://kmeslo.com/KsxmmKiN5N0j/sqr-viewertr1	URLhaus	2026-12-01	status=online threat=malware_download
+http://27.215.120.18:40862/Mozi.m	URLhaus	2026-12-01	status=offline threat=malware_download
+http://196.190.229.115:50239/Mozi.m	URLhaus	2026-12-01	status=offline threat=malware_download
+http://210.208.111.220:33507/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+https://gta6pcedition.com/GTA6.jar	URLhaus	2026-12-01	status=offline threat=malware_download
+http://123.13.54.35:44527/Mozi.m	URLhaus	2026-12-01	status=offline threat=malware_download
+http://123.13.54.35:44527/bin.sh	URLhaus	2026-12-01	status=offline threat=malware_download
+http://195.64.233.167:54633/Mozi.m	URLhaus	2026-12-01	status=offline threat=malware_download
+http://210.208.110.221:58576/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://27.44.147.68:40964/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+https://onimle.com/b03f2267-bcc3-5374-a99b-a1537a7341f5/timer1	URLhaus	2026-12-01	status=offline threat=malware_download
+https://fastpkg64.cc/nf5s08pxce.rar	URLhaus	2026-12-01	status=offline threat=malware_download
+http://210.208.104.156:47986/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://60.211.102.189:43895/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://179.49.213.85:33616/Mozi.m	URLhaus	2026-12-01	status=offline threat=malware_download
+http://124.94.245.39:50535/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://36.69.65.138:50366/Mozi.m	URLhaus	2026-12-01	status=offline threat=malware_download
+http://187.45.95.254:40181/Mozi.m	URLhaus	2026-12-01	status=offline threat=malware_download
+http://116.140.12.235:56289/deploy_softwaretech.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://27.37.228.103:38849/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://222.141.103.67:51891/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+https://suyson.com/XSekAKD322445k2i/default	URLhaus	2026-12-01	status=online threat=malware_download
+http://27.203.114.100:33857/Mozi.m	URLhaus	2026-12-01	status=offline threat=malware_download
+http://196.251.107.48/m2/t44Ud1SteRPIFiFv.exe	URLhaus	2026-12-01	status=online threat=malware_download
+http://123.10.69.116:54367/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://58.255.41.167:45721/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://42.58.45.222:45433/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://222.136.20.17:36364/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://115.52.45.204:33122/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://42.224.80.151:45812/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://42.228.220.93:33773/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://117.190.134.253:46133/Mozi.m	URLhaus	2026-12-01	status=offline threat=malware_download
+http://36.35.77.49:52065/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://58.241.58.209:33443/Mozi.m	URLhaus	2026-12-01	status=offline threat=malware_download
+http://114.198.242.174:47151/Mozi.m	URLhaus	2026-12-01	status=offline threat=malware_download
+http://114.198.242.174:47151/bin.sh	URLhaus	2026-12-01	status=offline threat=malware_download
+http://201.159.91.2:51087/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://113.229.118.229:46054/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://221.0.208.3:48835/Mozi.m	URLhaus	2026-12-01	status=offline threat=malware_download
+http://204.116.34.34:42705/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://188.191.73.227:35307/Mozi.m	URLhaus	2026-12-01	status=offline threat=malware_download
+http://210.208.111.100:38748/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://210.208.111.26:34425/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://27.44.145.109:50677/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://210.208.110.147:42785/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://204.116.34.34:42705/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://27.44.146.98:60936/Mozi.m	URLhaus	2026-12-01	status=offline threat=malware_download
+http://219.156.40.215:33875/Mozi.m	URLhaus	2026-12-01	status=offline threat=malware_download
+http://210.208.110.20:49588/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://42.6.52.142:50873/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://115.55.252.168:45131/	URLhaus	2026-12-01	status=offline threat=malware_download
+http://222.141.103.67:51891/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://194.54.161.214:43452/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://42.227.149.100:58611/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://113.236.81.211:49262/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://210.208.111.26:34425/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://27.44.147.68:40964/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://45.90.81.2:51934/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://222.136.20.17:36364/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://210.208.111.74:51346/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://221.14.15.189:37607/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://60.211.102.189:43895/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://222.142.192.153:39653/Mozi.m	URLhaus	2026-12-01	status=offline threat=malware_download
+http://222.139.69.38:39217/Mozi.m	URLhaus	2026-12-01	status=offline threat=malware_download
+http://95.133.160.228/xmrig-amd64	URLhaus	2026-12-01	status=offline threat=malware_download
+https://fastpkg64.cc/59r61y	URLhaus	2026-12-01	status=offline threat=malware_download
+http://120.84.212.92:38129/bin.sh	URLhaus	2026-12-01	status=offline threat=malware_download
+http://219.157.177.83:38777/Mozi.m	URLhaus	2026-12-01	status=offline threat=malware_download
+http://105.224.59.247:41005/i	URLhaus	2026-12-01	status=online threat=malware_download
+http://95.133.160.228/install_router.sh	URLhaus	2026-12-01	status=offline threat=malware_download
+http://27.219.63.50:34912/Mozi.m	URLhaus	2026-12-01	status=offline threat=malware_download
+http://36.89.252.178:60325/bin.sh	URLhaus	2026-12-01	status=offline threat=malware_download
+http://196.251.107.48/m3/controller.exe	URLhaus	2026-12-01	status=online threat=malware_download
+http://175.146.229.203:43200/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://113.229.118.229:46054/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://42.227.153.116:54687/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://115.230.90.61:35178/	URLhaus	2026-12-01	status=offline threat=malware_download
+http://182.124.150.117:44313/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://116.140.12.235:56289/check.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://27.8.182.113:59479/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://220.198.115.97:46106/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://116.140.12.235:56289/w.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://61.53.122.128:58400/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://39.82.142.67:34438/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://115.52.45.204:33122/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://125.161.252.48:50920/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://117.190.134.253:46133/bin.sh	URLhaus	2026-12-01	status=offline threat=malware_download
+http://5.153.189.162:38041/Mozi.m	URLhaus	2026-12-01	status=offline threat=malware_download
+http://220.198.115.97:46106/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://120.84.212.92:38129/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://125.44.60.133:45260/Mozi.m	URLhaus	2026-12-01	status=offline threat=malware_download
+http://182.122.252.104:54526/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+https://extera-plugins-updater.club/api/v1/check	URLhaus	2026-12-01	status=offline threat=malware_download
+http://42.226.69.184:42358/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://222.142.245.78:36126/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+http://42.5.15.127:57288/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://124.94.245.39:50535/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://196.190.11.194:45224/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://222.142.245.78:36126/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+https://gta6pcedition.com/abe.exe	URLhaus	2026-12-01	status=offline threat=malware_download
+https://extera-plugins-updater.club/api/v1/blob	URLhaus	2026-12-01	status=offline threat=malware_download
+http://199.102.218.24:8321/x	URLhaus	2026-12-01	status=online threat=malware_download
+https://mt5-1.oss-cn-hongkong.aliyuncs.com/MetaTrader%205.zip	URLhaus	2026-12-01	status=online threat=malware_download
+https://dd.kiptip.icu/DvnX.zip	URLhaus	2026-12-01	status=online threat=malware_download
+http://175.107.205.196:39364/Mozi.a	URLhaus	2026-12-01	status=offline threat=malware_download
+http://77.216.138.230:18090/bzminer	URLhaus	2026-12-01	status=online threat=malware_download
+http://103.94.142.201:54112/Mozi.m	URLhaus	2026-12-01	status=offline threat=malware_download
+http://114.47.185.198:58260/bin.sh	URLhaus	2026-12-01	status=offline threat=malware_download
+http://103.249.199.3:52835/Mozi.m	URLhaus	2026-12-01	status=offline threat=malware_download
+http://196.251.107.48/m2/C8Y6X2xIvHur43qw.exe	URLhaus	2026-12-01	status=online threat=malware_download
+http://www.biyesheji123.com/3.txt	URLhaus	2026-12-01	status=offline threat=malware_download
+http://115.207.64.199:43099/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://139.59.105.251/wei	URLhaus	2026-12-01	status=online threat=malware_download
+http://124.6.169.54:45925/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+https://plugin-tool.pro/aiplug/v7wiqb7s3ip	URLhaus	2026-12-01	status=offline threat=malware_download
+http://222.141.103.67:51891/	URLhaus	2026-12-01	status=online threat=malware_download
+http://115.226.93.152:48821/bin.sh	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/GhostPirateBob/upscalemp3_v2-v3.7.zip/main/00-original/clib.og.txt	URLhaus	2026-12-01	status=online threat=malware_download
+http://164.163.25.176:54739/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+http://108.165.95.35/armv5l	URLhaus	2026-12-01	status=online threat=malware_download
+http://175.44.149.74:57033/Mozi.m	URLhaus	2026-12-01	status=online threat=malware_download
+https://merra.grihemiaziarirubiav.com/YLLugvygh_Ivy7WWeWFJmg6v7u7bZHOCB	URLhaus	2026-12-01	status=offline threat=malware_download
+http://45.90.81.17:51703/	URLhaus	2026-12-01	status=online threat=malware_download
+http://202.61.157.157/xmrig	URLhaus	2026-12-01	status=offline threat=malware_download
+https://stella.grihemiaziarirubiav.com/YLLugvygh_Ivy7WWeWFJmg6v7u7bZHOCB	URLhaus	2026-12-01	status=offline threat=malware_download
+http://163.245.195.179:8787/whoami	URLhaus	2026-12-01	status=offline threat=malware_download
+https://www.dropbox.com/scl/fi/37xqqfdjbylc962d9sxzj/Glacier.zip?rlkey=csoza5kn0unbo84og416q1q2j&st=lop2qk19&dl=1	URLhaus	2026-12-01	status=offline threat=malware_download
+https://raw.githubusercontent.com/zickieloox/cursor-token-manager-master/main/src/token-cursor-manager-v2.3/compiler.exe	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/elymatos/tensorflow/refs/heads/master/public/fonts/fa-solid-400.woff2	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/zickieloox/cursor-token-manager-master/main/src/token-cursor-manager-v2.3/dynasm.txt	URLhaus	2026-12-01	status=online threat=malware_download
+https://raw.githubusercontent.com/GhostPirateBob/upscalemp3_v2-v3.7.zip/main/00-original/clib.lua.txt	URLhaus	2026-12-01	status=online threat=malware_download
+https://drive.usercontent.google.com/download?id=18nzux-ucqbNj4X3wPDx4yR4b3QYHMNIF&export=download&confirm=t&uuid=1d6b9090-d428-42dd-b9ba-98d45dc76971	URLhaus	2026-12-01	status=offline threat=malware_download
+http://58.255.43.26:56944/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://42.4.116.180:44513/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://113.236.81.211:49262/.i	URLhaus	2026-12-01	status=online threat=malware_download
+http://196.190.69.149:58674/.i	URLhaus	2026-12-01	status=offline threat=malware_download
+http://45.32.187.213:8091	OTX	2026-12-01	family=strix | pulse='AI Agents Compromised Payment Processors: 737,793 Cards Breached' pulse_id=6b0ea7f6340569cd6aa7a3f1
+http://45.32.187.213:4455	OTX	2026-12-01	family=strix | pulse='AI Agents Compromised Payment Processors: 737,793 Cards Breached' pulse_id=6b0ea7f6340569cd6aa7a3f1
+http://108.61.198.194:8891	OTX	2026-12-01	family=strix | pulse='AI Agents Compromised Payment Processors: 737,793 Cards Breached' pulse_id=6b0ea7f6340569cd6aa7a3f1
+http://108.61.198.194:8087	OTX	2026-12-01	family=strix | pulse='AI Agents Compromised Payment Processors: 737,793 Cards Breached' pulse_id=6b0ea7f6340569cd6aa7a3f1
+http://xfile.kkoper.cc/apk/bright_YTX/1312bdd9-09e2-4bc4-b247-7d3fe96ae0e9	OTX	2026-12-01	family=Chihi | pulse='Chihi: Long Live the Installer' pulse_id=6b0e1e86901c99082bafdc2d
+http://xfile.f3tcp.cc/apk/bright_YTX/bright_YTX_v1.apk	OTX	2026-12-01	family=Chihi | pulse='Chihi: Long Live the Installer' pulse_id=6b0e1e86901c99082bafdc2d
+http://szjlearn.com:443	OTX	2026-12-01	family=Chihi | pulse='Chihi: Long Live the Installer' pulse_id=6b0e1e86901c99082bafdc2d
+http://r1.fmt-stream.com:443	OTX	2026-12-01	family=Chihi | pulse='Chihi: Long Live the Installer' pulse_id=6b0e1e86901c99082bafdc2d
+http://nip.sinaydove.com:80	OTX	2026-12-01	family=Chihi | pulse='Chihi: Long Live the Installer' pulse_id=6b0e1e86901c99082bafdc2d
+http://nebulafield.com:443	OTX	2026-12-01	family=Chihi | pulse='Chihi: Long Live the Installer' pulse_id=6b0e1e86901c99082bafdc2d
+http://lb.nice-protect.com:5002	OTX	2026-12-01	family=Chihi | pulse='Chihi: Long Live the Installer' pulse_id=6b0e1e86901c99082bafdc2d
+http://join.gnd.run/device	OTX	2026-12-01	family=Chihi | pulse='Chihi: Long Live the Installer' pulse_id=6b0e1e86901c99082bafdc2d
+http://ip.gnd.run:20480	OTX	2026-12-01	family=Chihi | pulse='Chihi: Long Live the Installer' pulse_id=6b0e1e86901c99082bafdc2d
+http://honestriver.com:443	OTX	2026-12-01	family=Chihi | pulse='Chihi: Long Live the Installer' pulse_id=6b0e1e86901c99082bafdc2d
+http://fy9o.hover92.cc:16000	OTX	2026-12-01	family=Chihi | pulse='Chihi: Long Live the Installer' pulse_id=6b0e1e86901c99082bafdc2d
+http://fy9o.hover92.cc/signin	OTX	2026-12-01	family=Chihi | pulse='Chihi: Long Live the Installer' pulse_id=6b0e1e86901c99082bafdc2d
+http://bcyewo.com:443	OTX	2026-12-01	family=Chihi | pulse='Chihi: Long Live the Installer' pulse_id=6b0e1e86901c99082bafdc2d
+http://bcqewo.com:443	OTX	2026-12-01	family=Chihi | pulse='Chihi: Long Live the Installer' pulse_id=6b0e1e86901c99082bafdc2d
+http://api.virexo.cc:16000	OTX	2026-12-01	family=Chihi | pulse='Chihi: Long Live the Installer' pulse_id=6b0e1e86901c99082bafdc2d
+http://api.hover92.cc:16000	OTX	2026-12-01	family=Chihi | pulse='Chihi: Long Live the Installer' pulse_id=6b0e1e86901c99082bafdc2d
+http://api.eviceh.cc:16000	OTX	2026-12-01	family=Chihi | pulse='Chihi: Long Live the Installer' pulse_id=6b0e1e86901c99082bafdc2d
+http://api.brivan.cc:16000	OTX	2026-12-01	family=Chihi | pulse='Chihi: Long Live the Installer' pulse_id=6b0e1e86901c99082bafdc2d
+http://api.alghas.cc:4900	OTX	2026-12-01	family=Chihi | pulse='Chihi: Long Live the Installer' pulse_id=6b0e1e86901c99082bafdc2d
+http://api.alghas.cc:16000	OTX	2026-12-01	family=Chihi | pulse='Chihi: Long Live the Installer' pulse_id=6b0e1e86901c99082bafdc2d
