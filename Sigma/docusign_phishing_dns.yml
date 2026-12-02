@@ -1,0 +1,34 @@
+title: DNS Query to Docusign Phishing Domains
+id: 7a410142-5a7b-4be0-9d36-5abb31abedf3
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Docusign Phishing.
+date: 2026-12-02
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - cloudflare impersonation
+    - docusign phishing
+    - ecard campaign
+    - malware.docusign_phishing
+    - screenconnect
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'yornixa.cfd'
+        - 'vyxnaro.vu'
+        - 'tavor.sbs'
+        - 'sorviro.vu'
+        - 'roundcube.cfd'
+        - 'paperlessinvitations.vu'
+        - 'invitefordinnerparty.vu'
+        - 'haxen.sbs'
+        - 'brivano.vu'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium

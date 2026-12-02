@@ -1,0 +1,27 @@
+title: DNS Query to Apk.Tgtoxic Domains
+id: fdc2e694-f6b4-48bc-bb00-f99c810aad7f
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Apk.Tgtoxic.
+date: 2026-12-02
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - Android
+    - PrivaraUnmask
+    - TgToxic
+    - malware.apk.tgtoxic
+    - unregistered
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'ctrl.a4e77140e7.info'
+        - 'ctrl.cffcad8e6e.edu'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium

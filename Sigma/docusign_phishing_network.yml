@@ -1,0 +1,36 @@
+title: Network Connection to Docusign Phishing Infrastructure
+id: 8231092c-a5cc-44bd-b541-4a0ca23bcde4
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Docusign Phishing.
+date: 2026-12-02
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - cloudflare impersonation
+    - docusign phishing
+    - ecard campaign
+    - malware.docusign_phishing
+    - screenconnect
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'yornixa.cfd'
+        - 'vyxnaro.vu'
+        - 'tavor.sbs'
+        - 'sorviro.vu'
+        - 'roundcube.cfd'
+        - 'paperlessinvitations.vu'
+        - 'invitefordinnerparty.vu'
+        - 'haxen.sbs'
+        - 'brivano.vu'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

@@ -1,0 +1,29 @@
+title: Network Connection to Apk.Tgtoxic Infrastructure
+id: 7914cd4b-7f19-481e-be42-9de55a2f8d3e
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Apk.Tgtoxic.
+date: 2026-12-02
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - Android
+    - PrivaraUnmask
+    - TgToxic
+    - malware.apk.tgtoxic
+    - unregistered
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'ctrl.a4e77140e7.info'
+        - 'ctrl.cffcad8e6e.edu'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium
