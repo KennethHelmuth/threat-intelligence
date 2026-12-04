@@ -1,0 +1,33 @@
+title: DNS Query to Rtkaudioservice Domains
+id: 3e79c967-a960-4aea-99b5-5bfb9ded7fe7
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Rtkaudioservice.
+date: 2026-12-04
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - blockchain
+    - bnb smart chain
+    - clickfix
+    - cross-platform
+    - etherhiding
+    - infostealer
+    - malware.rtkaudioservice
+    - polygon
+    - rtkaudioservice
+    - smart contracts
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'kgrw6yu5.ceomutual.com.mx'
+        - 'dwvttcfp.nowfromhome.com'
+        - 'build.ultranetqwm.cc'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium

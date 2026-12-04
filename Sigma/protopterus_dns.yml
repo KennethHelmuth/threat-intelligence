@@ -1,0 +1,30 @@
+title: DNS Query to Protopterus Domains
+id: fa6ccaa1-894a-4d12-a4eb-8c62e8c1f27d
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Protopterus.
+date: 2026-12-04
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - audio recording
+    - azerbaijan
+    - civil society targeting
+    - custom windows malware
+    - keystroke logging
+    - malware.protopterus
+    - protopterus
+    - social engineering
+    - surveillance
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'm.needtowatchthelist.com'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium

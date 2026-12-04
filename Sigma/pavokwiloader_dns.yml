@@ -1,0 +1,42 @@
+title: DNS Query to Pavokwiloader Domains
+id: 78616a31-a834-4852-8f5b-edd9b291fe4f
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Pavokwiloader.
+date: 2026-12-04
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - app-bound-encryption
+    - browser-stealer
+    - credential-theft
+    - cryptocurrency-wallets
+    - evasion-techniques
+    - hidden-desktop
+    - hvnc
+    - malware.pavokwiloader
+    - pavokwiloader
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'thu-iphone-07.cfd'
+        - 'salobakodasofne.com'
+        - 'meynonewluslowtop.com'
+        - 'meloafgagagbmsd.com'
+        - 'lenaogfkalgklagl.com'
+        - 'ksgksgagsadgwesgoasdgbpkm.com'
+        - 'hegweagfvwqga.com'
+        - 'haladgfwdgagasfa.com'
+        - 'fgsdgeasbhjasg.com'
+        - 'diftepetlixpa.org'
+        - 'belmenloradingonew.com'
+        - 'belmenloradingo.com'
+        - 'ajdbsgjlgbdfgsdlfkbskldf.com'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium

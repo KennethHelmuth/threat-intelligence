@@ -1,0 +1,44 @@
+title: Network Connection to Photocache Infrastructure
+id: beb7c52a-d55f-4262-ac6e-f4544cb228d3
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Photocache.
+date: 2026-12-04
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - clickfix
+    - gaming lure
+    - gta vi
+    - malware.photocache
+    - moggyday hub
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'zmodrelay.com'
+        - 'pctrainershub.com'
+        - 'pctrainerhub.com'
+        - 'moggydaytrainer.com'
+        - 'horizon.rs'
+        - 'gta6cloudplay.com'
+        - 'gta6cloud.nexus'
+        - 'flinttrainers.com'
+        - 'dordola.com'
+        - 'cyberleakgta6.net'
+        - 'cyberleakgta6.com'
+        - 'asgamehub.com'
+        DestinationIp|contains:
+        - '45.142.143.218'
+        - '213.193.244.49'
+        - '213.193.244.42'
+        - '213.193.244.19'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

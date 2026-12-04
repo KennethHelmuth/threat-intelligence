@@ -1,0 +1,33 @@
+title: Network Connection to Device Code Phishing Infrastructure
+id: 3a26725b-798d-4f7e-81df-294017b59cf7
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Device Code Phishing.
+date: 2026-12-04
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - device code phishing
+    - entra id
+    - graphspy
+    - m365 compromise
+    - malware.device_code_phishing
+    - primary refresh token
+    - residential proxy
+    - roadtools
+    - rogue device registration
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationIp|contains:
+        - '181.214.147.42'
+        - '146.103.38.149'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

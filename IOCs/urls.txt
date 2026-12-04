@@ -86655,3 +86655,709 @@ http://103.116.52.140:8080/arm7	URLhaus	2026-12-02	status=online threat=malware_
 http://103.116.52.140:8080/arm6	URLhaus	2026-12-02	status=online threat=malware_download
 http://103.116.52.140:8080/arm	URLhaus	2026-12-02	status=online threat=malware_download
 http://95.137.223.12:40603/bin.sh	URLhaus	2026-12-02	status=online threat=malware_download
+http://209.54.101.167/httpswww.shuioi.ac.ukcoursesbusiness-and-managementmsc-international-business-managementfull-time2029	ThreatFox	2026-12-03	family=win.remcos | confidence=75% threat=payload_delivery
+http://172.245.209.249/httpswww.shuili.ac.ukcoursesbusiness-and-managementmsc-international-business-managementfull-time2090	ThreatFox	2026-12-03	family=win.remcos | confidence=75% threat=payload_delivery
+https://whispragency.com/cnokulg/nlcayps/knarics/SNAKEKMK.ps1	ThreatFox	2026-12-03	family=win.vipkeylogger | confidence=75% threat=payload_delivery
+https://nissanhochiminh.com/	ThreatFox	2026-12-03	family=unknown | confidence=90% threat=payload_delivery
+https://ipv6.lishu.lol:1984	ThreatFox	2026-12-03	family=unknown_stealer | confidence=100% threat=botnet_cc
+http://217.145.72.116/qtm.x86_32	ThreatFox	2026-12-03	family=elf.mirai | confidence=90% threat=payload_delivery
+http://217.145.72.116/qtm.ppc	ThreatFox	2026-12-03	family=elf.mirai | confidence=90% threat=payload_delivery
+http://217.145.72.116/qtm.x86	ThreatFox	2026-12-03	family=elf.mirai | confidence=90% threat=payload_delivery
+http://217.145.72.116/main_arm6	ThreatFox	2026-12-03	family=elf.mirai | confidence=90% threat=payload_delivery
+http://217.145.72.116/main_arm	ThreatFox	2026-12-03	family=elf.mirai | confidence=90% threat=payload_delivery
+http://217.145.72.116/main_sh4	ThreatFox	2026-12-03	family=elf.mirai | confidence=90% threat=payload_delivery
+http://217.145.72.116/qtm.arm	ThreatFox	2026-12-03	family=elf.mirai | confidence=90% threat=payload_delivery
+http://217.145.72.116/main_ppc	ThreatFox	2026-12-03	family=elf.mirai | confidence=90% threat=payload_delivery
+http://217.145.72.116/main_arm5	ThreatFox	2026-12-03	family=elf.mirai | confidence=90% threat=payload_delivery
+http://217.145.72.116/qtm.sh4	ThreatFox	2026-12-03	family=elf.mirai | confidence=90% threat=payload_delivery
+http://217.145.72.116/main_x86	ThreatFox	2026-12-03	family=elf.mirai | confidence=90% threat=payload_delivery
+http://217.145.72.116/qtm.arm5	ThreatFox	2026-12-03	family=elf.mirai | confidence=90% threat=payload_delivery
+http://217.145.72.116/qtm.arm6	ThreatFox	2026-12-03	family=elf.mirai | confidence=90% threat=payload_delivery
+http://217.145.72.116/qtm.arm4	ThreatFox	2026-12-03	family=elf.mirai | confidence=90% threat=payload_delivery
+https://github.com/goats6767/promin4/raw/refs/heads/main/WinsEscape.exe	ThreatFox	2026-12-03	family=unknown_stealer | confidence=85% threat=payload_delivery
+https://cartastrap-api.lexigloraimnz.workers.dev	ThreatFox	2026-12-03	family=unknown_stealer | confidence=90% threat=botnet_cc
+http://175.100.42.26:8080/dist/myc2-agent-linux-sh4	ThreatFox	2026-12-03	family=unknown_rat | confidence=90% threat=payload_delivery
+https://www.gglchrome.com.cn/ChromeSetup-bz64.32.zip	ThreatFox	2026-12-03	family=unknown_stealer | confidence=90% threat=payload_delivery
+https://chromesex64.oss-cn-hongkong.aliyuncs.com/ChromeSetup-cn64.32.zip	ThreatFox	2026-12-03	family=unknown_stealer | confidence=90% threat=payload_delivery
+https://v2rabhrpc.oss-ap-southeast-1.aliyuncs.com/ChromeSetup-zz64.32.zip	ThreatFox	2026-12-03	family=unknown_stealer | confidence=90% threat=payload_delivery
+https://ffs-downloads.pages.dev/RegistryWindow.exe	ThreatFox	2026-12-03	family=unknown_stealer | confidence=90% threat=payload_delivery
+https://ffs-downloads.pages.dev/Explorer.exe	ThreatFox	2026-12-03	family=win.xmrig | confidence=90% threat=payload_delivery
+https://ffs-downloads.pages.dev/cartastrap.exe	ThreatFox	2026-12-03	family=unknown_stealer | confidence=90% threat=payload_delivery
+https://ffs-downloads.pages.dev/cartastrap2.exe	ThreatFox	2026-12-03	family=unknown_stealer | confidence=90% threat=payload_delivery
+https://gitlab.com/milkywayss/fivem-external-cheat-61696/-/raw/main/Loader.exe	ThreatFox	2026-12-03	family=win.lumma | confidence=95% threat=payload_delivery
+http://109.238.86.134/1.exe	ThreatFox	2026-12-03	family=win.hijackloader | confidence=95% threat=payload_delivery
+https://github.com/Helios228/g/releases/download/s/s.exe	ThreatFox	2026-12-03	family=win.redline_stealer | confidence=95% threat=payload_delivery
+https://raw.githubusercontent.com/Helios228/54-/main/5639600014.exe	ThreatFox	2026-12-03	family=win.redline_stealer | confidence=95% threat=payload_delivery
+https://github.com/halilgok200-web/Injector-Bypass/releases/download/builded/Extreme.Injector.v5.exe	ThreatFox	2026-12-03	family=win.venom | confidence=95% threat=payload_delivery
+https://au-cdn.action1.com/builtin/00000000-0000-0000-0000-000000000000_0000000000000_builtin/file.dat	ThreatFox	2026-12-03	family=win.amadey | confidence=90% threat=botnet_cc
+https://eu-cdn.action1.com/builtin/00000000-0000-0000-0000-000000000000_0000000000000_builtin/file.dat	ThreatFox	2026-12-03	family=win.amadey | confidence=90% threat=botnet_cc
+https://us-cdn.action1.com/builtin/00000000-0000-0000-0000-000000000000_0000000000000_builtin/file.dat	ThreatFox	2026-12-03	family=win.amadey | confidence=90% threat=botnet_cc
+http://102.220.160.22/MSI_MPG_with_markers.jpg	ThreatFox	2026-12-03	family=win.remcos | confidence=90% threat=botnet_cc
+http://94.156.152.236/issfolder/iisru23.jpg	ThreatFox	2026-12-03	family=win.xworm | confidence=90% threat=botnet_cc
+https://royal-wood-3c0d.julianosilvasantospiresrosa.workers.dev/jfbyn	ThreatFox	2026-12-03	family=win.xworm | confidence=90% threat=botnet_cc
+https://hgftuhfugefrkypkpadj.supabase.co/storage/v1/object/public/two/2/general-XWormRawFile.exe	ThreatFox	2026-12-03	family=win.xworm | confidence=90% threat=botnet_cc
+https://www.viabogados.com/contenido/27MSI_MPG_with_markers.jpg	ThreatFox	2026-12-03	family=win.xworm | confidence=90% threat=botnet_cc
+https://www.bagsrad.com/contentcgbnv/utyhrgtbdfcontrnvectrnmyjupilehgibvrthddbrun/contentual.exe	ThreatFox	2026-12-03	family=win.asyncrat | confidence=90% threat=botnet_cc
+https://pixeldrain.com/api/filesystem/HBwLcveq	ThreatFox	2026-12-03	family=win.asyncrat | confidence=90% threat=botnet_cc
+http://sandiegopartybusrentals.com/gate	ThreatFox	2026-12-03	family=osx.macsync | confidence=100% threat=botnet_cc
+http://117.72.112.223:8084/?a=m64&h=117.72.112.223&t=ws_&p=8084	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+http://182.16.98.88:2333/?a=d64&h=182.16.98.88&t=ws_&p=2333	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+http://182.16.98.88:2333/?a=m64&h=182.16.98.88&t=ws_&p=2333	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+http://45.135.118.214:2095/?a=d64&h=45.135.118.214&t=ws_&p=2095	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+http://45.135.118.214:2095/?a=m64&h=45.135.118.214&t=ws_&p=2095	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+http://60.205.138.103:9001/?a=d64&h=60.205.138.103&t=tcp_&p=9001	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+http://60.205.138.103:9001/?a=m64&h=60.205.138.103&t=tcp_&p=9001	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+http://129.204.57.13:8443/?a=d64&h=129.204.57.13&t=tcp_&p=8443	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+http://129.204.57.13:8443/?a=m64&h=129.204.57.13&t=tcp_&p=8443	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+http://119.42.148.189:8081/?a=d64&h=119.42.148.189&t=ws_&p=8081	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+http://119.42.148.189:8081/?a=m64&h=119.42.148.189&t=ws_&p=8081	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+http://119.42.148.186:8081/?a=d64&h=119.42.148.186&t=ws_&p=8081	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+http://119.42.148.186:8081/?a=m64&h=119.42.148.186&t=ws_&p=8081	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+http://182.16.98.88:8081/?a=d64&h=182.16.98.88&t=ws_&p=8081	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+http://182.16.98.88:8081/?a=m64&h=182.16.98.88&t=ws_&p=8081	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+http://119.42.148.187:8081/?a=d64&h=119.42.148.187&t=ws_&p=8081	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+http://119.42.148.187:8081/?a=m64&h=119.42.148.187&t=ws_&p=8081	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+http://103.75.190.47:7788/?a=d64&h=103.75.190.47&t=tcp_&p=7788	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+http://103.75.190.47:7788/?a=m64&h=103.75.190.47&t=tcp_&p=7788	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+http://103.75.190.47:49152/?a=d64&h=103.75.190.47&t=tcp_&p=49152	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+http://103.75.190.47:49152/?a=m64&h=103.75.190.47&t=tcp_&p=49152	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+http://182.16.98.83:8081/?a=d64&h=182.16.98.83&t=tcp_&p=8081	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+http://182.16.98.83:8081/?a=m64&h=182.16.98.83&t=tcp_&p=8081	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+http://182.16.98.82:8081/?a=d64&h=182.16.98.82&t=tcp_&p=8081	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+http://182.16.98.82:8081/?a=m64&h=182.16.98.82&t=tcp_&p=8081	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+http://182.16.98.82:2333/?a=d64&h=182.16.98.82&t=ws_&p=2333	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+http://182.16.98.82:2333/?a=m64&h=182.16.98.82&t=ws_&p=2333	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+http://1.14.181.139:8084/?a=d64&h=1.14.181.139&t=ws_&p=8084	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+http://1.14.181.139:8084/?a=m64&h=1.14.181.139&t=ws_&p=8084	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+http://182.16.98.84:8081/?a=d64&h=182.16.98.84&t=ws_&p=8081	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+http://182.16.98.84:8081/?a=m64&h=182.16.98.84&t=ws_&p=8081	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+http://182.16.98.84:2333/?a=d64&h=182.16.98.84&t=tcp_&p=2333	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+http://182.16.98.84:2333/?a=m64&h=182.16.98.84&t=tcp_&p=2333	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+http://182.16.98.91:2333/?a=d64&h=182.16.98.91&t=ws_&p=2333	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+http://182.16.98.91:2333/?a=m64&h=182.16.98.91&t=ws_&p=2333	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+http://182.16.98.91:8081/?a=d64&h=182.16.98.91&t=tcp_&p=8081	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+http://182.16.98.91:8081/?a=m64&h=182.16.98.91&t=tcp_&p=8081	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+http://182.16.98.94:2333/?a=d64&h=182.16.98.94&t=ws_&p=2333	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+http://182.16.98.94:2333/?a=m64&h=182.16.98.94&t=ws_&p=2333	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+http://117.72.112.223:8084/?a=d64&h=117.72.112.223&t=ws_&p=8084	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+https://pub-9156483da38d45109355f96a7ae12cc1.r2.dev/bootstrap.txt	ThreatFox	2026-12-03	family=unknown_loader | confidence=100% threat=botnet_cc
+http://103.164.200.170:7080/x.sh	ThreatFox	2026-12-03	family=elf.mirai | confidence=100% threat=payload_delivery
+http://elwqelwqele.duckdns.org/mipsel	ThreatFox	2026-12-03	family=elf.mirai | confidence=100% threat=payload_delivery
+http://elwqelwqele.duckdns.org/aarch64	ThreatFox	2026-12-03	family=elf.mirai | confidence=100% threat=payload_delivery
+http://elwqelwqele.duckdns.org/x86_64	ThreatFox	2026-12-03	family=elf.mirai | confidence=100% threat=payload_delivery
+http://43.254.30.204/k.php?a=x86_64,2063V033FUUI49KLH	ThreatFox	2026-12-03	family=elf.mirai | confidence=100% threat=payload_delivery
+http://45.198.224.130/syn/f5_mipsel	ThreatFox	2026-12-03	family=elf.mirai | confidence=100% threat=payload_delivery
+http://217.145.72.116:80/main_mips	ThreatFox	2026-12-03	family=elf.mirai | confidence=100% threat=payload_delivery
+http://217.145.72.116:80/main_arm7	ThreatFox	2026-12-03	family=elf.mirai | confidence=100% threat=payload_delivery
+http://217.145.72.116:80/main_x86_64	ThreatFox	2026-12-03	family=elf.mirai | confidence=100% threat=payload_delivery
+https://raw.githubusercontent.com/luiobhdffse/luiobhdffse.github.io/refs/heads/main/tests/Latest_1.5.zip	ThreatFox	2026-12-03	family=unknown_loader | confidence=100% threat=payload_delivery
+https://raw.githubusercontent.com/botmandi/botmandi.github.io/refs/heads/main/arrhythmia/Application_v1.7.zip	ThreatFox	2026-12-03	family=unknown_loader | confidence=100% threat=payload_delivery
+https://raw.githubusercontent.com/hamzasiddiqui20/HiFi/refs/heads/main/STACK/SAFETY_WOME_v1.1.zip	ThreatFox	2026-12-03	family=unknown_loader | confidence=100% threat=payload_delivery
+https://raw.githubusercontent.com/Kurvaan/kurvaan.github.io/refs/heads/main/tests/Latest_1.5.zip	ThreatFox	2026-12-03	family=unknown_loader | confidence=100% threat=payload_delivery
+https://raw.githubusercontent.com/Maliks001/maliks001.github.io/refs/heads/main/assets/ui/App-v2.6.zip	ThreatFox	2026-12-03	family=unknown_loader | confidence=100% threat=payload_delivery
+https://raw.githubusercontent.com/Faria-Mehzabin/faria-mehzabin.github.io/refs/heads/main/hemipterous/Application-1.0-beta.2.zip	ThreatFox	2026-12-03	family=unknown_loader | confidence=100% threat=payload_delivery
+https://raw.githubusercontent.com/fernandojvmarques/house-control/refs/heads/main/styles/Software_leucoid.zip	ThreatFox	2026-12-03	family=unknown_loader | confidence=100% threat=payload_delivery
+https://raw.githubusercontent.com/algobytesolutions/SiteFend/refs/heads/main/analyzer/migrations/Channels_Crypto_Telegram_Best_v2.7.zip	ThreatFox	2026-12-03	family=unknown_loader | confidence=100% threat=payload_delivery
+https://raw.githubusercontent.com/Mazzolone/mazzolone.github.io/refs/heads/main/Lakota/v2.3-alpha.1.zip	ThreatFox	2026-12-03	family=unknown_loader | confidence=100% threat=payload_delivery
+https://raw.githubusercontent.com/Eighteenthpodocarpaceae846/eighteenthpodocarpaceae846.github.io/refs/heads/main/nonconcern/v3.1.zip	ThreatFox	2026-12-03	family=unknown_loader | confidence=100% threat=payload_delivery
+https://raw.githubusercontent.com/Clayuremir/clayuremir.github.io/refs/heads/main/src/lib/validation/Latest_v2.0.zip	ThreatFox	2026-12-03	family=unknown_loader | confidence=100% threat=payload_delivery
+https://raw.githubusercontent.com/Khush153/khush153.github.io/refs/heads/main/Thiobacillus/Dist_3.3-alpha.2.zip	ThreatFox	2026-12-03	family=unknown_loader | confidence=100% threat=payload_delivery
+https://raw.githubusercontent.com/Kamal266me/kamal266me.github.io/refs/heads/main/public/v1.6.zip	ThreatFox	2026-12-03	family=unknown_loader | confidence=100% threat=payload_delivery
+https://raw.githubusercontent.com/Mazzolone/html-disasm/refs/heads/master/backend/alerts/migrations/fullstack_prueba_tecnica_octapus_1.5.zip	ThreatFox	2026-12-03	family=unknown_loader | confidence=100% threat=payload_delivery
+https://raw.githubusercontent.com/meetpandav2006/meetpandav2006.github.io/refs/heads/main/docs/2.6.zip	ThreatFox	2026-12-03	family=unknown_loader | confidence=100% threat=payload_delivery
+https://raw.githubusercontent.com/Decathlongongorist126/decathlongongorist126.github.io/refs/heads/main/assets/3.3.zip	ThreatFox	2026-12-03	family=unknown_loader | confidence=100% threat=payload_delivery
+https://raw.githubusercontent.com/Bokismoki123/bokismoki123.github.io/refs/heads/main/assets/v2.8.zip	ThreatFox	2026-12-03	family=unknown_loader | confidence=100% threat=payload_delivery
+https://raw.githubusercontent.com/sanadalbadry/sanadalbadry.github.io/refs/heads/main/hyperacidaminuria/2.0.zip	ThreatFox	2026-12-03	family=unknown_loader | confidence=100% threat=payload_delivery
+https://raw.githubusercontent.com/nirjalneupane762/nirjalneupane762.github.io/refs/heads/main/docs/app/Release-3.5.zip	ThreatFox	2026-12-03	family=unknown_loader | confidence=100% threat=payload_delivery
+https://raw.githubusercontent.com/HypeNature/hypenature.github.io/refs/heads/main/tint/v3.0-beta.2.zip	ThreatFox	2026-12-03	family=unknown_loader | confidence=100% threat=payload_delivery
+https://raw.githubusercontent.com/EVILSON19/weisgnosis-agents/refs/heads/main/tests/chat-recovery-cursor-v2.6-alpha.3.zip	ThreatFox	2026-12-03	family=unknown_loader | confidence=100% threat=payload_delivery
+https://raw.githubusercontent.com/nnaulia/condor/refs/heads/main/meconophagist/portal_governance_dao_Effie.zip	ThreatFox	2026-12-03	family=unknown_loader | confidence=100% threat=payload_delivery
+https://raw.githubusercontent.com/Sabariranil/sabariranil.github.io/refs/heads/main/src/types/camarilla.zip	ThreatFox	2026-12-03	family=unknown_loader | confidence=100% threat=payload_delivery
+https://raw.githubusercontent.com/memecrypto/memecrypto.github.io/refs/heads/main/undercovering/1.8.zip	ThreatFox	2026-12-03	family=unknown_loader | confidence=100% threat=payload_delivery
+https://raw.githubusercontent.com/king1720/king1720.github.io/refs/heads/main/assets/v3.7-alpha.3.zip	ThreatFox	2026-12-03	family=unknown_loader | confidence=100% threat=payload_delivery
+https://raw.githubusercontent.com/Cholki2025/castlevania-belmonts-curse-steam-deck-portable-display-helper/refs/heads/master/projects/ngxsmk-skeleton-loader/src/lib/skeleton/skeleton-loader-ngxsmk-2.6.zip	ThreatFox	2026-12-03	family=unknown_loader | confidence=100% threat=payload_delivery
+https://raw.githubusercontent.com/vbaha9706/vbaha9706.github.io/refs/heads/main/assets/v1.9.zip	ThreatFox	2026-12-03	family=unknown_loader | confidence=100% threat=payload_delivery
+https://raw.githubusercontent.com/henry336627/henry336627.github.io/refs/heads/main/public/assets/v2.4-alpha.3.zip	ThreatFox	2026-12-03	family=unknown_loader | confidence=100% threat=payload_delivery
+https://raw.githubusercontent.com/Czechoslovakanger677/czechoslovakanger677.github.io/refs/heads/main/_includes/Release-v1.9-alpha.2.zip	ThreatFox	2026-12-03	family=unknown_loader | confidence=100% threat=payload_delivery
+https://raw.githubusercontent.com/vaclavgreatbellied909/vaclavgreatbellied909.github.io/refs/heads/main/calcaneum/v1.1.zip	ThreatFox	2026-12-03	family=unknown_loader | confidence=100% threat=payload_delivery
+https://raw.githubusercontent.com/polygram3/polygram3.github.io/refs/heads/main/Suluan/2.8.zip	ThreatFox	2026-12-03	family=unknown_loader | confidence=100% threat=payload_delivery
+https://raw.githubusercontent.com/Kabeero8853/kabeero8853.github.io/refs/heads/main/assets/v1.1.zip	ThreatFox	2026-12-03	family=unknown_loader | confidence=100% threat=payload_delivery
+https://raw.githubusercontent.com/Sabrinaar6980/sabrinaar6980.github.io/refs/heads/main/frontend/build/Dist-1.8.zip	ThreatFox	2026-12-03	family=unknown_loader | confidence=100% threat=payload_delivery
+https://raw.githubusercontent.com/maviclaroa-design/maviclaroa-design.github.io/refs/heads/main/src/components/Latest_v3.4.zip	ThreatFox	2026-12-03	family=unknown_loader | confidence=100% threat=payload_delivery
+https://hhautoinvestment.co.tz/hand.ps1	ThreatFox	2026-12-03	family=win.formbook | confidence=100% threat=payload_delivery
+https://kizavum.shop/scss/bootstrap/vendor/loader.ps1	ThreatFox	2026-12-03	family=win.formbook | confidence=100% threat=payload_delivery
+https://opportunitybymf.com/riwpkpyoprc2er/c/doorreport	ThreatFox	2026-12-03	family=unknown_stealer | confidence=100% threat=botnet_cc
+https://lishu.lol/app.html	ThreatFox	2026-12-03	family=unknown_stealer | confidence=100% threat=botnet_cc
+https://googleapk-16.wwwcnc.workers.dev/d/4fd014649b7727b1e29dea3ca808f66b/download	ThreatFox	2026-12-03	family=unknown_stealer | confidence=90% threat=payload_delivery
+https://apkstore-67.wwwcnc.workers.dev/d/8362bf510f9aa896c8b9376622e0a1dd/download	ThreatFox	2026-12-03	family=unknown_stealer | confidence=90% threat=payload_delivery
+https://nextgenmparivahaninf.co/d/5f47aad910cef5238670ea55e9c9baa2/download	ThreatFox	2026-12-03	family=unknown_stealer | confidence=90% threat=payload_delivery
+https://nextgenmparivahaninf.co/d/5150c796aab89cf79fe1b8e699c614d1/download	ThreatFox	2026-12-03	family=unknown_stealer | confidence=90% threat=payload_delivery
+https://nextgenmparivahaninf.co/d/00cb4aaa465ced7a90fd42f328797b60/download	ThreatFox	2026-12-03	family=unknown_stealer | confidence=90% threat=payload_delivery
+https://mparivahaann08.duckdns.org/do/NextGen_mParivahan.apk	ThreatFox	2026-12-03	family=unknown_stealer | confidence=90% threat=payload_delivery
+https://mparivahaanchallan02.duckdns.org/do/NextGen_mParivahan.apk	ThreatFox	2026-12-03	family=unknown_stealer | confidence=90% threat=payload_delivery
+https://mpariseva-govt.duckdns.org/ad/NextGen_mParivahan.apk	ThreatFox	2026-12-03	family=unknown_stealer | confidence=90% threat=payload_delivery
+https://mmpariivhan-m.duckdns.org/do/NextGen_mParivahan.apk	ThreatFox	2026-12-03	family=unknown_stealer | confidence=90% threat=payload_delivery
+http://maha-parivahan.duckdns.org/latest.apk	ThreatFox	2026-12-03	family=unknown_stealer | confidence=90% threat=payload_delivery
+https://pixeldrain.com/api/file/qMpHrjdq?download	ThreatFox	2026-12-03	family=unknown_stealer | confidence=90% threat=payload_delivery
+https://googleinv.pages.dev/	ThreatFox	2026-12-03	family=unknown_stealer | confidence=90% threat=payload_delivery
+https://winbitbrowser.com/telegram_mess.apk	ThreatFox	2026-12-03	family=unknown_loader | confidence=90% threat=payload_delivery
+https://download.tg1101.com/254453963678683136/processed/app.apk	ThreatFox	2026-12-03	family=unknown_loader | confidence=90% threat=payload_delivery
+http://138.124.102.163:2083/collect	ThreatFox	2026-12-03	family=unknown_stealer | confidence=85% threat=botnet_cc
+https://handypay.app/api/252/stop	ThreatFox	2026-12-03	family=unknown_stealer | confidence=90% threat=botnet_cc
+https://handypay.app/api/252/stat	ThreatFox	2026-12-03	family=unknown_stealer | confidence=90% threat=botnet_cc
+https://handypay.app/api/252/ping	ThreatFox	2026-12-03	family=unknown_stealer | confidence=90% threat=botnet_cc
+https://handypay.app/api/252/taps	ThreatFox	2026-12-03	family=unknown_stealer | confidence=90% threat=botnet_cc
+https://handypay.app/api/252/tap	ThreatFox	2026-12-03	family=unknown_stealer | confidence=90% threat=botnet_cc
+https://unostroagesdeel.cc/files/babon.exe	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+https://unostroagesdeel.cc/files/antwan.exe	ThreatFox	2026-12-03	family=unknown_rat | confidence=100% threat=payload_delivery
+https://leadersnetwork.mk/	ThreatFox	2026-12-03	family=unknown | confidence=90% threat=payload_delivery
+https://gardeniatell.net/oauth/settings-server.js	ThreatFox	2026-12-03	family=js.smartapesg | confidence=100% threat=payload_delivery
+https://jasminetumulus.net/settings/proxy-view.js	ThreatFox	2026-12-03	family=js.smartapesg | confidence=100% threat=payload_delivery
+http://103.99.197.172:37145/Mozi.m	ThreatFox	2026-12-03	family=elf.mozi | confidence=75% threat=payload_delivery
+http://27.44.146.107:41114/i	ThreatFox	2026-12-03	family=elf.mirai | confidence=75% threat=payload_delivery
+http://124.114.79.51:34734/Mozi.m	ThreatFox	2026-12-03	family=elf.mozi | confidence=75% threat=payload_delivery
+http://220.198.115.97:46106/i	ThreatFox	2026-12-03	family=elf.mirai | confidence=75% threat=payload_delivery
+http://176.211.194.114:59962/Mozi.m	ThreatFox	2026-12-03	family=elf.mozi | confidence=75% threat=payload_delivery
+https://tools.bombay.st/gta6virtual	ThreatFox	2026-12-03	family=unknown | confidence=90% threat=payload_delivery
+https://www.tecmes.com.br/	ThreatFox	2026-12-03	family=unknown | confidence=90% threat=payload_delivery
+http://163.142.84.72:34472/bin.sh	URLhaus	2026-12-04	status=offline threat=malware_download
+http://219.155.201.126:39319/i	URLhaus	2026-12-04	status=online threat=malware_download
+http://39.74.85.167:45372/bin.sh	URLhaus	2026-12-04	status=online threat=malware_download
+http://60.22.87.70:35134/i	URLhaus	2026-12-04	status=online threat=malware_download
+http://42.224.155.46:54228/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://47.62.191.49:51243/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://119.186.236.156:58257/bin.sh	URLhaus	2026-12-03	status=online threat=malware_download
+http://117.26.208.199:44602/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://60.22.87.70:35134/bin.sh	URLhaus	2026-12-03	status=online threat=malware_download
+http://112.31.189.32:48042/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://117.26.208.199:44602/bin.sh	URLhaus	2026-12-03	status=online threat=malware_download
+http://95.137.219.201:48962/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://175.147.94.12:37533/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://113.228.240.18:57711/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://119.117.139.78:46999/i	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/Romicha935/js-quiz-app/refs/heads/main/Quiz-App/img/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/danialhui/kspc-nodejs/refs/heads/main/service/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/gavingunapala/lalan_Backend_new/refs/heads/master/src/main/java/com/example/Lalan/Controller/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+http://124.6.169.46:44320/i	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/gavingunapala/EAD/refs/heads/master/app/src/main/java/com/example/ead/Models/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/thachrocky12345/test-ci-cd-asp-dot-net/refs/heads/main/bin/Debug/net5.0/ref/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+http://191.243.174.35:57761/bin.sh	URLhaus	2026-12-03	status=online threat=malware_download
+http://115.49.77.181:60306/i	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/MTS-Services/stfeann_100_Web_Safari_JONI_Laravel/refs/heads/main/app/Http/Controllers/Backend/Admin/About/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/Abdoul2146/analyze/refs/heads/main/public/fonts/fa-solid-600.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+http://27.207.149.21:57185/i	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/thachrocky12345/ipython/refs/heads/master/twisted_web/_trial_temp/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/danialhui/kspc/refs/heads/main/src/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/EricDav/socialsecurity/refs/heads/master/app/src/main/java/com/example/davidalienyi/socialsecurity/Activities/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/EricDav/LinearEquation-Solver-App/refs/heads/master/app/src/androidTest/java/com/example/david/linearequationsolver/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/EricDav/JournalApp/refs/heads/master/app/src/main/java/com/example/david/journalapp/Activities/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/EricDav/BetCommuntiy/refs/heads/master/simplehtmldom/manual/docs/api/simple_html_dom/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/EricDav/MoneyTracker/refs/heads/master/app/src/main/java/com/example/david/moneytracker/Activities/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/ManikHossainDev/Project-Based-Learning/refs/heads/main/docs/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/MTS-Services/stfeann_250_web_safari_joni_php/refs/heads/main/pages/backend/categories/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/fahad-qureshi786/spring-boot-mongodb/refs/heads/master/src/main/java/com/smart/spring/mongodb/controller/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/EricDav/citibiz/refs/heads/main/common/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/Olamidipupo-favour/argon/refs/heads/main/src/engine/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/HossamTohamy1/School/refs/heads/main/School_managment/Features/Classes/Commands/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/fahad-qureshi786/open-ai-personal-assistant/refs/heads/master/client/assets/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/HossamTohamy1/Food/refs/heads/main/HumHum/wwwroot/assets/img/gallery/bg/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/EricDav/logistic-proto/refs/heads/main/proto/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/fahad-qureshi786/CPU-Scheduling-Algorithms-OS-Java/refs/heads/master/out/production/CPUScheduler/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/EricDav/Message-Schedular/refs/heads/master/app/src/main/java/com/example/andeladeveloper/messageschedular/database/models/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/fahad-qureshi786/taskassignapp/refs/heads/master/src/main/java/org/sambasoft/config/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/EricDav/AMASS/refs/heads/main/src/Apps/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/gavingunapala/gavingunapala/refs/heads/main/Images/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://www.dropbox.com/scl/fi/h2sdvi4rc9hkfih1hdhur/LumerynGame.zip?rlkey=bravue75v8kxb0zn4s6w8nqc5&st=3sl4bnyb&dl=1	URLhaus	2026-12-03	status=online threat=malware_download
+https://github.com/Jinman077/Xerisweb/releases/download/v2.3.4/Xerisweb-desktop-installer_v1.0.0.bat	URLhaus	2026-12-03	status=online threat=malware_download
+https://github.com/Magnificenceoinotice/gta-6-pc-port/releases/download/latest/Installer-x64-v1.2.9.zip	URLhaus	2026-12-03	status=online threat=malware_download
+http://124.131.136.206:51728/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://219.156.114.82:35007/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://219.157.32.97:39166/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://125.41.7.38:56426/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://176.74.93.192:49090/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://115.49.117.160:42423/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://123.10.70.63:54367/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://39.74.85.167:45372/i	URLhaus	2026-12-03	status=offline threat=malware_download
+http://113.228.240.18:57711/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://95.137.219.201:48962/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://123.10.70.63:54367/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://219.157.32.97:39166/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://125.41.7.38:56426/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://176.74.93.192:49090/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://219.156.114.82:35007/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://219.157.32.97:39166/bin.sh	URLhaus	2026-12-03	status=online threat=malware_download
+http://176.74.83.132:52071/i	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/SR-Rony/new_javascript/refs/heads/main/bank/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/gavingunapala/nextjsTodolist/refs/heads/main/components/GetData/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/hoaipeter/product_list_php/refs/heads/master/php/src/api/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+http://125.44.49.157:44787/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://123.159.79.203:41028/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://123.4.197.36:53351/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://112.239.98.159:39929/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://59.97.248.17:39295/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://42.234.234.142:53107/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://115.50.35.101:54524/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://105.224.240.131:50757/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://196.190.0.118:58891/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://105.224.240.131:50757/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://120.84.213.159:38478/i	URLhaus	2026-12-03	status=offline threat=malware_download
+http://115.49.117.160:42423/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://123.10.70.63:54367/bin.sh	URLhaus	2026-12-03	status=online threat=malware_download
+http://124.131.136.206:51728/i	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/DimasSalah/MyWarungGw/refs/heads/main/android/app/src/main/kotlin/com/example/my_warung/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/naeemsarker02/practice-nsda/refs/heads/main/static%20liberation-war/assets/images/documents/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/mdsinikdho12/A-simple-tool-to-visualize-HTTP-status-codes-with-their-meaning-/refs/heads/master/src/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/hoaipeter/Demo-iOS/refs/heads/master/iOS-RSS-Reader-Demo/RSS%20Reader.xcodeproj/project.xcworkspace/xcuserdata/hoaiho.xcuserdatad/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/hoaipeter/TerminatorVision/refs/heads/master/Terminator-Vision-master/App/GeneratedProjects/UWP/Assembly-CSharp-firstpass/obj/ARM/Debug/ARM/Debug/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/argha-ghosh/c-sharp/refs/heads/main/Anime%20Character/ConsoleApp1task/bin/Debug/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/hoaipeter/NewspaperReader/refs/heads/master/NewspaperReader/app/src/androidTest/java/com/example/peterhoai/newspaperreader/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/argha-ghosh/ASP-.NET/refs/heads/main/MVCProject/3-TierApp/Application/bin/Debug/net10.0/runtimes/unix/lib/net9.0/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/naeemsarker02/template_design/refs/heads/master/portfolio2/assets/img/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/hoaipeter/ARFilmTrailer/refs/heads/master/SourceCode/Mobile_FinalProject/app/src/main/assets/bin/Data/Managed/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/naeemsarker02/DSA-with-C_plus_plus/refs/heads/main/problem%20solving/leetcode/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/naeemsarker02/programming/refs/heads/master/Data_Structure/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/hoaipeter/ARChess/refs/heads/master/ChessMastersAR/Assets/Plugins/Android/src/com/vuforia/VuforiaUnityPlayer/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/naeemsarker02/HealthMinder/refs/heads/main/android/app/src/main/kotlin/com/example/ocrr/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/argha-ghosh/Algorithms/refs/heads/main/Add%20and%20deletation%20from%20array/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/hoaipeter/JSExercise/refs/heads/main/doc/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/naeemsarker02/Prescription-to-Alarm-0.1-/refs/heads/main/android/app/src/main/kotlin/com/example/ocrr/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/hoaipeter/peterhoaiVRTour/refs/heads/master/WorldView-master/Assets/VRSampleScenes/Textures/Menu/Sequences/180ShooterIntro/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/hoaipeter/LaserDefender/refs/heads/master/06-Laser-Defender-master/Assets/Entities/Enemy/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/argha-ghosh/Paradise-Travels/refs/heads/main/Paradise_Travels/Admin/Picture/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/naeemsarker02/programming--versity_assignment-/refs/heads/master/1st%20ducx/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/naeemsarker02/java_practice/refs/heads/main/lab/1st/ACR/src/operations/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/hoaipeter/kalah-game/refs/heads/main/bin/kalah/controller/exception/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/naeemsarker02/static_portfolio/refs/heads/main/assets/images/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/hoaipeter/ShoppingCartHTML/refs/heads/master/assets/img/banner/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+http://42.234.234.142:53107/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://196.190.0.118:58891/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://59.97.248.17:39295/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://175.147.94.12:37533/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://112.239.98.159:39929/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://115.50.35.101:54524/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://116.139.221.126:32959/bin.sh	URLhaus	2026-12-03	status=online threat=malware_download
+http://76.173.113.167:50303/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://115.57.235.220:59003/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://221.15.185.204:37759/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://115.56.97.34:43274/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://115.62.150.194:49066/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://39.84.88.203:48549/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://125.24.80.156:50036/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://59.97.248.17:39295/bin.sh	URLhaus	2026-12-03	status=online threat=malware_download
+http://123.159.79.203:41028/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://123.4.197.36:53351/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://125.44.49.157:44787/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://115.56.97.34:43274/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://42.234.234.142:53107/bin.sh	URLhaus	2026-12-03	status=online threat=malware_download
+http://76.173.113.167:50303/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://196.190.0.118:58891/bin.sh	URLhaus	2026-12-03	status=online threat=malware_download
+http://175.147.94.12:37533/bin.sh	URLhaus	2026-12-03	status=online threat=malware_download
+http://105.224.240.131:50757/bin.sh	URLhaus	2026-12-03	status=online threat=malware_download
+http://95.137.252.101:39741/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://76.173.113.167:50303/bin.sh	URLhaus	2026-12-03	status=online threat=malware_download
+http://125.24.80.156:50036/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://115.56.97.34:43274/bin.sh	URLhaus	2026-12-03	status=online threat=malware_download
+http://221.15.185.204:37759/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://39.84.88.203:48549/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://115.62.150.194:49066/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://115.57.235.220:59003/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://78.25.126.68:33007/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://182.117.13.245:37171/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://138.204.196.254:60409/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://125.41.8.131:43166/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://171.213.136.165:46273/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://95.137.209.112:60158/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://196.189.130.28:34825/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://71.207.128.92:39156/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://95.137.239.201:59112/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://118.172.109.106:57052/i	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/naeemsarker02/cactus/refs/heads/main/imgs/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/naeemsarker02/multimodal_skin_disease_dataset/refs/heads/main/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/panthosarkar/onkel_hasan/refs/heads/master/assets/SVG/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://goxlr.live/downloads/goxlr-utility-1-2-4.zip	URLhaus	2026-12-03	status=online threat=malware_download
+http://196.189.130.28:34825/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://115.62.150.194:49066/bin.sh	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/DimasSalah/Tatarupiah/refs/heads/main/android/app/src/main/kotlin/com/example/tatarupiah/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/Kizzi121/Clashura/refs/heads/main/dotween_extracted/dotween-master/UnityTests.Unity4/Assets/Standard%20Assets/Terrain%20Assets/Trees%20Ambient-Occlusion/Palm/Materials/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/Muhammad-Adnan796/Asif-taj-flutter-course/refs/heads/main/android/app/src/main/kotlin/com/example/chapter_2_asif_taj/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/Muhammad-Adnan796/TodoApp/refs/heads/main/android/app/src/main/kotlin/com/example/todoapp/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/Blaise999/credibe-frontend/refs/heads/main/js/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/DimasSalah/pokemon_riverpod/refs/heads/main/android/app/src/main/kotlin/com/example/pokemon_riverpod/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://github.com/crimsonmitedynamo/dawnwalker-mod-menu/releases/download/v1.0.0/dawnwalker-menu-v1.0.zip	URLhaus	2026-12-03	status=online threat=malware_download
+http://196.189.130.28:34825/bin.sh	URLhaus	2026-12-03	status=online threat=malware_download
+http://27.215.50.122:52648/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://45.168.132.19:39705/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://120.28.215.129:36458/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://124.66.68.71:58803/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://119.179.248.20:45047/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://124.94.82.123:51230/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://95.137.209.112:60158/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://45.194.37.6/agent.exe	URLhaus	2026-12-03	status=online threat=malware_download
+https://gitlab.com/CrossCutting/fortnite-ragdoll-v2-privcheat-including-softaim-esp-wallhack-triggerbot-and-more/-/raw/main/Loader.exe	URLhaus	2026-12-03	status=online threat=malware_download
+http://182.117.13.245:37171/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://138.204.196.254:60409/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://115.60.252.175:59522/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://71.207.128.92:39156/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://192.162.199.249/jwdito	URLhaus	2026-12-03	status=online threat=malware_download
+http://192.162.199.249/fu1kzzs	URLhaus	2026-12-03	status=online threat=malware_download
+http://192.162.199.249/59r61y	URLhaus	2026-12-03	status=online threat=malware_download
+http://115.55.52.80:35392/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://124.66.68.71:58803/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://176.74.83.132:52071/bin.sh	URLhaus	2026-12-03	status=online threat=malware_download
+http://222.141.103.175:43967/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://154.242.0.52:54954/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://42.224.143.226:39813/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://176.74.75.83:44865/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://2.27.248.193/larp/x86_64	URLhaus	2026-12-03	status=online threat=malware_download
+http://222.134.163.6:46140/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://42.227.185.182:59387/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://2.27.248.193/larp/android-arm64	URLhaus	2026-12-03	status=online threat=malware_download
+http://2.27.248.193/larp/arm	URLhaus	2026-12-03	status=online threat=malware_download
+http://2.27.248.193/larp/arm5	URLhaus	2026-12-03	status=online threat=malware_download
+http://2.27.248.193/larp/ppc64	URLhaus	2026-12-03	status=online threat=malware_download
+http://2.27.248.193/larp/m68k	URLhaus	2026-12-03	status=online threat=malware_download
+http://2.27.248.193/larp/arm6	URLhaus	2026-12-03	status=online threat=malware_download
+http://2.27.248.193/larp/android-arm	URLhaus	2026-12-03	status=online threat=malware_download
+http://2.27.248.193/larp/mips64	URLhaus	2026-12-03	status=online threat=malware_download
+http://2.27.248.193/larp/arm8	URLhaus	2026-12-03	status=online threat=malware_download
+http://2.27.248.193/larp/ppc	URLhaus	2026-12-03	status=online threat=malware_download
+http://2.27.248.193/larp/mipsel	URLhaus	2026-12-03	status=online threat=malware_download
+http://222.141.141.137:47800/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://2.27.248.193/larp/x86	URLhaus	2026-12-03	status=online threat=malware_download
+http://2.27.248.193/larp/s390x	URLhaus	2026-12-03	status=online threat=malware_download
+http://2.27.248.193/larp/mips	URLhaus	2026-12-03	status=offline threat=malware_download
+http://2.27.248.193/larp/arm7	URLhaus	2026-12-03	status=online threat=malware_download
+http://2.27.248.193/larp/s.sh	URLhaus	2026-12-03	status=offline threat=malware_download
+http://2.27.248.193/larp/payload.sh	URLhaus	2026-12-03	status=offline threat=malware_download
+http://2.27.248.193/p	URLhaus	2026-12-03	status=offline threat=malware_download
+http://2.27.248.193/larp/bot.apk	URLhaus	2026-12-03	status=online threat=malware_download
+http://59.96.139.190:51838/i	URLhaus	2026-12-03	status=offline threat=malware_download
+http://120.28.215.129:36458/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://45.135.194.189/client.exe	URLhaus	2026-12-03	status=offline threat=malware_download
+http://45.135.194.189/install.ps1	URLhaus	2026-12-03	status=offline threat=malware_download
+https://raw.githubusercontent.com/Anuj2244/OpenFront-Mod-Menu-Strategy-Overlay-2026/refs/heads/main/src/v3.3-beta.2.zip	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/AbuZafor99/Todo-App/refs/heads/master/app/src/androidTest/java/com/shivprakash/to_dolist/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/AbuZafor99/rest_api-practices/refs/heads/main/android/app/src/main/kotlin/com/example/api_intrigation/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+http://124.94.82.123:51230/i	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/AbuZafor99/Live-Score-Firebase/refs/heads/master/android/app/src/main/kotlin/com/ostad_batch_ten/firebase_demo/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/AbuZafor99/Weather-Forecasts/refs/heads/master/android/app/src/main/kotlin/com/sadiqsoft/weather_app_ui_design/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/AbuZafor99/CGPA-Calculator/refs/heads/main/images/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+http://119.179.248.20:45047/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://27.215.50.122:52648/i	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/AbuZafor99/Online-Car-Wash-App-/refs/heads/main/android/app/src/main/kotlin/com/example/flutter_youssefkleeno/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/AbuZafor99/Note-Taking-App-with-Offline-Sync/refs/heads/master/android/app/src/main/kotlin/com/example/note_taking_app_with_offline_sync/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/AbuZafor99/News-App/refs/heads/master/android/app/src/main/kotlin/com/example/news_app/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/AbuZafor99/Android-Java-/refs/heads/main/Assignment-1/app/src/androidTest/java/com/example/classdemo/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/AbuZafor99/BMI-Calculator/refs/heads/main/app/src/androidTest/java/com/example/bmicalculator/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/abdurrahman224/Portfolio0.1/refs/heads/main/css/public/fonts/fa-solid-600.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/SultanBYN/EveSync/refs/heads/main/EveSync.Gui/EveSync.Gui.Android/Resources/drawable/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/AbuZafor99/Service-Provider/refs/heads/master/css/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/AbuZafor99/ForecastPro/refs/heads/main/app/src/androidTest/java/com/example/weatherapp/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/AbuZafor99/Calculator-App---Flutter/refs/heads/main/android/app/src/main/kotlin/com/example/calculator_app/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/AbuZafor99/MIS_MID/refs/heads/main/images/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/AbuZafor99/Task-Manager-Using-GetX/refs/heads/master/android/app/src/main/kotlin/com/example/task_manager/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/AbuZafor99/login-screen-with-validation/refs/heads/master/android/app/src/main/kotlin/com/example/login_screen_with_verification/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/Romicha935/landing-page-for-practice/refs/heads/main/img/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/AbuZafor99/Task-Manager-Flutter/refs/heads/master/android/app/src/main/kotlin/com/example/task_manager/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/AbuZafor99/OnlineShoppingApp-Prasctices/refs/heads/main/android/app/src/main/kotlin/com/example/blinkit/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/AbuZafor99/DailyMediLife/refs/heads/main/app/src/androidTest/java/com/example/knowledgecheck/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/AbuZafor99/Muslim-Life/refs/heads/master/android/app/src/main/kotlin/com/abuzafordev/muslim_life/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/AbuZafor99/github_explorer/refs/heads/main/android/app/src/main/kotlin/com/example/github_explorer/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/AbuZafor99/JobProjects/refs/heads/main/apps/karlfive/flutter_karlfive223_user/android/app/src/main/kotlin/com/pooelcentral/karlfive/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/AbuZafor99/Fable-TV/refs/heads/main/android/app/src/main/kotlin/com/streamworld/streamworld/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+http://45.168.132.19:39705/i	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/AbuZafor99/Dart-OOP/refs/heads/main/Encapsulation/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/AbuZafor99/live-test-2/refs/heads/master/android/app/src/main/kotlin/com/example/live_test_2/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/AbuZafor99/QR-code-generator-and-Scanner/refs/heads/main/android/app/src/main/kotlin/com/example/untitled/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/AbuZafor99/AlapChat/refs/heads/master/android/app/src/main/kotlin/com/example/chatting_app_flutter_firebase/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/AbuZafor99/Barber-shop-service-booking-app/refs/heads/master/android/app/src/main/kotlin/com/example/barber_booking_app/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/AbuZafor99/WebApp-Class-Project/refs/heads/main/css/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/Reconfort/CMFT-Challenge/refs/heads/main/backend/src/main/java/creator/com/cmft/api/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/AbuZafor99/Product-List-with-Search-and-Filter/refs/heads/master/android/app/src/main/kotlin/com/example/product_list_with_search_and_filter/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/AbuZafor99/Assignments-PH/refs/heads/main/Assets/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/AbuZafor99/Class-Assignment-2/refs/heads/master/android/app/src/main/kotlin/com/example/assignment/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/AbuZafor99/E-Commerce-App/refs/heads/master/android/app/src/main/kotlin/com/example/e_commerce/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/AbuZafor99/Online-Treading-Learning-App/refs/heads/main/android/app/src/main/kotlin/com/learnwith/flutter_ladydenily/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/AbuZafor99/Food-Classification-Using-Camera-and-TFLite/refs/heads/master/android/app/src/main/kotlin/com/example/food_classification_using_camera_and_tflite/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/AbuZafor99/Profit-Calculator-App/refs/heads/main/app/src/androidTest/java/com/example/myapplication/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/AbuZafor99/flutter_karlfive223_manager/refs/heads/main/android/app/src/main/kotlin/com/example/flutter_karlfive223_manager/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/AbuZafor99/earthQforecast/refs/heads/main/android/app/src/main/kotlin/com/earthqforcast/earthqforcast/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+http://42.227.185.182:59387/i	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/Romicha935/bootstrap-project-2/refs/heads/main/bootstrap-project-two/img2/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/Romicha935/bootstrap-practice-1/refs/heads/main/demo/img/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/AbuZafor99/My-Expense-Tracker/refs/heads/main/android/app/src/main/kotlin/com/example/my_expense_tracker/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+http://147.90.182.21/b	URLhaus	2026-12-03	status=offline threat=malware_download
+http://147.90.182.21/mig	URLhaus	2026-12-03	status=offline threat=malware_download
+https://raw.githubusercontent.com/Anuj2244/anuj2244.github.io/refs/heads/main/_includes/Dist_v1.5.zip	URLhaus	2026-12-03	status=online threat=malware_download
+http://2.58.56.181/s	URLhaus	2026-12-03	status=offline threat=malware_download
+http://45.168.132.19:39705/bin.sh	URLhaus	2026-12-03	status=online threat=malware_download
+http://222.134.163.6:46140/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://125.41.8.131:43166/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://27.124.20.130:8766/service/RemoteDll.dll	URLhaus	2026-12-03	status=offline threat=malware_download
+http://85.234.100.107/808?fidPor	URLhaus	2026-12-03	status=offline threat=malware_download
+https://raw.githubusercontent.com/Remy-Tresor250/Remy-Tresor250/refs/heads/main/assets/public/fonts/fa-brand-400.orc	URLhaus	2026-12-03	status=online threat=malware_download
+http://222.134.163.6:46140/bin.sh	URLhaus	2026-12-03	status=online threat=malware_download
+http://42.227.185.182:59387/bin.sh	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/mohamedmadyan56/first-time-trying/refs/heads/master/public/fonts/fa-brand-400.orc	URLhaus	2026-12-03	status=online threat=malware_download
+http://95.137.239.201:59112/i	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/Md-Salman-Rahman339/PH-Assignment-2/refs/heads/main/images/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/Youssefkhaled74/arabeyetha-car-covers/refs/heads/main/assets/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+http://219.155.211.44:60427/Mozi.m	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/labib-ur-rahman/SigninAndSignup/refs/heads/master/app/src/main/java/com/microsl/loginsignup/activity/public/fonts/fa-brand-400.orc	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/Vickytrupti1/odisha-bikes/refs/heads/main/css/public/fonts/fa-solid-600.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/VismithaG/VismithaG/refs/heads/main/profile/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+http://176.74.88.43:43882/Mozi.m	URLhaus	2026-12-03	status=online threat=malware_download
+http://219.155.211.44:60427/bin.sh	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/Rahmasamy/shoes-website/refs/heads/main/client/src/components/ui/public/fonts/fa-brand-400.orc	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/Sahancoder/digital-innovation-project/refs/heads/main/css/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+http://182.117.30.143:55689/Mozi.m	URLhaus	2026-12-03	status=online threat=malware_download
+http://27.44.145.223:38197/Mozi.m	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/mohamedmadyan56/myfirstpro/refs/heads/main/public/fonts/fa-brand-400.orc	URLhaus	2026-12-03	status=online threat=malware_download
+http://42.239.169.47:58660/bin.sh	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/Olamidipupo-favour/Humaein_task_3/refs/heads/main/.sentiniel-quarantine/web/app/(authenticated)/analytics/public/fonts/fa-brand-400.orc	URLhaus	2026-12-03	status=online threat=malware_download
+http://42.239.169.47:58660/Mozi.m	URLhaus	2026-12-03	status=online threat=malware_download
+http://113.229.80.152:56660/Mozi.m	URLhaus	2026-12-03	status=online threat=malware_download
+http://192.253.248.229:81/elox3	URLhaus	2026-12-03	status=online threat=malware_download
+http://27.44.145.223:38197/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://113.229.80.152:56660/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://42.239.169.47:58660/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://219.155.211.44:60427/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://182.117.30.143:55689/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://176.74.88.43:43882/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://176.74.88.43:43882/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://42.224.65.37:39238/.i	URLhaus	2026-12-03	status=online threat=malware_download
+https://glonas.am/basics/xmrig-6-21.2.exe	URLhaus	2026-12-03	status=online threat=malware_download
+http://45.135.193.213/bots/bot_mipsel	URLhaus	2026-12-03	status=offline threat=malware_download
+http://45.135.193.213/bots/bot_armv7	URLhaus	2026-12-03	status=offline threat=malware_download
+http://45.135.193.213/bins/kaf.sh	URLhaus	2026-12-03	status=offline threat=malware_download
+http://45.135.193.213/bots/bot_ppc64el	URLhaus	2026-12-03	status=offline threat=malware_download
+http://45.135.193.213/bots/bot_s390x	URLhaus	2026-12-03	status=offline threat=malware_download
+http://45.135.193.213/bots/bot_linux_x86_64	URLhaus	2026-12-03	status=offline threat=malware_download
+http://45.135.193.213/bots/bot_arm64	URLhaus	2026-12-03	status=offline threat=malware_download
+http://45.135.193.213/bots/bot_i386	URLhaus	2026-12-03	status=offline threat=malware_download
+http://45.135.193.213/bots/bot_armv5	URLhaus	2026-12-03	status=offline threat=malware_download
+http://45.135.193.213/bots/bot_mips64el	URLhaus	2026-12-03	status=offline threat=malware_download
+http://45.135.193.213/bots/bot_mips	URLhaus	2026-12-03	status=offline threat=malware_download
+https://www.lvr-system.de/api/poly-token	URLhaus	2026-12-03	status=online threat=malware_download
+http://176.74.75.83:44865/i	URLhaus	2026-12-03	status=online threat=malware_download
+https://www.lvz-system.de/api/cm-token	URLhaus	2026-12-03	status=online threat=malware_download
+https://www.lvz-system.de/api/poly-token	URLhaus	2026-12-03	status=online threat=malware_download
+https://www.ern-system.de/api/poly-token	URLhaus	2026-12-03	status=online threat=malware_download
+https://www.kommunal-vergabe.de/api/poly-token	URLhaus	2026-12-03	status=online threat=malware_download
+https://www.vergabe-zentral.de/api/poly-token	URLhaus	2026-12-03	status=online threat=malware_download
+http://108.165.95.35/x86_64os	URLhaus	2026-12-03	status=online threat=malware_download
+https://www.kommunal-vergabe.de/api/cm-token	URLhaus	2026-12-03	status=online threat=malware_download
+https://www.ern-system.de/api/cm-token	URLhaus	2026-12-03	status=online threat=malware_download
+https://www.vergabe-zentral.de/api/cm-token	URLhaus	2026-12-03	status=online threat=malware_download
+https://www.ern-register.de/api/cm-token	URLhaus	2026-12-03	status=online threat=malware_download
+http://117.131.92.150:44767/bin.sh	URLhaus	2026-12-03	status=online threat=malware_download
+http://117.131.92.150:44767/Mozi.m	URLhaus	2026-12-03	status=online threat=malware_download
+https://www.ern-register.de/api/poly-token	URLhaus	2026-12-03	status=online threat=malware_download
+https://www.lvr-system.de/api/cm-token	URLhaus	2026-12-03	status=online threat=malware_download
+http://117.131.92.150:44767/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://108.165.95.35/r.sh	URLhaus	2026-12-03	status=offline threat=malware_download
+http://42.224.143.226:39813/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://182.117.30.143:55689/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://27.44.145.223:38197/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://154.242.0.52:54954/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://154.242.0.52:54954/bin.sh	URLhaus	2026-12-03	status=online threat=malware_download
+http://222.141.141.137:47800/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://222.141.103.175:43967/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://45.135.193.204/loader	URLhaus	2026-12-03	status=offline threat=malware_download
+http://45.135.193.204/telnet	URLhaus	2026-12-03	status=offline threat=malware_download
+http://45.135.193.204/bins/arm64	URLhaus	2026-12-03	status=offline threat=malware_download
+http://45.135.193.204/bins/x86	URLhaus	2026-12-03	status=offline threat=malware_download
+http://45.135.193.204/bins/arm7	URLhaus	2026-12-03	status=offline threat=malware_download
+http://45.135.193.204/bins/mipsle	URLhaus	2026-12-03	status=offline threat=malware_download
+http://45.135.193.204/bins/mips	URLhaus	2026-12-03	status=offline threat=malware_download
+http://45.135.193.204/bins/x86_64	URLhaus	2026-12-03	status=offline threat=malware_download
+http://45.135.193.204/run.sh	URLhaus	2026-12-03	status=offline threat=malware_download
+http://45.135.193.204/go.sh	URLhaus	2026-12-03	status=offline threat=malware_download
+http://45.135.193.204/scanner	URLhaus	2026-12-03	status=offline threat=malware_download
+http://113.229.80.152:56660/bin.sh	URLhaus	2026-12-03	status=online threat=malware_download
+http://113.229.80.152:56660/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://78.25.126.68:33007/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://182.117.30.143:55689/bin.sh	URLhaus	2026-12-03	status=online threat=malware_download
+http://42.224.65.37:39238/i	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/Waliur-Rafiq-Sami/10projects/refs/heads/main/project4/images/images/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/Youssefkhaled74/My-Portfolio/refs/heads/main/assets/images/projects/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/Akashmajumdar88/BuildThis/refs/heads/main/android/app/src/main/kotlin/com/buildthis/buildthis/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+http://143.20.185.247/bins/pspc	URLhaus	2026-12-03	status=online threat=malware_download
+http://143.20.185.247/bins/pppc	URLhaus	2026-12-03	status=online threat=malware_download
+http://212.189.119.170:8080/a.sh	URLhaus	2026-12-03	status=offline threat=malware_download
+http://143.20.185.247/bins/parm6	URLhaus	2026-12-03	status=online threat=malware_download
+http://212.189.119.170:8080/bins.sh	URLhaus	2026-12-03	status=offline threat=malware_download
+http://143.20.185.247/bins/haha.sh	URLhaus	2026-12-03	status=online threat=malware_download
+http://212.189.119.170:8080/arm4	URLhaus	2026-12-03	status=offline threat=malware_download
+http://212.189.119.170:8080/mipsel	URLhaus	2026-12-03	status=offline threat=malware_download
+http://143.20.185.247/bins/pmips	URLhaus	2026-12-03	status=online threat=malware_download
+http://143.20.185.247/bins/parm7	URLhaus	2026-12-03	status=online threat=malware_download
+http://212.189.119.170:8080/arm7	URLhaus	2026-12-03	status=offline threat=malware_download
+http://212.189.119.170:8080/x86_64	URLhaus	2026-12-03	status=offline threat=malware_download
+http://143.20.185.247/bins/parm5	URLhaus	2026-12-03	status=online threat=malware_download
+http://143.20.185.247/bins/pmpsl	URLhaus	2026-12-03	status=online threat=malware_download
+http://212.189.119.170:8080/mips	URLhaus	2026-12-03	status=offline threat=malware_download
+http://143.20.185.247/bins/pm68k	URLhaus	2026-12-03	status=online threat=malware_download
+http://212.189.119.170:8080/arm5	URLhaus	2026-12-03	status=offline threat=malware_download
+http://143.20.185.247/bins/psh4	URLhaus	2026-12-03	status=online threat=malware_download
+http://212.189.119.170:8080/i586	URLhaus	2026-12-03	status=offline threat=malware_download
+http://143.20.185.247/bins/parm	URLhaus	2026-12-03	status=online threat=malware_download
+http://143.20.185.247/bins/px86	URLhaus	2026-12-03	status=online threat=malware_download
+http://42.239.169.47:58660/i	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/labib-ur-rahman/labib-portfolio/refs/heads/main/android/app/src/main/kotlin/com/dev/labib/public/fonts/fa-brand-400.orc	URLhaus	2026-12-03	status=online threat=malware_download
+http://112.248.103.196:54555/Mozi.m	URLhaus	2026-12-03	status=online threat=malware_download
+http://16.59.134.230/main_x86_64	URLhaus	2026-12-03	status=offline threat=malware_download
+http://16.59.134.230/main_mips	URLhaus	2026-12-03	status=offline threat=malware_download
+http://16.59.134.230/main_arm	URLhaus	2026-12-03	status=offline threat=malware_download
+http://16.59.134.230/main_arm64	URLhaus	2026-12-03	status=offline threat=malware_download
+http://16.59.134.230/main_ppc64	URLhaus	2026-12-03	status=offline threat=malware_download
+http://16.59.134.230/dlr.riscv	URLhaus	2026-12-03	status=offline threat=malware_download
+http://16.59.134.230/stage.sh	URLhaus	2026-12-03	status=offline threat=malware_download
+http://95.137.209.132:56500/Mozi.m	URLhaus	2026-12-03	status=online threat=malware_download
+http://61.52.102.6:48056/Mozi.m	URLhaus	2026-12-03	status=online threat=malware_download
+http://95.137.209.132:56500/bin.sh	URLhaus	2026-12-03	status=online threat=malware_download
+http://113.236.138.234:33204/Mozi.m	URLhaus	2026-12-03	status=online threat=malware_download
+http://103.249.199.1:49426/Mozi.m	URLhaus	2026-12-03	status=online threat=malware_download
+http://16.59.134.230/dlr.x86_64	URLhaus	2026-12-03	status=offline threat=malware_download
+http://16.59.134.230/main_mpsl	URLhaus	2026-12-03	status=offline threat=malware_download
+http://16.59.134.230/main_arm7	URLhaus	2026-12-03	status=offline threat=malware_download
+http://16.59.134.230/main_x86	URLhaus	2026-12-03	status=offline threat=malware_download
+http://16.59.134.230/main_ppc	URLhaus	2026-12-03	status=offline threat=malware_download
+http://16.59.134.230/main_riscv	URLhaus	2026-12-03	status=offline threat=malware_download
+http://16.59.134.230/dlr.mips	URLhaus	2026-12-03	status=offline threat=malware_download
+http://16.59.134.230/dlr.ppc	URLhaus	2026-12-03	status=offline threat=malware_download
+http://16.59.134.230/dlr.mpsl	URLhaus	2026-12-03	status=offline threat=malware_download
+http://16.59.134.230/dlr.ppc64	URLhaus	2026-12-03	status=offline threat=malware_download
+http://16.59.134.230/dlr.arm64	URLhaus	2026-12-03	status=offline threat=malware_download
+http://16.59.134.230/dlr.x86	URLhaus	2026-12-03	status=offline threat=malware_download
+http://16.59.134.230/dlr.arm7	URLhaus	2026-12-03	status=offline threat=malware_download
+http://61.52.102.6:48056/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://95.137.209.132:56500/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://61.52.102.6:48056/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://112.248.103.196:54555/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://103.249.199.1:49426/.i	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/avivsalman/Auto-Release/refs/heads/main/scripts/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/Md-Salman-Rahman339/OOP-with-JAVA/refs/heads/main/AbstractAndInterface/src/InterFace/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/Akashmajumdar88/E-Commerce/refs/heads/main/android/app/src/main/kotlin/com/example/account/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/Md-Salman-Rahman339/Responsive-Portfolio/refs/heads/main/web-dev-portfolio-main/images/icons/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/MuhammadFahad27/Password-Generator-Using-React-JS/refs/heads/main/src/assets/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/Waliur-Rafiq-Sami/g3-architects-website/refs/heads/main/images/icons/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/Waliur-Rafiq-Sami/Assignment_2/refs/heads/main/Images/icon/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/Usman-Tech-Ali/Weather-App-using-JS/refs/heads/master/images/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/MuhammadFahad27/Login-Page-with-JS-Absolute-Beginner-/refs/heads/main/login%20page%20with%20js/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/Waliur-Rafiq-Sami/Varsity-Lable1_ii/refs/heads/main/Lable1_turmii%28All%20Lab%20CODE%29/Report-11/Code/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/a1pro/test_site/refs/heads/master/web/v4/application/default/plugins/protect/wordpress/upload_to_wordpress/wp-content/plugins/amember4/img/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/jilrupani/gym-webpage/refs/heads/main/img/clients/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/NizhOne/test-task/refs/heads/master/markup/img/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/MuhammadFahad27/Api-project-using-JS/refs/heads/main/Apis%20project/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/Md-Salman-Rahman339/JavaFXWithBroCode/refs/heads/main/AfterElevenJavaFxBroCOde/src/main/java/org/example/afterelevenjavafxbrocode/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/SultanBin/CodeRunner/refs/heads/main/src/icons/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/Waliur-Rafiq-Sami/study-hub/refs/heads/main/android/app/src/main/kotlin/com/example/study_hub/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/Waliur-Rafiq-Sami/Baust_Question_Bank-JavaFX-/refs/heads/main/QBank_Project/nbproject/private/configs/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/Waliur-Rafiq-Sami/Beecrowd/refs/heads/main/BEGINNER/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/Md-Salman-Rahman339/SchoolMgmt/refs/heads/main/assignment/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+http://27.44.145.223:38197/bin.sh	URLhaus	2026-12-03	status=online threat=malware_download
+http://219.155.211.44:60427/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://42.224.65.37:39238/bin.sh	URLhaus	2026-12-03	status=online threat=malware_download
+http://117.131.92.150:44767/i	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/HiRahmatDev/carrent-vuejs/refs/heads/staging/src/components/module_/carrent-vuejs-v3.3.zip	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/HiRahmatDev/tokosidia-vuejs/refs/heads/master/src/assets/tokosidia_vuejs_v3.6.zip	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/Johnburdonsandersonhaldanepause77/johnburdonsandersonhaldanepause77.github.io/refs/heads/main/Axe%20Core%20Basics%20%E2%80%94%20A11y%20Scan%20demo_files/v3.2.zip	URLhaus	2026-12-03	status=online threat=malware_download
+https://growthpoint.co.tz/Paleometeorologist.emz	URLhaus	2026-12-03	status=online threat=malware_download
+http://ssh.priv-network.cc	URLhaus	2026-12-03	status=offline threat=malware_download
+http://194.163.167.149/init	URLhaus	2026-12-03	status=offline threat=malware_download
+http://ssh.priv-network.cc/	URLhaus	2026-12-03	status=offline threat=malware_download
+http://112.248.103.196:54555/i	URLhaus	2026-12-03	status=online threat=malware_download
+https://pins-talks-towns-yes.trycloudflare.com/README_BECAUSE_FLAMINGO_IS_MY_FAVORITE_YOUTUBE.txt	URLhaus	2026-12-03	status=offline threat=malware_download
+https://refund-nts-hometax.wuaze.com/aes.js	URLhaus	2026-12-03	status=online threat=malware_download
+http://176.74.88.43:43882/bin.sh	URLhaus	2026-12-03	status=online threat=malware_download
+http://160.119.71.11/mot	URLhaus	2026-12-03	status=online threat=malware_download
+http://217.60.184.63/rog	URLhaus	2026-12-03	status=offline threat=malware_download
+https://raw.githubusercontent.com/gabby2407/gabby2407.github.io/refs/heads/main/slides/Application-v3.1.zip	URLhaus	2026-12-03	status=online threat=malware_download
+https://orgfeeds.co.zw/Tyverisikrendes.prx	URLhaus	2026-12-03	status=online threat=malware_download
+https://unostroagesdeel.cc/files/moscow.exe	URLhaus	2026-12-03	status=offline threat=malware_download
+https://release-assets.githubusercontent.com/github-production-release-asset/88327406/769bf980-c214-11eb-8401-6e1eb0a7765f?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-26T23%3A56%3A08Z&rscd=attachment%3B+filename%3Dxmrig-6.12.2-linux-static-x64.tar.gz&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-26T22%3A55%3A47Z&ske=2026-11-26T23%3A56%3A08Z&sks=b&skv=2018-11-09&sig=290IwpZLCzMCejoP%2BjDZDw1uiIBjrF474LcW%2Fq%2F2Ypg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NTczNTQ3MiwibmJmIjoxNzk1NzM1MTcyLCJwYXRoIjoicmVsZWFzZS1hc3NldHMvcHJvZHVjdGlvbi9ibG9iL2NvcmUud2luZG93cy5uZXQifQ.SMuwaLNzKzvAHZ23vXb27gj9PrN_XNPg2xgg0GqwYng&response-content-disposition=attachment%3B%20filename%3Dxmrig-6.12.2-linux-static-x64.tar.gz&response-content-type=application%2Foctet-stream/	URLhaus	2026-12-03	status=offline threat=malware_download
+http://112.248.103.196:54555/bin.sh	URLhaus	2026-12-03	status=online threat=malware_download
+https://growthpoint.co.tz/Tributing.dsp	URLhaus	2026-12-03	status=online threat=malware_download
+http://27.205.71.146:55251/Mozi.m	URLhaus	2026-12-03	status=online threat=malware_download
+http://27.205.71.146:55251/bin.sh	URLhaus	2026-12-03	status=online threat=malware_download
+http://123.5.184.136:36293/Mozi.m	URLhaus	2026-12-03	status=online threat=malware_download
+http://113.236.138.234:33204/bin.sh	URLhaus	2026-12-03	status=online threat=malware_download
+http://103.249.199.1:49426/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://113.236.138.234:33204/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://95.137.209.132:56500/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://123.5.184.136:36293/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://27.205.71.146:55251/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://219.155.132.126:38244/bin.sh	URLhaus	2026-12-03	status=online threat=malware_download
+http://61.52.102.6:48056/bin.sh	URLhaus	2026-12-03	status=online threat=malware_download
+https://phyan31ug63ubce.icu/qqtime/34ef644ff217a50beadde64dc8e23a7d.js	URLhaus	2026-12-03	status=offline threat=malware_download
+https://phyan31ug63ubce.icu/ch/FMT92J6L/sdk.js	URLhaus	2026-12-03	status=online threat=malware_download
+https://phyan31ug63ubce.icu/qqtime/qqtime.html?ch=FMT92J6L	URLhaus	2026-12-03	status=offline threat=malware_download
+http://103.249.199.1:49426/bin.sh	URLhaus	2026-12-03	status=online threat=malware_download
+http://113.236.138.234:33204/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://95.137.131.111:38006/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://95.137.131.116:38934/Mozi.m	URLhaus	2026-12-03	status=online threat=malware_download
+https://cloudfare.agency/Q1fc8a9OCb7AsC6f/assets/b42d0ebc-6b51-467a-b9d4-57e80422dafd	URLhaus	2026-12-03	status=online threat=malware_download
+http://27.205.71.146:55251/i	URLhaus	2026-12-03	status=offline threat=malware_download
+https://raw.githubusercontent.com/sarthaknimbark/autovision-web/refs/heads/main/src/components/dashboard/public/fonts/fa-brand-400.orc	URLhaus	2026-12-03	status=online threat=malware_download
+http://38.87.116.168/00101010101001/morte.arm	URLhaus	2026-12-03	status=online threat=malware_download
+http://41.142.226.68:51769/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://61.53.133.147:36355/.i	URLhaus	2026-12-03	status=offline threat=malware_download
+https://raw.githubusercontent.com/Libing1999/Weather-app/refs/heads/master/images/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+http://220.198.113.20:51674/Mozi.m	URLhaus	2026-12-03	status=online threat=malware_download
+http://41.142.226.68:51769/Mozi.m	URLhaus	2026-12-03	status=online threat=malware_download
+http://169.58.51.106:8080/gm/bin?t=1796292373705459878	URLhaus	2026-12-03	status=online threat=malware_download
+http://41.142.226.68:51769/i	URLhaus	2026-12-03	status=online threat=malware_download
+http://220.198.113.20:51674/bin.sh	URLhaus	2026-12-03	status=online threat=malware_download
+http://95.137.131.111:38006/Mozi.m	URLhaus	2026-12-03	status=online threat=malware_download
+https://cdn.jsdelivr.net/gh/Avienma007/stg-cdn-1@main/stg.sh	URLhaus	2026-12-03	status=offline threat=malware_download
+http://95.137.182.55:45477/Mozi.m	URLhaus	2026-12-03	status=online threat=malware_download
+https://cdn.jsdelivr.net/gh/Avienma007/stg-cdn-1@main/docker.sh	URLhaus	2026-12-03	status=offline threat=malware_download
+https://raw.githubusercontent.com/Youssefkhaled74/Safaa-Shukry/refs/heads/main/assets/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+http://95.137.182.55:45477/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://120.84.213.92:49220/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://95.137.131.116:38934/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://95.137.182.55:45477/bin.sh	URLhaus	2026-12-03	status=online threat=malware_download
+https://raw.githubusercontent.com/navaneetsharma22/Password-Generator/refs/heads/main/images/public/fonts/fa-solid-600.ttf	URLhaus	2026-12-03	status=online threat=malware_download
+http://223.108.82.26:37026/.i	URLhaus	2026-12-03	status=online threat=malware_download
+http://kgrw6yu5.ceomutual.com.mx/?ublib=ef7cc812-...	OTX	2026-12-03	family=RtkAudioService | pulse='On-Chain and Out of Reach: ClickFix Campaign Delivers Windows and macOS Malware from the Blockchain' pulse_id=6b11a3d479fb2def922291aa
+http://dwvttcfp.nowfromhome.com/?ublib=	OTX	2026-12-03	family=RtkAudioService | pulse='On-Chain and Out of Reach: ClickFix Campaign Delivers Windows and macOS Malware from the Blockchain' pulse_id=6b11a3d479fb2def922291aa
+http://backbonedvariety.skin/ae-inst.	OTX	2026-12-03	family=RtkAudioService | pulse='On-Chain and Out of Reach: ClickFix Campaign Delivers Windows and macOS Malware from the Blockchain' pulse_id=6b11a3d479fb2def922291aa
+http://hegweagfvwqga.com/ws	OTX	2026-12-03	family=PavokwiLoader | pulse='PavokwiLoader' pulse_id=6b1161e6f8598b0db0e65dcf
+http://fgsdgeasbhjasg.com/ws	OTX	2026-12-03	family=PavokwiLoader | pulse='PavokwiLoader' pulse_id=6b1161e6f8598b0db0e65dcf
+https://www.emailcontact.com/stat/click.php?pl_id=6499&email=EMAIL&url=https://	OTX	2026-12-01	family=Protopterus | pulse='Protopterus: Surfacing Malware Targeting Azerbaijani Civil Society' pulse_id=6b0ed3cd1661e972aea20fa6
+https://pcstroretimmyfor4.com/tettabetta/*	OTX	2026-12-01	family=Protopterus | pulse='Protopterus: Surfacing Malware Targeting Azerbaijani Civil Society' pulse_id=6b0ed3cd1661e972aea20fa6
+https://pcstroretimmyfor4.com/mldkent	OTX	2026-12-01	family=Protopterus | pulse='Protopterus: Surfacing Malware Targeting Azerbaijani Civil Society' pulse_id=6b0ed3cd1661e972aea20fa6
+https://pcstroretimmyfor4.com/abourcurrenttask/*	OTX	2026-12-01	family=Protopterus | pulse='Protopterus: Surfacing Malware Targeting Azerbaijani Civil Society' pulse_id=6b0ed3cd1661e972aea20fa6
+https://m.needtowatchthelist.com/mldkent	OTX	2026-12-01	family=Protopterus | pulse='Protopterus: Surfacing Malware Targeting Azerbaijani Civil Society' pulse_id=6b0ed3cd1661e972aea20fa6
+https://m.needtowatchthelist.com/aboutcurrenttask/*	OTX	2026-12-01	family=Protopterus | pulse='Protopterus: Surfacing Malware Targeting Azerbaijani Civil Society' pulse_id=6b0ed3cd1661e972aea20fa6
+http://www.emailcontact.com/stat/click.php?pl_id=6499&email=EMAIL&url=https://	OTX	2026-12-01	family=Protopterus | pulse='Protopterus: Surfacing Malware Targeting Azerbaijani Civil Society' pulse_id=6b0ed3cd1661e972aea20fa6
+http://pcstroretimmyfor4.com/tettabetta/*	OTX	2026-12-01	family=Protopterus | pulse='Protopterus: Surfacing Malware Targeting Azerbaijani Civil Society' pulse_id=6b0ed3cd1661e972aea20fa6
+http://pcstroretimmyfor4.com/mldkent	OTX	2026-12-01	family=Protopterus | pulse='Protopterus: Surfacing Malware Targeting Azerbaijani Civil Society' pulse_id=6b0ed3cd1661e972aea20fa6
+http://pcstroretimmyfor4.com/abourcurrenttask/*	OTX	2026-12-01	family=Protopterus | pulse='Protopterus: Surfacing Malware Targeting Azerbaijani Civil Society' pulse_id=6b0ed3cd1661e972aea20fa6
+http://m.needtowatchthelist.com/mldkent	OTX	2026-12-01	family=Protopterus | pulse='Protopterus: Surfacing Malware Targeting Azerbaijani Civil Society' pulse_id=6b0ed3cd1661e972aea20fa6
+http://m.needtowatchthelist.com/aboutcurrenttask/*	OTX	2026-12-01	family=Protopterus | pulse='Protopterus: Surfacing Malware Targeting Azerbaijani Civil Society' pulse_id=6b0ed3cd1661e972aea20fa6
+https://mail.c1a2.top/dl/dsv2_py39_agent.7z	OTX	2026-12-03	family=DeviceSync | pulse='Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor' pulse_id=6b10ea30d28b5cb9d483a03c
+https://mail.c1a2.top/dl/7zr.exe	OTX	2026-12-03	family=DeviceSync | pulse='Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor' pulse_id=6b10ea30d28b5cb9d483a03c
+http://toolatedhs5dtr2pv6h5kdraneak5gs3sxrecqhoufc5e45edior7mqd.onion	OTX	2026-12-03	family=FROSTBITE | pulse='ShinyHunters Decoded: Imposters Vs. Returning Operators' pulse_id=6b1124bc0a825d34d3354a8a
+http://shnyhntww34phqoa6dcgnvps2yu7dlwzmy5lkvejwjdo6z7bmgshzayd.onion	OTX	2026-12-03	family=FROSTBITE | pulse='ShinyHunters Decoded: Imposters Vs. Returning Operators' pulse_id=6b1124bc0a825d34d3354a8a
+http://shinypogk4jjniry5qi7247tznop6mxdrdte2k6pdu5cyo43vdzmrwid.onion	OTX	2026-12-03	family=FROSTBITE | pulse='ShinyHunters Decoded: Imposters Vs. Returning Operators' pulse_id=6b1124bc0a825d34d3354a8a
+http://shinyazvxkdfoqmpht7xyqo2xa2vlqzzalkqqmkfq3nsfbinmkukhjad.onion	OTX	2026-12-03	family=FROSTBITE | pulse='ShinyHunters Decoded: Imposters Vs. Returning Operators' pulse_id=6b1124bc0a825d34d3354a8a
+https://velmontriq.net/hub/horizon/loadperf.dll	OTX	2026-12-03	family=PhotoCache | pulse='Fake GTA VI Malware Exposes MoggyDay Hub' pulse_id=6b11261b612407d871a4306a
+https://velmontriq.net/hub/gta6console/unlodctr.exe]	OTX	2026-12-03	family=PhotoCache | pulse='Fake GTA VI Malware Exposes MoggyDay Hub' pulse_id=6b11261b612407d871a4306a
+https://velmontriq.net/hub/gta6console/run]	OTX	2026-12-03	family=PhotoCache | pulse='Fake GTA VI Malware Exposes MoggyDay Hub' pulse_id=6b11261b612407d871a4306a
+https://velmontriq.net/hub/gta6console/loadperf.dll]	OTX	2026-12-03	family=PhotoCache | pulse='Fake GTA VI Malware Exposes MoggyDay Hub' pulse_id=6b11261b612407d871a4306a
+https://velmontriq.net/hub/	OTX	2026-12-03	family=PhotoCache | pulse='Fake GTA VI Malware Exposes MoggyDay Hub' pulse_id=6b11261b612407d871a4306a
+https://nimbuskeep.com/api/bootstrap	OTX	2026-12-03	family=PhotoCache | pulse='Fake GTA VI Malware Exposes MoggyDay Hub' pulse_id=6b11261b612407d871a4306a
+https://horizonlauncher.net/install.ps1'	OTX	2026-12-03	family=PhotoCache | pulse='Fake GTA VI Malware Exposes MoggyDay Hub' pulse_id=6b11261b612407d871a4306a
+https://horizonlauncher.net/install.ps1	OTX	2026-12-03	family=PhotoCache | pulse='Fake GTA VI Malware Exposes MoggyDay Hub' pulse_id=6b11261b612407d871a4306a
+https://dordola.com/hub/exparmor/	OTX	2026-12-03	family=PhotoCache | pulse='Fake GTA VI Malware Exposes MoggyDay Hub' pulse_id=6b11261b612407d871a4306a
+http://zmodrelay.com/hub/trainers/	OTX	2026-12-03	family=PhotoCache | pulse='Fake GTA VI Malware Exposes MoggyDay Hub' pulse_id=6b11261b612407d871a4306a
+http://velmontriq.net/hub/horizon/	OTX	2026-12-03	family=PhotoCache | pulse='Fake GTA VI Malware Exposes MoggyDay Hub' pulse_id=6b11261b612407d871a4306a
+http://velmontriq.net/hub/gta6console/	OTX	2026-12-03	family=PhotoCache | pulse='Fake GTA VI Malware Exposes MoggyDay Hub' pulse_id=6b11261b612407d871a4306a
+http://velmontriq.net/hub/antisocial/	OTX	2026-12-03	family=PhotoCache | pulse='Fake GTA VI Malware Exposes MoggyDay Hub' pulse_id=6b11261b612407d871a4306a
+http://velmontriq.net/hub/	OTX	2026-12-03	family=PhotoCache | pulse='Fake GTA VI Malware Exposes MoggyDay Hub' pulse_id=6b11261b612407d871a4306a
+http://snekblockdev.com/api/bootstrap	OTX	2026-12-03	family=PhotoCache | pulse='Fake GTA VI Malware Exposes MoggyDay Hub' pulse_id=6b11261b612407d871a4306a
+http://dordola.com/hub/exparmor/	OTX	2026-12-03	family=PhotoCache | pulse='Fake GTA VI Malware Exposes MoggyDay Hub' pulse_id=6b11261b612407d871a4306a
+http://cyberleakgta6.net/hub/gta6/	OTX	2026-12-03	family=PhotoCache | pulse='Fake GTA VI Malware Exposes MoggyDay Hub' pulse_id=6b11261b612407d871a4306a
+http://cyberleakgta6.net/hub/	OTX	2026-12-03	family=PhotoCache | pulse='Fake GTA VI Malware Exposes MoggyDay Hub' pulse_id=6b11261b612407d871a4306a

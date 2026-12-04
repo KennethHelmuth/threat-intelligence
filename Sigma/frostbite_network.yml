@@ -1,0 +1,39 @@
+title: Network Connection to Frostbite Infrastructure
+id: 0aa412bf-02fd-447f-9c1b-4d16083815da
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Frostbite.
+date: 2026-12-04
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - data-breach
+    - extortion
+    - frostbite
+    - malware.frostbite
+    - shinyhunters
+    - supply-chain-attacks
+    - voice-phishing
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'toolatedhs5dtr2pv6h5kdraneak5gs3sxrecqhoufc5e45edior7mqd.onion'
+        - 'shnyhntww34phqoa6dcgnvps2yu7dlwzmy5lkvejwjdo6z7bmgshzayd.onion'
+        - 'shinyazvxkdfoqmpht7xyqo2xa2vlqzzalkqqmkfq3nsfbinmkukhjad.onion'
+        - 'g5dvsobdytf36bla2rt6l7whv7yl3ewzc5dz2hkpl4r525tnyspa4ryd.onion'
+        - 'espeonsh2drryv4bsonur5ud7d6gooho2mvktqdmakdpoxkwwersinid.onion'
+        DestinationIp|contains:
+        - '91.215.85.22'
+        - '91.215.85.103'
+        - '91.202.4.68'
+        - '91.202.233.104'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

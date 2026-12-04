@@ -1,0 +1,32 @@
+title: DNS Query to Frostbite Domains
+id: fe3d9853-e534-4abb-a037-aacda158be29
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Frostbite.
+date: 2026-12-04
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - data-breach
+    - extortion
+    - frostbite
+    - malware.frostbite
+    - shinyhunters
+    - supply-chain-attacks
+    - voice-phishing
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'toolatedhs5dtr2pv6h5kdraneak5gs3sxrecqhoufc5e45edior7mqd.onion'
+        - 'shnyhntww34phqoa6dcgnvps2yu7dlwzmy5lkvejwjdo6z7bmgshzayd.onion'
+        - 'shinyazvxkdfoqmpht7xyqo2xa2vlqzzalkqqmkfq3nsfbinmkukhjad.onion'
+        - 'g5dvsobdytf36bla2rt6l7whv7yl3ewzc5dz2hkpl4r525tnyspa4ryd.onion'
+        - 'espeonsh2drryv4bsonur5ud7d6gooho2mvktqdmakdpoxkwwersinid.onion'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium
