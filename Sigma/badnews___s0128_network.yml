@@ -1,0 +1,32 @@
+title: Network Connection to Badnews - S0128 Infrastructure
+id: a2fb5e17-2802-4596-8579-400fe0186134
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Badnews - S0128.
+date: 2026-12-05
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - malware.badnews___s0128
+    - phishing campaigns
+    - powershell obfuscation
+    - protego
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'suparco.gov-pksupport.org'
+        - 'pieas.gov-pksupport.org'
+        - 'nr3c.gov-pksupport.org'
+        - 'mail.gov-pksupport.org'
+        - 'mail.baykartach.com'
+        - 'fia.gov-pksupport.org'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

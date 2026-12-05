@@ -1,0 +1,67 @@
+title: Network Connection to Multi Roblox Manager Infrastructure
+id: 7d1c752b-d787-42da-bf03-992b6822f69b
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Multi Roblox Manager.
+date: 2026-12-05
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - ai services targeting
+    - bloxshade
+    - browser extensions
+    - channel hijacking
+    - cookiedump
+    - copy games
+    - corelabs multi-account manager
+    - credential theft
+    - cryptocurrency theft
+    - dlss 5 for roblox
+    - game copier
+    - infostealers
+    - malware.multi_roblox_manager
+    - multi roblox
+    - multi roblox account
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'new.corelabs.vg'
+        - 'new.corelabs.at'
+        - 'zenith.guide'
+        - 'roshade.co'
+        - 'romulti.at'
+        - 'rodeep.io'
+        - 'robloxteammate.com'
+        - 'robloxmulti.pro'
+        - 'robloxmulti.com'
+        - 'roblox-kit.com'
+        - 'roblots.xyz'
+        - 'roblocl.pro'
+        - 'rbxtwice.xyz'
+        - 'rbxtools.st'
+        - 'rbxswitch.com'
+        - 'rbxss.cc'
+        - 'rbxshader.com'
+        - 'rbxroblox.net'
+        - 'rbxrash.cc'
+        - 'rbxnova.com'
+        - 'rbxnity.com'
+        - 'rbxnexus.net'
+        - 'rbxnexus.com'
+        - 'rbxmultiple.pro'
+        - 'rbxmulti.me'
+        - 'rbxmulti.guru'
+        - 'rbxmulti.fun'
+        - 'rbxmulti.at'
+        - 'rbxmod.st'
+        - 'rbxlighting.cc'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

@@ -1,0 +1,43 @@
+title: DNS Query to Openemr Domains
+id: 7e3897ef-9d52-47c3-9949-bf266839d108
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Openemr.
+date: 2026-12-05
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - command injection
+    - credential theft
+    - cve-2026-124446
+    - cve-2026-124450
+    - cve-2026-124469
+    - cve-2026-124488
+    - cve-2026-124490
+    - cve-2026-126443
+    - cve-2026-24849
+    - cve-2026-32238
+    - healthcare
+    - implant dropper
+    - malware.openemr
+    - openemr
+    - sql injection
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'stage.wpengine-parlaclinic.com'
+        - 'stage.wpengine-myloenergy.com'
+        - 'stage.wpengine-gastro.org'
+        - 'fedfxt5vxs5chrec7cnvgt.clarity-ms-analytics.com'
+        - 'wpengine-parlaclinic.com'
+        - 'wpengine-myloenergy.com'
+        - 'wpengine-gastro.org'
+        - 'clarity-ms-analytics.com'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium

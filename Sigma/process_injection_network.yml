@@ -1,0 +1,32 @@
+title: Network Connection to Process Injection Infrastructure
+id: f9abc07c-3fc6-4cbf-9f08-4d7220261b9f
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Process Injection.
+date: 2026-12-05
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - canon utility abuse
+    - dll sideloading
+    - email thread hijacking
+    - ldrinitializethunk
+    - malware.process_injection
+    - phantomscan
+    - process injection
+    - registry staging
+    - vbscript dropper
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'hip.dhfjrbackup.com'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

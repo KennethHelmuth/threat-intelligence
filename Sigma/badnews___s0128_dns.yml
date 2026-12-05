@@ -1,0 +1,30 @@
+title: DNS Query to Badnews - S0128 Domains
+id: 73fe9a6c-7d76-47d7-9aa0-601b92789744
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Badnews - S0128.
+date: 2026-12-05
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - malware.badnews___s0128
+    - phishing campaigns
+    - powershell obfuscation
+    - protego
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'suparco.gov-pksupport.org'
+        - 'pieas.gov-pksupport.org'
+        - 'nr3c.gov-pksupport.org'
+        - 'mail.gov-pksupport.org'
+        - 'mail.baykartach.com'
+        - 'fia.gov-pksupport.org'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium

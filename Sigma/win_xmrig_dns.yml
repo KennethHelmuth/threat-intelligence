@@ -1,0 +1,34 @@
+title: DNS Query to Win.Xmrig Domains
+id: 3fd7fc0a-e995-43e7-a4b9-a26ecf357854
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Win.Xmrig.
+date: 2026-12-05
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - malware.win.xmrig
+    - xmrig
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'z9zzecrcg2h.byd-writer-cargo.com'
+        - 'z9zzecrcg2h.dove-falkon-bootstrap.com'
+        - 'z9zzecrcg2h.soundcloud-cadbury-node.com'
+        - 'z9zzecrcg2h.kimi-legacy-cursor.com'
+        - 'z9zzecrcg2h.joe-statusbar-opnsense.com'
+        - 'byd-writer-cargo.com'
+        - 'dove-falkon-bootstrap.com'
+        - 'soundcloud-cadbury-node.com'
+        - 'kimi-legacy-cursor.com'
+        - 'joe-statusbar-opnsense.com'
+        - 'www.google.com.backend-beta.com'
+        - 'backend-beta.com'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium
