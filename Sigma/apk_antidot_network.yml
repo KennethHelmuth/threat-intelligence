@@ -1,0 +1,26 @@
+title: Network Connection to Apk.Antidot Infrastructure
+id: f3bd361c-23bc-4d84-b9e8-7324b4762b2a
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Apk.Antidot.
+date: 2026-12-06
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - Antidot
+    - malware.apk.antidot
+    - modat
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationIp|contains:
+        - '146.103.38.59'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium
