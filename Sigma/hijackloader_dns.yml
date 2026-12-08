@@ -1,0 +1,41 @@
+title: DNS Query to Hijackloader Domains
+id: 251ec168-9940-47e9-b492-927a5cbaa763
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Hijackloader.
+date: 2026-12-08
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - clickfix
+    - credential theft
+    - fake gaming sites
+    - gta vi
+    - hijackloader
+    - malware.hijackloader
+    - powershell
+    - redline stealer
+    - snappyclient
+    - social media ads
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'vicecity6.click'
+        - 'verify-cloud-domain.top'
+        - 'verify-cloud-domain.click'
+        - 'verify-cloud-domain.cfd'
+        - 'play-gta6.top'
+        - 'gtavi.icu'
+        - 'gtavi-play.xyz'
+        - 'gtavi-play.cfd'
+        - 'gta6world.world'
+        - 'coudflare.com'
+        - 'axenbyclick.cfd'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium

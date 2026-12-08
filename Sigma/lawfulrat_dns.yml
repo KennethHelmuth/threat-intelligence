@@ -1,0 +1,34 @@
+title: DNS Query to Lawfulrat Domains
+id: 24369d02-b4a8-4b68-857b-9e8e12bfe615
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Lawfulrat.
+date: 2026-12-08
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - amnesiastealer
+    - cryptocurrency theft
+    - infostealer
+    - lawfulrat
+    - macos
+    - macsync
+    - malware.lawfulrat
+    - remote access trojan
+    - rust
+    - tradingview lure
+    - virtual display
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'support.serevantaitalio.pro'
+        - 'serevantaitalio.pro'
+        - 'ministryofsound2026.digital'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium

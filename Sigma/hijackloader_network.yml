@@ -1,0 +1,45 @@
+title: Network Connection to Hijackloader Infrastructure
+id: f4e8c9d1-2b6e-4998-b7bb-1f936bc91efa
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Hijackloader.
+date: 2026-12-08
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - clickfix
+    - credential theft
+    - fake gaming sites
+    - gta vi
+    - hijackloader
+    - malware.hijackloader
+    - powershell
+    - redline stealer
+    - snappyclient
+    - social media ads
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'vicecity6.click'
+        - 'verify-cloud-domain.top'
+        - 'verify-cloud-domain.click'
+        - 'verify-cloud-domain.cfd'
+        - 'play-gta6.top'
+        - 'gtavi.icu'
+        - 'gtavi-play.xyz'
+        - 'gtavi-play.cfd'
+        - 'gta6world.world'
+        - 'coudflare.com'
+        - 'axenbyclick.cfd'
+        DestinationIp|contains:
+        - '212.43.157.20'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

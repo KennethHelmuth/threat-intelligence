@@ -1,0 +1,36 @@
+title: Network Connection to Lawfulrat Infrastructure
+id: 75b3fffb-234c-488d-987a-9c954e8b266f
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Lawfulrat.
+date: 2026-12-08
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - amnesiastealer
+    - cryptocurrency theft
+    - infostealer
+    - lawfulrat
+    - macos
+    - macsync
+    - malware.lawfulrat
+    - remote access trojan
+    - rust
+    - tradingview lure
+    - virtual display
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'support.serevantaitalio.pro'
+        - 'serevantaitalio.pro'
+        - 'ministryofsound2026.digital'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

@@ -1,0 +1,34 @@
+title: DNS Query to Sms Gateway Compromise Domains
+id: 1efe9306-cec5-4f8a-ae23-849e1f31673e
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Sms Gateway Compromise.
+date: 2026-12-08
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - claveúnica
+    - credential theft
+    - cve-2021-29441
+    - cve-2021-39226
+    - cve-2021-43798
+    - cve-2021-44228
+    - latin america
+    - malware.sms_gateway_compromise
+    - otp interception
+    - payment fraud
+    - phishing kit
+    - sms gateway compromise
+    - telegram bots
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'correos.cl-app.beer'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium

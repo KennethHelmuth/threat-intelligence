@@ -1,0 +1,24 @@
+title: DNS Query to Win.Darkcomet Domains
+id: d2e6e3a8-1ca5-4611-b224-0d2abf110652
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Win.Darkcomet.
+date: 2026-12-08
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - darkcomet
+    - malware.win.darkcomet
+    - mwdb
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'cw8e5rgx1o.localto.net'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium

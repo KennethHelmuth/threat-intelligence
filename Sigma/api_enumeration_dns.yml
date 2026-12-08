@@ -1,0 +1,31 @@
+title: DNS Query to Api Enumeration Domains
+id: d6880cc1-838b-4df9-986e-2d799e62fcd0
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Api Enumeration.
+date: 2026-12-08
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - api enumeration
+    - autonomous ai agent
+    - aws bedrock targeting
+    - cairn framework
+    - credential theft
+    - disposable accounts
+    - llm exploitation
+    - malware.api_enumeration
+    - ssrf attacks
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'a9feaa02.rbndr.us'
+        - 'a9fea9fe.rbndr.us'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium
