@@ -1,0 +1,35 @@
+title: Network Connection to Walletlink Infrastructure
+id: 91f24164-4d2f-4361-bbe6-9eeb65069b51
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Walletlink.
+date: 2026-12-11
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - ats engine
+    - banking fraud
+    - browser extension
+    - chrome extension
+    - clickfix
+    - malware.walletlink
+    - mitb
+    - walletlink
+    - web-inject
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'i5m.org'
+        - 'cdn2.info'
+        - 'sport9green2026.com'
+        - 'cnd-lin-2026.com'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

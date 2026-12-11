@@ -1,0 +1,55 @@
+title: Network Connection to Flashhill Infrastructure
+id: c71b8cb8-55d3-43f9-bf0c-a7b452d9e705
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Flashhill.
+date: 2026-12-11
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - bootkit
+    - china-nexus
+    - coldstart
+    - cve-2026-56164
+    - espionage
+    - fileless
+    - flashhill
+    - floatwire
+    - malware.flashhill
+    - netscaler
+    - peatwire
+    - phasewire
+    - plume castle
+    - regeorg.neo
+    - sharepoint
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationIp|contains:
+        - '76.132.44.17'
+        - '50.246.30.1'
+        - '24.113.137.50'
+        - '204.57.248.246'
+        - '2.249.119.198'
+        - '162.221.31.13'
+        - '149.75.160.10'
+        - '142.196.99.19'
+        - '141.134.17.224'
+        - '136.30.3.71'
+        - '136.25.55.216'
+        - '134.215.20.85'
+        - '108.204.95.81'
+        - '104.34.182.166'
+        - '104.33.27.217'
+        - '104.195.140.74'
+        - '104.190.218.248'
+        - '104.175.8.179'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

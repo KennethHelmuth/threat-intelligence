@@ -1,0 +1,45 @@
+title: Network Connection to Headache Infrastructure
+id: 1d3773ca-03fe-4c35-a428-d2dd53ff1b46
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Headache.
+date: 2026-12-11
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - darkdrop
+    - droidmain
+    - five poisons
+    - forkset
+    - gimmick
+    - headache
+    - macma
+    - malware.headache
+    - nightdoor
+    - nimplant
+    - pocostick
+    - protostar
+    - sliver
+    - smanager
+    - spear-phishing
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'file.tibetanmonasteries.com'
+        - 'cdn.jazenetworks.com'
+        - 'cdn.cloudshare.sbs'
+        - 'blog.tibetanmonasteries.com'
+        - 'tpech.gov.tw'
+        - 'echelonedge.com'
+        - 'tibetanmonasteries.com'
+        - 'tibet-library.shop'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

@@ -1,0 +1,30 @@
+title: Network Connection to Js.Shai Hulud Infrastructure
+id: 12174841-c5d7-4f13-a2c3-d213fe49531b
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Js.Shai Hulud.
+date: 2026-12-11
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - AIRSecurity
+    - Abra
+    - Github
+    - Hades
+    - Miasma
+    - Worm
+    - malware.js.shai_hulud
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'api.abra-cadabra.cfd'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

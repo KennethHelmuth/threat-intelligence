@@ -1,0 +1,39 @@
+title: DNS Query to Berserkguard Domains
+id: 464f0de1-5bea-4e98-ab95-a70e794d8d28
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Berserkguard.
+date: 2026-12-11
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - berserkguard
+    - clickfix
+    - counter-strike
+    - credential theft
+    - discord
+    - faceit
+    - gaming
+    - malware.berserkguard
+    - phishing
+    - shelbystream
+    - steam
+    - twitch
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'update-faceit.help'
+        - 'shelby-stream.com'
+        - 'randompanelinfo.online'
+        - 'facepunchclantable.com'
+        - 'faceitdota2verify.com'
+        - 'faceit.cc'
+        - 'faceit-hubs.com'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium

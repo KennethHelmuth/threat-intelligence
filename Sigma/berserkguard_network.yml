@@ -1,0 +1,46 @@
+title: Network Connection to Berserkguard Infrastructure
+id: 7077b698-4768-4054-9ad5-8ba1f6336e5d
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Berserkguard.
+date: 2026-12-11
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - berserkguard
+    - clickfix
+    - counter-strike
+    - credential theft
+    - discord
+    - faceit
+    - gaming
+    - malware.berserkguard
+    - phishing
+    - shelbystream
+    - steam
+    - twitch
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'update-faceit.help'
+        - 'shelby-stream.com'
+        - 'randompanelinfo.online'
+        - 'facepunchclantable.com'
+        - 'faceitdota2verify.com'
+        - 'faceit.cc'
+        - 'faceit-hubs.com'
+        DestinationIp|contains:
+        - '94.26.90.90'
+        - '94.26.90.57'
+        - '91.92.34.194'
+        - '150.241.94.206'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

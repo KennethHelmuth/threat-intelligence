@@ -1,0 +1,36 @@
+title: DNS Query to Nvalt Domains
+id: 6b69cb6c-ee9c-4f07-a70e-9e3c6c2bf23c
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Nvalt.
+date: 2026-12-11
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - cryptocurrency wallet theft
+    - customer complaint lure
+    - donut
+    - malware.nvalt
+    - multi-stage infection
+    - nvalt
+    - phishing campaign
+    - purehvnc
+    - python-based rmm
+    - remote access trojan
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'www.drivewindows.com'
+        - 'api.nvalt-manager.com'
+        - 'viewinvoicepdf.com'
+        - 'travelbuildmarketing.com'
+        - 'michaelstudiolab.com'
+        - 'mailgoogle.net'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium

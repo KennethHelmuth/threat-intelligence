@@ -1,0 +1,43 @@
+title: DNS Query to Headache Domains
+id: 3a015a42-9798-47a4-9056-c76533f956dc
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Headache.
+date: 2026-12-11
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - darkdrop
+    - droidmain
+    - five poisons
+    - forkset
+    - gimmick
+    - headache
+    - macma
+    - malware.headache
+    - nightdoor
+    - nimplant
+    - pocostick
+    - protostar
+    - sliver
+    - smanager
+    - spear-phishing
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'file.tibetanmonasteries.com'
+        - 'cdn.jazenetworks.com'
+        - 'cdn.cloudshare.sbs'
+        - 'blog.tibetanmonasteries.com'
+        - 'tpech.gov.tw'
+        - 'echelonedge.com'
+        - 'tibetanmonasteries.com'
+        - 'tibet-library.shop'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium

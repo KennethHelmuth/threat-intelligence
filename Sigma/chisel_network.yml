@@ -1,0 +1,54 @@
+title: Network Connection to Chisel Infrastructure
+id: b7c47ceb-d428-4010-889d-cc1324e12ba4
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Chisel.
+date: 2026-12-11
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - active-directory
+    - artex
+    - autonomous-ai-agent
+    - azure-compromise
+    - chisel
+    - coercer
+    - cyberstrikeai
+    - financial-theft
+    - godpotato
+    - impacket
+    - kerbrute
+    - kubernetes
+    - malware.chisel
+    - micro-lending
+    - sql-server
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationIp|contains:
+        - '38.55.150.245'
+        - '23.153.36.230'
+        - '23.153.36.167'
+        - '23.132.132.70'
+        - '23.132.132.45'
+        - '23.132.132.30'
+        - '23.132.132.134'
+        - '186.244.247.196'
+        - '186.241.121.142'
+        - '182.16.82.194'
+        - '156.240.9.93'
+        - '156.238.235.191'
+        - '156.233.235.221'
+        - '154.36.161.241'
+        - '148.66.59.46'
+        - '148.66.13.70'
+        - '148.66.13.106'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

@@ -1,0 +1,32 @@
+title: DNS Query to Phantompulse Domains
+id: 475d845a-4e73-4227-9d43-9f383657898f
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Phantompulse.
+date: 2026-12-11
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - anti-analysis
+    - blockchain c2
+    - cryptocurrency wallet
+    - ethereum
+    - loader
+    - malware.phantompulse
+    - phantompulse
+    - powershell persistence
+    - psbridge
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'sergifdhs.com'
+        - 'fddddee32.com'
+        - 'panel.fefea22134.net'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium

@@ -1,0 +1,30 @@
+title: DNS Query to Downthedrain Domains
+id: 5224db14-b833-4526-b6d1-4c34cd719bdf
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Downthedrain.
+date: 2026-12-11
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - clickfix
+    - credential theft
+    - downthedrain
+    - fake captcha
+    - infostealer
+    - macfinger
+    - mach-o
+    - macos
+    - malware.downthedrain
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'fern-moss-fiofkayn.pro'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium

@@ -1,0 +1,55 @@
+title: Network Connection to Session-Hijacking Infrastructure
+id: a159bdcc-1c16-4007-a0e3-a4c6902b25a2
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Session-Hijacking.
+date: 2026-12-11
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - adversary-in-the-middle
+    - anthropic-impersonation
+    - credential-theft
+    - dns-over-https
+    - malware.session_hijacking
+    - mfa-bypass
+    - phishing
+    - reverse-proxy
+    - session-hijacking
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'workforibm.com'
+        - 'work-meta.com'
+        - 'us968web-zoom.us'
+        - 'ulitllu.icu'
+        - 'shifts.icu'
+        - 'sharefilepoint.com'
+        - 'rsvpevents-connect.com'
+        - 'rsvpconnect-events.com'
+        - 'rspvsigninapp.icu'
+        - 'promiseroastco.mom'
+        - 'offcevent-auth.com'
+        - 'moleskine.mom'
+        - 'gle-access-eventregister.icu'
+        - 'ggolshhk.icu'
+        - 'ggoawls.icu'
+        - 'ggoadlp.icu'
+        - 'ggkjisle.icu'
+        - 'ggioawk.icu'
+        - 'ggheshzr.icu'
+        - 'gfmzrsj.icu'
+        - 'com-access-sharepoint.com'
+        - 'auth-officecareers.com'
+        DestinationIp|contains:
+        - '23.27.120.151'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

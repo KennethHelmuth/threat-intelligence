@@ -1,0 +1,35 @@
+title: Network Connection to Downthedrain Infrastructure
+id: 82cb473d-506e-4b48-b32a-6f8a0709d1e4
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Downthedrain.
+date: 2026-12-11
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - clickfix
+    - credential theft
+    - downthedrain
+    - fake captcha
+    - infostealer
+    - macfinger
+    - mach-o
+    - macos
+    - malware.downthedrain
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'fern-moss-fiofkayn.pro'
+        DestinationIp|contains:
+        - '83.141.88.113'
+        - '2.56.127.220'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

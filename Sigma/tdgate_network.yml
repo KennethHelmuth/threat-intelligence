@@ -1,0 +1,40 @@
+title: Network Connection to Tdgate Infrastructure
+id: 19f68fa7-a235-484a-b755-53524865a57b
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Tdgate.
+date: 2026-12-11
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - asp.net exploitation
+    - cobalt strike
+    - credential harvesting
+    - cve-2026-142748
+    - iis servers
+    - machine keys
+    - mallox
+    - malware.tdgate
+    - nemesiis
+    - nukerat
+    - persistence mechanisms
+    - tdgate
+    - web shells
+    - xmrig
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - '888317.xyz'
+        DestinationIp|contains:
+        - '45.248.9.172'
+        - '149.104.111.71'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

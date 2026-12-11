@@ -20026,3 +20026,400 @@
 185.87.121.140	OTX	2026-12-05	family=api enumeration | pulse='Autonomous AI Agent Attack on Perplexity' pulse_id=6b13c8f1bbe34cba97a00721
 159.86.136.5	OTX	2026-12-05	family=api enumeration | pulse='Autonomous AI Agent Attack on Perplexity' pulse_id=6b13c8f1bbe34cba97a00721
 14.99.110.22	OTX	2026-12-05	family=api enumeration | pulse='Autonomous AI Agent Attack on Perplexity' pulse_id=6b13c8f1bbe34cba97a00721
+149.245.195.45:8001	ThreatFox	2026-12-11	family=elf.aisuru | confidence=100% threat=botnet_cc
+124.222.94.9:8085	ThreatFox	2026-12-11	family=win.vshell | confidence=100% threat=botnet_cc
+107.150.25.65:53377	ThreatFox	2026-12-11	family=win.vshell | confidence=100% threat=botnet_cc
+106.53.68.201:19999	ThreatFox	2026-12-11	family=win.vshell | confidence=100% threat=botnet_cc
+103.146.124.104:10000	ThreatFox	2026-12-11	family=win.vshell | confidence=100% threat=botnet_cc
+43.110.57.103:80	ThreatFox	2026-12-11	family=win.vshell | confidence=80% threat=botnet_cc
+94.231.206.105:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=45% threat=botnet_cc
+65.49.1.169:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=45% threat=botnet_cc
+65.49.1.26:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=45% threat=botnet_cc
+65.49.1.168:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=45% threat=botnet_cc
+65.49.1.33:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=45% threat=botnet_cc
+65.49.1.31:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=45% threat=botnet_cc
+129.226.185.23:8787	ThreatFox	2026-12-11	family=unknown | confidence=80% threat=botnet_cc
+65.49.1.34:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=45% threat=botnet_cc
+66.228.53.157:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=45% threat=botnet_cc
+66.175.213.4:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=45% threat=botnet_cc
+66.132.172.214:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=45% threat=botnet_cc
+66.228.53.162:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=45% threat=botnet_cc
+66.228.53.46:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=45% threat=botnet_cc
+66.228.53.204:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=45% threat=botnet_cc
+66.228.53.174:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=45% threat=botnet_cc
+74.235.141.7:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=45% threat=botnet_cc
+69.5.169.150:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=45% threat=botnet_cc
+66.228.53.78:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=45% threat=botnet_cc
+78.81.134.25:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=45% threat=botnet_cc
+87.120.245.51:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=45% threat=botnet_cc
+89.248.172.11:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=45% threat=botnet_cc
+89.117.41.68:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=45% threat=botnet_cc
+87.236.176.144:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=45% threat=botnet_cc
+91.196.152.159:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=45% threat=botnet_cc
+91.231.89.225:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=45% threat=botnet_cc
+91.231.89.124:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=45% threat=botnet_cc
+91.230.168.164:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=45% threat=botnet_cc
+94.231.206.116:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=45% threat=botnet_cc
+96.44.162.52:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=45% threat=botnet_cc
+95.137.137.209:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=45% threat=botnet_cc
+94.231.206.22:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=45% threat=botnet_cc
+107.150.106.55:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=55% threat=botnet_cc
+134.82.68.33:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=55% threat=botnet_cc
+133.232.86.212:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=55% threat=botnet_cc
+151.243.11.146:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=55% threat=botnet_cc
+138.197.15.182:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=55% threat=botnet_cc
+159.223.172.147:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=55% threat=botnet_cc
+157.245.132.234:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=55% threat=botnet_cc
+172.236.228.197:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=55% threat=botnet_cc
+165.154.202.221:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=55% threat=botnet_cc
+178.128.84.112:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=55% threat=botnet_cc
+185.233.166.156:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=55% threat=botnet_cc
+181.224.223.20:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=55% threat=botnet_cc
+181.224.223.146:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=55% threat=botnet_cc
+216.244.194.48:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=55% threat=botnet_cc
+200.81.181.12:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=55% threat=botnet_cc
+200.81.165.117:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=55% threat=botnet_cc
+216.244.228.135:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=55% threat=botnet_cc
+3.131.220.121:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=55% threat=botnet_cc
+216.244.245.78:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=55% threat=botnet_cc
+35.210.17.107:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=55% threat=botnet_cc
+35.210.122.87:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=55% threat=botnet_cc
+45.79.149.61:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=55% threat=botnet_cc
+45.61.162.116:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=55% threat=botnet_cc
+45.152.167.167:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=55% threat=botnet_cc
+45.79.181.179:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=55% threat=botnet_cc
+85.217.149.28:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=55% threat=botnet_cc
+85.217.140.28:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=55% threat=botnet_cc
+78.128.113.102:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=55% threat=botnet_cc
+85.217.149.32:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=55% threat=botnet_cc
+142.93.33.83:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=65% threat=botnet_cc
+172.105.128.13:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=65% threat=botnet_cc
+172.235.41.203:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=65% threat=botnet_cc
+190.142.99.94:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=65% threat=botnet_cc
+185.12.59.118:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=65% threat=botnet_cc
+177.136.35.223:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=65% threat=botnet_cc
+216.244.228.199:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=65% threat=botnet_cc
+216.244.194.164:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=65% threat=botnet_cc
+216.180.246.102:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=65% threat=botnet_cc
+206.189.71.156:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=65% threat=botnet_cc
+45.154.77.66:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=65% threat=botnet_cc
+34.78.221.76:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=65% threat=botnet_cc
+216.244.254.155:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=65% threat=botnet_cc
+64.227.54.228:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=65% threat=botnet_cc
+66.228.40.100:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=65% threat=botnet_cc
+66.132.172.191:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=65% threat=botnet_cc
+65.49.1.29:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=65% threat=botnet_cc
+85.193.69.170:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=65% threat=botnet_cc
+172.236.228.222:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+200.81.170.96:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+2.180.244.4:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+200.81.191.117:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+200.81.182.12:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+45.79.143.127:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+217.113.30.210:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+216.180.246.197:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+78.81.255.113:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+45.79.149.50:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+64.23.221.225:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+200.8.238.54:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+188.191.144.63:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+200.81.181.122:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+65.49.1.24:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+84.241.14.41:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+66.132.224.232:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+189.68.192.169:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+197.158.19.125:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+43.129.160.48:8787	ThreatFox	2026-12-11	family=unknown | confidence=80% threat=botnet_cc
+216.244.245.112:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+66.132.195.110:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+45.198.224.125:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+45.176.46.48:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+200.81.183.151:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+137.184.194.253:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+198.199.87.111:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+190.97.197.83:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+117.199.129.4:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+86.54.31.38:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+207.154.250.116:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+43.153.118.75:8084	ThreatFox	2026-12-11	family=win.vshell | confidence=80% threat=botnet_cc
+71.6.135.131:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+66.132.159.107:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+65.49.1.162:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+86.54.31.40:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+66.132.195.60:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+66.132.172.134:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+66.132.159.109:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+167.172.131.79:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+5.237.92.215:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+20.240.184.42:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+197.158.37.210:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+194.50.235.140:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+66.132.195.186:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+66.132.172.208:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+66.132.224.237:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+206.189.161.217:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+197.158.56.44:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+94.102.49.190:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+103.47.145.180:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+198.37.119.70:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+117.200.173.251:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+198.44.7.79:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+80.66.66.66:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+106.54.241.250:443	ThreatFox	2026-12-11	family=win.vshell | confidence=80% threat=botnet_cc
+23.227.203.213:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+103.136.147.182:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+91.92.40.12:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+114.35.131.235:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+63.176.8.218:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+167.86.122.185:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=75% threat=botnet_cc
+103.118.244.99:18082	ThreatFox	2026-12-11	family=unknown | confidence=75% threat=botnet_cc
+103.121.92.101:443	ThreatFox	2026-12-11	family=unknown | confidence=50% threat=botnet_cc
+103.213.244.229:8894	ThreatFox	2026-12-11	family=unknown | confidence=75% threat=botnet_cc
+103.213.248.90:443	ThreatFox	2026-12-11	family=unknown | confidence=50% threat=botnet_cc
+107.151.212.182:8787	ThreatFox	2026-12-11	family=unknown | confidence=50% threat=botnet_cc
+108.186.130.155:443	ThreatFox	2026-12-11	family=unknown | confidence=50% threat=botnet_cc
+137.175.93.206:80	ThreatFox	2026-12-11	family=unknown | confidence=75% threat=botnet_cc
+137.175.93.206:443	ThreatFox	2026-12-11	family=unknown | confidence=75% threat=botnet_cc
+137.220.205.38:8787	ThreatFox	2026-12-11	family=unknown | confidence=75% threat=botnet_cc
+141.105.65.146:18443	ThreatFox	2026-12-11	family=unknown | confidence=75% threat=botnet_cc
+148.66.60.58:8787	ThreatFox	2026-12-11	family=unknown | confidence=75% threat=botnet_cc
+150.230.221.98:443	ThreatFox	2026-12-11	family=unknown | confidence=75% threat=botnet_cc
+161.189.96.191:30006	ThreatFox	2026-12-11	family=unknown | confidence=75% threat=botnet_cc
+175.178.235.204:8787	ThreatFox	2026-12-11	family=unknown | confidence=75% threat=botnet_cc
+177.3.94.46:443	ThreatFox	2026-12-11	family=unknown | confidence=75% threat=botnet_cc
+189.13.220.52:80	ThreatFox	2026-12-11	family=unknown | confidence=75% threat=botnet_cc
+216.150.1.1:443	ThreatFox	2026-12-11	family=unknown | confidence=50% threat=botnet_cc
+23.231.55.169:8787	ThreatFox	2026-12-11	family=unknown | confidence=50% threat=botnet_cc
+27.124.45.169:2096	ThreatFox	2026-12-11	family=unknown | confidence=75% threat=botnet_cc
+31.59.220.200:8443	ThreatFox	2026-12-11	family=unknown | confidence=75% threat=botnet_cc
+43.157.203.24:443	ThreatFox	2026-12-11	family=unknown | confidence=75% threat=botnet_cc
+43.172.74.135:443	ThreatFox	2026-12-11	family=unknown | confidence=75% threat=botnet_cc
+44.214.84.112:8787	ThreatFox	2026-12-11	family=unknown | confidence=75% threat=botnet_cc
+47.82.155.224:9527	ThreatFox	2026-12-11	family=unknown | confidence=75% threat=botnet_cc
+49.234.190.66:8787	ThreatFox	2026-12-11	family=unknown | confidence=75% threat=botnet_cc
+69.30.206.84:8080	ThreatFox	2026-12-11	family=unknown | confidence=75% threat=botnet_cc
+8.217.188.133:8787	ThreatFox	2026-12-11	family=unknown | confidence=75% threat=botnet_cc
+124.223.164.226:4782	ThreatFox	2026-12-11	family=win.quasar_rat | confidence=80% threat=botnet_cc
+149.41.192.87:8787	ThreatFox	2026-12-11	family=unknown | confidence=80% threat=botnet_cc
+172.104.53.133:8787	ThreatFox	2026-12-11	family=unknown | confidence=80% threat=botnet_cc
+106.52.100.178:31337	ThreatFox	2026-12-11	family=win.sliver | confidence=80% threat=botnet_cc
+8.163.109.106:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=100% threat=botnet_cc
+40.160.254.228:80	ThreatFox	2026-12-11	family=win.adaptix_c2 | confidence=100% threat=botnet_cc
+40.160.254.228:8080	ThreatFox	2026-12-11	family=win.adaptix_c2 | confidence=100% threat=botnet_cc
+18.139.222.223:443	ThreatFox	2026-12-11	family=win.vshell | confidence=80% threat=botnet_cc
+139.186.35.13:8080	ThreatFox	2026-12-11	family=unknown | confidence=80% threat=botnet_cc
+201.79.98.224:443	ThreatFox	2026-12-11	family=win.sliver | confidence=80% threat=botnet_cc
+47.104.243.185:443	ThreatFox	2026-12-11	family=win.vshell | confidence=80% threat=botnet_cc
+23.94.145.136:80	ThreatFox	2026-12-11	family=win.romulus_loader | confidence=100% threat=botnet_cc
+54.168.230.127:443	ThreatFox	2026-12-11	family=unknown | confidence=100% threat=botnet_cc
+47.92.76.201:8787	ThreatFox	2026-12-11	family=unknown | confidence=100% threat=botnet_cc
+51.79.19.228:8443	ThreatFox	2026-12-11	family=unknown | confidence=100% threat=botnet_cc
+86.107.101.35:8888	ThreatFox	2026-12-11	family=unknown | confidence=100% threat=botnet_cc
+106.55.249.127:8443	ThreatFox	2026-12-11	family=unknown | confidence=100% threat=botnet_cc
+111.68.9.210:8787	ThreatFox	2026-12-11	family=unknown | confidence=100% threat=botnet_cc
+112.213.123.18:8443	ThreatFox	2026-12-11	family=unknown | confidence=100% threat=botnet_cc
+125.20.50.66:8787	ThreatFox	2026-12-11	family=unknown | confidence=100% threat=botnet_cc
+177.3.93.42:9443	ThreatFox	2026-12-11	family=unknown | confidence=100% threat=botnet_cc
+182.126.192.25:8787	ThreatFox	2026-12-11	family=unknown | confidence=100% threat=botnet_cc
+43.254.166.28:8787	ThreatFox	2026-12-11	family=unknown | confidence=100% threat=botnet_cc
+154.12.94.161:8078	ThreatFox	2026-12-11	family=unknown | confidence=100% threat=botnet_cc
+45.207.231.100:8888	ThreatFox	2026-12-11	family=unknown | confidence=100% threat=botnet_cc
+45.207.231.20:8888	ThreatFox	2026-12-11	family=unknown | confidence=100% threat=botnet_cc
+45.207.231.59:8888	ThreatFox	2026-12-11	family=unknown | confidence=100% threat=botnet_cc
+45.207.231.77:8888	ThreatFox	2026-12-11	family=unknown | confidence=100% threat=botnet_cc
+23.29.114.58:8443	ThreatFox	2026-12-11	family=unknown | confidence=100% threat=botnet_cc
+45.15.179.19:8443	ThreatFox	2026-12-11	family=unknown | confidence=100% threat=botnet_cc
+45.15.184.222:8443	ThreatFox	2026-12-11	family=unknown | confidence=100% threat=botnet_cc
+82.25.63.112:8443	ThreatFox	2026-12-11	family=unknown | confidence=100% threat=botnet_cc
+87.58.197.34:8443	ThreatFox	2026-12-11	family=unknown | confidence=100% threat=botnet_cc
+89.125.255.119:8443	ThreatFox	2026-12-11	family=unknown | confidence=100% threat=botnet_cc
+45.32.111.115:443	ThreatFox	2026-12-11	family=win.vshell | confidence=80% threat=botnet_cc
+201.79.110.30:8787	ThreatFox	2026-12-11	family=unknown | confidence=80% threat=botnet_cc
+35.240.178.188:443	ThreatFox	2026-12-11	family=win.sliver | confidence=80% threat=botnet_cc
+124.221.141.62:443	ThreatFox	2026-12-11	family=win.vshell | confidence=80% threat=botnet_cc
+43.143.10.50:3790	ThreatFox	2026-12-11	family=win.meterpreter | confidence=80% threat=botnet_cc
+106.52.32.27:8787	ThreatFox	2026-12-11	family=unknown | confidence=80% threat=botnet_cc
+40.160.254.228:443	ThreatFox	2026-12-11	family=win.adaptix_c2 | confidence=100% threat=botnet_cc
+8.163.109.106:8080	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=100% threat=botnet_cc
+8.163.109.106:443	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=100% threat=botnet_cc
+168.107.70.56:8787	ThreatFox	2026-12-11	family=unknown | confidence=80% threat=botnet_cc
+119.45.27.30:8787	ThreatFox	2026-12-11	family=unknown | confidence=80% threat=botnet_cc
+120.48.19.37:8084	ThreatFox	2026-12-11	family=win.vshell | confidence=80% threat=botnet_cc
+1.92.101.103:60000	ThreatFox	2026-12-11	family=win.vshell | confidence=80% threat=botnet_cc
+139.59.252.149:443	ThreatFox	2026-12-11	family=win.vshell | confidence=80% threat=botnet_cc
+129.221.197.245:8787	ThreatFox	2026-12-11	family=unknown | confidence=80% threat=botnet_cc
+166.1.249.218:9000	ThreatFox	2026-12-11	family=elf.xmrig | confidence=50% threat=payload_delivery
+43.155.2.132:8787	ThreatFox	2026-12-11	family=unknown | confidence=80% threat=botnet_cc
+147.189.131.206:8080	ThreatFox	2026-12-11	family=elf.xmrig | confidence=75% threat=payload_delivery
+51.161.204.231:8080	ThreatFox	2026-12-11	family=elf.xmrig | confidence=75% threat=payload_delivery
+209.99.187.94:443	ThreatFox	2026-12-11	family=elf.xmrig | confidence=75% threat=payload_delivery
+147.189.131.67:8080	ThreatFox	2026-12-11	family=elf.xmrig | confidence=75% threat=payload_delivery
+166.1.249.218:443	ThreatFox	2026-12-11	family=elf.xmrig | confidence=75% threat=payload_delivery
+82.156.146.167:3333	ThreatFox	2026-12-11	family=unknown | confidence=80% threat=botnet_cc
+154.8.234.142:8787	ThreatFox	2026-12-11	family=unknown | confidence=80% threat=botnet_cc
+1.92.146.52:8888	ThreatFox	2026-12-11	family=unknown | confidence=80% threat=botnet_cc
+101.126.90.250:443	ThreatFox	2026-12-11	family=win.sliver | confidence=80% threat=botnet_cc
+213.35.127.65:8787	ThreatFox	2026-12-11	family=unknown | confidence=80% threat=botnet_cc
+217.216.114.107:8787	ThreatFox	2026-12-11	family=unknown | confidence=80% threat=botnet_cc
+8.138.174.94:443	ThreatFox	2026-12-11	family=win.vshell | confidence=80% threat=botnet_cc
+194.233.82.167:8787	ThreatFox	2026-12-11	family=unknown | confidence=80% threat=botnet_cc
+47.117.119.55:443	ThreatFox	2026-12-11	family=win.vshell | confidence=80% threat=botnet_cc
+43.161.245.213:8084	ThreatFox	2026-12-11	family=win.vshell | confidence=80% threat=botnet_cc
+47.108.227.122:443	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=100% threat=botnet_cc
+47.108.227.122:8080	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=100% threat=botnet_cc
+111.229.47.212:8084	ThreatFox	2026-12-11	family=win.vshell | confidence=80% threat=botnet_cc
+111.229.47.212:8083	ThreatFox	2026-12-11	family=win.vshell | confidence=80% threat=botnet_cc
+94.26.36.203:8443	ThreatFox	2026-12-11	family=win.adaptix_c2 | confidence=75% threat=botnet_cc
+8.163.247.192:2332	ThreatFox	2026-12-11	family=win.remcos | confidence=75% threat=botnet_cc
+8.134.63.51:705	ThreatFox	2026-12-11	family=win.remcos | confidence=75% threat=botnet_cc
+64.205.179.88:21937	ThreatFox	2026-12-11	family=win.remcos | confidence=75% threat=botnet_cc
+62.234.18.186:8082	ThreatFox	2026-12-11	family=win.vshell | confidence=75% threat=botnet_cc
+52.69.134.119:80	ThreatFox	2026-12-11	family=win.brute_ratel_c4 | confidence=75% threat=botnet_cc
+5.163.166.178:443	ThreatFox	2026-12-11	family=win.havoc | confidence=75% threat=botnet_cc
+49.233.183.46:21945	ThreatFox	2026-12-11	family=win.remcos | confidence=75% threat=botnet_cc
+47.80.10.71:8082	ThreatFox	2026-12-11	family=win.vshell | confidence=75% threat=botnet_cc
+46.246.6.24:8848	ThreatFox	2026-12-11	family=win.dcrat | confidence=75% threat=botnet_cc
+46.246.84.20:8090	ThreatFox	2026-12-11	family=win.dcrat | confidence=75% threat=botnet_cc
+152.136.136.130:3333	ThreatFox	2026-12-11	family=unknown | confidence=80% threat=botnet_cc
+45.195.197.233:3000	ThreatFox	2026-12-11	family=unknown | confidence=75% threat=botnet_cc
+43.142.141.201:21903	ThreatFox	2026-12-11	family=win.remcos | confidence=75% threat=botnet_cc
+211.159.223.14:21981	ThreatFox	2026-12-11	family=win.remcos | confidence=75% threat=botnet_cc
+211.159.223.14:21999	ThreatFox	2026-12-11	family=win.remcos | confidence=75% threat=botnet_cc
+20.204.61.204:21905	ThreatFox	2026-12-11	family=win.remcos | confidence=75% threat=botnet_cc
+199.190.45.20:21967	ThreatFox	2026-12-11	family=win.remcos | confidence=75% threat=botnet_cc
+186.169.44.202:5010	ThreatFox	2026-12-11	family=win.asyncrat | confidence=75% threat=botnet_cc
+186.169.44.202:5011	ThreatFox	2026-12-11	family=win.asyncrat | confidence=75% threat=botnet_cc
+186.169.44.202:5012	ThreatFox	2026-12-11	family=win.asyncrat | confidence=75% threat=botnet_cc
+186.169.44.202:5020	ThreatFox	2026-12-11	family=win.dcrat | confidence=75% threat=botnet_cc
+186.169.44.202:5025	ThreatFox	2026-12-11	family=win.dcrat | confidence=75% threat=botnet_cc
+178.128.14.67:4321	ThreatFox	2026-12-11	family=win.adaptix_c2 | confidence=75% threat=botnet_cc
+162.128.165.11:21945	ThreatFox	2026-12-11	family=win.remcos | confidence=75% threat=botnet_cc
+157.254.194.69:56802	ThreatFox	2026-12-11	family=win.pure_rat | confidence=75% threat=botnet_cc
+154.39.97.220:3547	ThreatFox	2026-12-11	family=win.remcos | confidence=75% threat=botnet_cc
+139.180.212.190:80	ThreatFox	2026-12-11	family=unknown | confidence=80% threat=botnet_cc
+150.129.42.197:21925	ThreatFox	2026-12-11	family=win.remcos | confidence=75% threat=botnet_cc
+149.245.193.200:56001	ThreatFox	2026-12-11	family=win.pure_rat | confidence=75% threat=botnet_cc
+149.245.193.200:56003	ThreatFox	2026-12-11	family=win.pure_rat | confidence=75% threat=botnet_cc
+149.245.193.200:7707	ThreatFox	2026-12-11	family=win.asyncrat | confidence=75% threat=botnet_cc
+146.103.43.124:9443	ThreatFox	2026-12-11	family=win.netsupportmanager_rat | confidence=75% threat=botnet_cc
+147.45.37.78:40080	ThreatFox	2026-12-11	family=win.havoc | confidence=75% threat=botnet_cc
+129.28.26.202:21939	ThreatFox	2026-12-11	family=win.remcos | confidence=75% threat=botnet_cc
+128.90.63.96:4444	ThreatFox	2026-12-11	family=win.asyncrat | confidence=75% threat=botnet_cc
+103.170.155.77:34321	ThreatFox	2026-12-11	family=win.adaptix_c2 | confidence=75% threat=botnet_cc
+102.135.110.75:56003	ThreatFox	2026-12-11	family=win.pure_rat | confidence=75% threat=botnet_cc
+102.135.110.75:56001	ThreatFox	2026-12-11	family=win.pure_rat | confidence=75% threat=botnet_cc
+47.93.159.68:8888	ThreatFox	2026-12-11	family=win.sliver | confidence=80% threat=botnet_cc
+43.143.89.106:8084	ThreatFox	2026-12-11	family=win.vshell | confidence=80% threat=botnet_cc
+120.26.7.178:8443	ThreatFox	2026-12-11	family=win.sliver | confidence=80% threat=botnet_cc
+8.149.238.222:6606	ThreatFox	2026-12-11	family=win.asyncrat | confidence=80% threat=botnet_cc
+47.243.29.3:31337	ThreatFox	2026-12-11	family=win.sliver | confidence=80% threat=botnet_cc
+157.245.198.134:8080	ThreatFox	2026-12-11	family=win.havoc | confidence=80% threat=botnet_cc
+120.53.18.188:8787	ThreatFox	2026-12-11	family=unknown | confidence=80% threat=botnet_cc
+47.94.8.197:443	ThreatFox	2026-12-11	family=win.vshell | confidence=80% threat=botnet_cc
+13.212.89.233:8787	ThreatFox	2026-12-11	family=unknown | confidence=80% threat=botnet_cc
+136.85.56.235:4321	ThreatFox	2026-12-11	family=win.adaptix_c2 | confidence=80% threat=botnet_cc
+81.71.123.129:8848	ThreatFox	2026-12-11	family=win.vshell | confidence=80% threat=botnet_cc
+81.71.123.129:8443	ThreatFox	2026-12-11	family=win.vshell | confidence=80% threat=botnet_cc
+119.45.224.180:8787	ThreatFox	2026-12-11	family=unknown | confidence=80% threat=botnet_cc
+112.126.84.212:8080	ThreatFox	2026-12-11	family=unknown | confidence=80% threat=botnet_cc
+110.42.6.177:3333	ThreatFox	2026-12-11	family=unknown | confidence=80% threat=botnet_cc
+8.138.91.224:8443	ThreatFox	2026-12-11	family=win.vshell | confidence=80% threat=botnet_cc
+8.138.91.224:443	ThreatFox	2026-12-11	family=win.vshell | confidence=80% threat=botnet_cc
+106.55.237.60:8848	ThreatFox	2026-12-11	family=win.dcrat | confidence=80% threat=botnet_cc
+118.195.218.41:8080	ThreatFox	2026-12-11	family=unknown | confidence=80% threat=botnet_cc
+119.3.161.111:4321	ThreatFox	2026-12-11	family=win.vshell | confidence=80% threat=botnet_cc
+210.208.111.220:47539	ThreatFox	2026-12-11	family=elf.mirai | confidence=50% threat=payload_delivery
+47.108.82.60:8787	ThreatFox	2026-12-11	family=unknown | confidence=80% threat=botnet_cc
+8.210.131.228:443	ThreatFox	2026-12-11	family=win.vshell | confidence=80% threat=botnet_cc
+43.142.104.184:443	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=100% threat=botnet_cc
+43.142.104.184:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=100% threat=botnet_cc
+43.142.104.184:8080	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=100% threat=botnet_cc
+39.106.126.214:443	ThreatFox	2026-12-11	family=win.vshell | confidence=80% threat=botnet_cc
+2.27.14.48:80	ThreatFox	2026-12-11	family=win.smartloader | confidence=75% threat=botnet_cc
+89.169.12.202:80	ThreatFox	2026-12-11	family=win.smartloader | confidence=75% threat=botnet_cc
+89.169.12.191:80	ThreatFox	2026-12-11	family=win.smartloader | confidence=75% threat=botnet_cc
+94.156.154.6:80	ThreatFox	2026-12-11	family=win.smartloader | confidence=75% threat=botnet_cc
+217.28.130.150:80	ThreatFox	2026-12-11	family=win.smartloader | confidence=75% threat=botnet_cc
+38.45.123.12:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=100% threat=botnet_cc
+38.45.123.10:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=100% threat=botnet_cc
+38.45.123.14:80	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=100% threat=botnet_cc
+47.117.156.247:8080	ThreatFox	2026-12-11	family=win.cobalt_strike | confidence=100% threat=botnet_cc
+101.32.72.232:443	ThreatFox	2026-12-11	family=unknown | confidence=75% threat=botnet_cc
+103.121.93.158:8787	ThreatFox	2026-12-11	family=unknown | confidence=75% threat=botnet_cc
+103.231.56.138:8444	ThreatFox	2026-12-11	family=unknown | confidence=50% threat=botnet_cc
+104.194.11.192:8899	ThreatFox	2026-12-11	family=unknown | confidence=75% threat=botnet_cc
+142.86.98.166:443	ThreatFox	2026-12-11	family=unknown | confidence=50% threat=botnet_cc
+150.109.179.105:8787	ThreatFox	2026-12-11	family=unknown | confidence=75% threat=botnet_cc
+151.245.104.41:8787	ThreatFox	2026-12-11	family=unknown | confidence=50% threat=botnet_cc
+154.206.75.98:8080	ThreatFox	2026-12-11	family=unknown | confidence=75% threat=botnet_cc
+159.65.86.186:8787	ThreatFox	2026-12-11	family=unknown | confidence=75% threat=botnet_cc
+161.120.222.178:443	ThreatFox	2026-12-11	family=unknown | confidence=75% threat=botnet_cc
+185.255.113.121:9000	ThreatFox	2026-12-11	family=unknown | confidence=50% threat=botnet_cc
+203.160.52.89:8080	ThreatFox	2026-12-11	family=unknown | confidence=75% threat=botnet_cc
+209.50.229.58:8787	ThreatFox	2026-12-11	family=unknown | confidence=75% threat=botnet_cc
+43.131.62.112:443	ThreatFox	2026-12-11	family=unknown | confidence=75% threat=botnet_cc
+43.133.15.88:443	ThreatFox	2026-12-11	family=unknown | confidence=50% threat=botnet_cc
+43.157.110.114:443	ThreatFox	2026-12-11	family=unknown | confidence=75% threat=botnet_cc
+43.157.106.73:8787	ThreatFox	2026-12-11	family=unknown | confidence=50% threat=botnet_cc
+45.39.198.18	OTX	2026-12-10	family=XMRig | pulse='Overview of the Microsoft IIS ASP.NET vulnerability (CVE-2026-142748)' pulse_id=6b1aee31e12cde4809f4909d
+103.183.115.177	OTX	2026-12-11	family=Nvalt | pulse='Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT' pulse_id=6b1aefd3df17af99b797e6b9
+23.27.120.151	OTX	2026-12-11	family=session-hijacking | pulse='Trusted Until the Last Click: The Live Proxy Behind a Fake AI Invite' pulse_id=6b1aefd3bb6e33564614978e
+83.141.88.113	OTX	2026-12-11	family=DowntheDRAIN | pulse='DowntheDRAIN Infostealer Infection from MacFinger ClickFix Campaign' pulse_id=6b1b6803e908beb5a2743f25
+2.56.127.220	OTX	2026-12-11	family=DowntheDRAIN | pulse='DowntheDRAIN Infostealer Infection from MacFinger ClickFix Campaign' pulse_id=6b1b6803e908beb5a2743f25
+76.132.44.17	OTX	2026-12-11	family=FLASHHILL | pulse='From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework' pulse_id=6b1b7028722ea3aad393a07c
+50.246.30.1	OTX	2026-12-11	family=FLASHHILL | pulse='From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework' pulse_id=6b1b7028722ea3aad393a07c
+24.113.137.50	OTX	2026-12-11	family=FLASHHILL | pulse='From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework' pulse_id=6b1b7028722ea3aad393a07c
+204.57.248.246	OTX	2026-12-11	family=FLASHHILL | pulse='From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework' pulse_id=6b1b7028722ea3aad393a07c
+2.249.119.198	OTX	2026-12-11	family=FLASHHILL | pulse='From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework' pulse_id=6b1b7028722ea3aad393a07c
+162.221.31.13	OTX	2026-12-11	family=FLASHHILL | pulse='From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework' pulse_id=6b1b7028722ea3aad393a07c
+149.75.160.10	OTX	2026-12-11	family=FLASHHILL | pulse='From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework' pulse_id=6b1b7028722ea3aad393a07c
+142.196.99.19	OTX	2026-12-11	family=FLASHHILL | pulse='From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework' pulse_id=6b1b7028722ea3aad393a07c
+141.134.17.224	OTX	2026-12-11	family=FLASHHILL | pulse='From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework' pulse_id=6b1b7028722ea3aad393a07c
+136.30.3.71	OTX	2026-12-11	family=FLASHHILL | pulse='From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework' pulse_id=6b1b7028722ea3aad393a07c
+136.25.55.216	OTX	2026-12-11	family=FLASHHILL | pulse='From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework' pulse_id=6b1b7028722ea3aad393a07c
+134.215.20.85	OTX	2026-12-11	family=FLASHHILL | pulse='From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework' pulse_id=6b1b7028722ea3aad393a07c
+108.204.95.81	OTX	2026-12-11	family=FLASHHILL | pulse='From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework' pulse_id=6b1b7028722ea3aad393a07c
+104.34.182.166	OTX	2026-12-11	family=FLASHHILL | pulse='From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework' pulse_id=6b1b7028722ea3aad393a07c
+104.33.27.217	OTX	2026-12-11	family=FLASHHILL | pulse='From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework' pulse_id=6b1b7028722ea3aad393a07c
+104.195.140.74	OTX	2026-12-11	family=FLASHHILL | pulse='From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework' pulse_id=6b1b7028722ea3aad393a07c
+104.190.218.248	OTX	2026-12-11	family=FLASHHILL | pulse='From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework' pulse_id=6b1b7028722ea3aad393a07c
+104.175.8.179	OTX	2026-12-11	family=FLASHHILL | pulse='From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework' pulse_id=6b1b7028722ea3aad393a07c
+207.90.194.2	OTX	2026-12-11	family=CanisterWorm | pulse='TeamPCP Part 2: The Threat Outlived Its Makers' pulse_id=6b1b702885f09441bf24f18d
+38.76.210.37	OTX	2026-12-11	family=Cobalt Strike - S0154 | pulse='NemesIIS, 48 hours in: Who is exploiting CVE-2026-142748 and what do they want?' pulse_id=6b1b7029747917a3405e1fd7
+38.33.137.165	OTX	2026-12-11	family=Cobalt Strike - S0154 | pulse='NemesIIS, 48 hours in: Who is exploiting CVE-2026-142748 and what do they want?' pulse_id=6b1b7029747917a3405e1fd7
+38.242.137.130	OTX	2026-12-11	family=Cobalt Strike - S0154 | pulse='NemesIIS, 48 hours in: Who is exploiting CVE-2026-142748 and what do they want?' pulse_id=6b1b7029747917a3405e1fd7
+198.200.58.21	OTX	2026-12-11	family=Cobalt Strike - S0154 | pulse='NemesIIS, 48 hours in: Who is exploiting CVE-2026-142748 and what do they want?' pulse_id=6b1b7029747917a3405e1fd7
+180.71.194.241	OTX	2026-12-11	family=Cobalt Strike - S0154 | pulse='NemesIIS, 48 hours in: Who is exploiting CVE-2026-142748 and what do they want?' pulse_id=6b1b7029747917a3405e1fd7
+172.245.80.44	OTX	2026-12-11	family=Cobalt Strike - S0154 | pulse='NemesIIS, 48 hours in: Who is exploiting CVE-2026-142748 and what do they want?' pulse_id=6b1b7029747917a3405e1fd7
+144.31.6.10	OTX	2026-12-11	family=Cobalt Strike - S0154 | pulse='NemesIIS, 48 hours in: Who is exploiting CVE-2026-142748 and what do they want?' pulse_id=6b1b7029747917a3405e1fd7
+134.255.225.217	OTX	2026-12-11	family=Cobalt Strike - S0154 | pulse='NemesIIS, 48 hours in: Who is exploiting CVE-2026-142748 and what do they want?' pulse_id=6b1b7029747917a3405e1fd7
+132.243.175.158	OTX	2026-12-11	family=Cobalt Strike - S0154 | pulse='NemesIIS, 48 hours in: Who is exploiting CVE-2026-142748 and what do they want?' pulse_id=6b1b7029747917a3405e1fd7
+129.226.91.205	OTX	2026-12-11	family=Cobalt Strike - S0154 | pulse='NemesIIS, 48 hours in: Who is exploiting CVE-2026-142748 and what do they want?' pulse_id=6b1b7029747917a3405e1fd7
+15.235.234.199	OTX	2026-12-11	family=Cobalt Strike - S0154 | pulse='NemesIIS, 48 hours in: Who is exploiting CVE-2026-142748 and what do they want?' pulse_id=6b1b7029747917a3405e1fd7
+141.95.72.59	OTX	2026-12-11	family=Cobalt Strike - S0154 | pulse='NemesIIS, 48 hours in: Who is exploiting CVE-2026-142748 and what do they want?' pulse_id=6b1b7029747917a3405e1fd7
+45.248.9.172	OTX	2026-12-11	family=TDGate | pulse='NemesIIS: How the campaign evolved' pulse_id=6b1bb2a52a3d7fae21123ac5
+149.104.111.71	OTX	2026-12-11	family=TDGate | pulse='NemesIIS: How the campaign evolved' pulse_id=6b1bb2a52a3d7fae21123ac5
+186.240.199.73	OTX	2026-12-10	family=NetExec | pulse='Beyond the exploit: Hunting NemesIIS post-exploitation in the wild' pulse_id=6b1b2ab55f3c97cf7643d156
+177.231.251.14	OTX	2026-12-10	family=NetExec | pulse='Beyond the exploit: Hunting NemesIIS post-exploitation in the wild' pulse_id=6b1b2ab55f3c97cf7643d156
+69.48.229.90	OTX	2026-12-10	family=NetExec | pulse='Beyond the exploit: Hunting NemesIIS post-exploitation in the wild' pulse_id=6b1b2ab55f3c97cf7643d156
+94.26.90.90	OTX	2026-12-10	family=BerserkGuard | pulse='FACEIT-themed malware distribution campaign' pulse_id=6b1b2bc77a871dd7f13fa083
+94.26.90.57	OTX	2026-12-10	family=BerserkGuard | pulse='FACEIT-themed malware distribution campaign' pulse_id=6b1b2bc77a871dd7f13fa083
+91.92.34.194	OTX	2026-12-10	family=BerserkGuard | pulse='FACEIT-themed malware distribution campaign' pulse_id=6b1b2bc77a871dd7f13fa083
+150.241.94.206	OTX	2026-12-10	family=BerserkGuard | pulse='FACEIT-themed malware distribution campaign' pulse_id=6b1b2bc77a871dd7f13fa083
+38.55.150.245	OTX	2026-12-11	family=Chisel | pulse='CyberSuperMan's Intrusion: How an AI Agent Targeted Micro-Lending Platforms' pulse_id=6b1bb31c337236a34426a3da
+23.153.36.230	OTX	2026-12-11	family=Chisel | pulse='CyberSuperMan's Intrusion: How an AI Agent Targeted Micro-Lending Platforms' pulse_id=6b1bb31c337236a34426a3da
+23.153.36.167	OTX	2026-12-11	family=Chisel | pulse='CyberSuperMan's Intrusion: How an AI Agent Targeted Micro-Lending Platforms' pulse_id=6b1bb31c337236a34426a3da
+23.132.132.70	OTX	2026-12-11	family=Chisel | pulse='CyberSuperMan's Intrusion: How an AI Agent Targeted Micro-Lending Platforms' pulse_id=6b1bb31c337236a34426a3da
+23.132.132.45	OTX	2026-12-11	family=Chisel | pulse='CyberSuperMan's Intrusion: How an AI Agent Targeted Micro-Lending Platforms' pulse_id=6b1bb31c337236a34426a3da
+23.132.132.30	OTX	2026-12-11	family=Chisel | pulse='CyberSuperMan's Intrusion: How an AI Agent Targeted Micro-Lending Platforms' pulse_id=6b1bb31c337236a34426a3da
+23.132.132.134	OTX	2026-12-11	family=Chisel | pulse='CyberSuperMan's Intrusion: How an AI Agent Targeted Micro-Lending Platforms' pulse_id=6b1bb31c337236a34426a3da
+186.244.247.196	OTX	2026-12-11	family=Chisel | pulse='CyberSuperMan's Intrusion: How an AI Agent Targeted Micro-Lending Platforms' pulse_id=6b1bb31c337236a34426a3da
+186.241.121.142	OTX	2026-12-11	family=Chisel | pulse='CyberSuperMan's Intrusion: How an AI Agent Targeted Micro-Lending Platforms' pulse_id=6b1bb31c337236a34426a3da
+182.16.82.194	OTX	2026-12-11	family=Chisel | pulse='CyberSuperMan's Intrusion: How an AI Agent Targeted Micro-Lending Platforms' pulse_id=6b1bb31c337236a34426a3da
+156.240.9.93	OTX	2026-12-11	family=Chisel | pulse='CyberSuperMan's Intrusion: How an AI Agent Targeted Micro-Lending Platforms' pulse_id=6b1bb31c337236a34426a3da
+156.238.235.191	OTX	2026-12-11	family=Chisel | pulse='CyberSuperMan's Intrusion: How an AI Agent Targeted Micro-Lending Platforms' pulse_id=6b1bb31c337236a34426a3da
+156.233.235.221	OTX	2026-12-11	family=Chisel | pulse='CyberSuperMan's Intrusion: How an AI Agent Targeted Micro-Lending Platforms' pulse_id=6b1bb31c337236a34426a3da
+154.36.161.241	OTX	2026-12-11	family=Chisel | pulse='CyberSuperMan's Intrusion: How an AI Agent Targeted Micro-Lending Platforms' pulse_id=6b1bb31c337236a34426a3da
+148.66.59.46	OTX	2026-12-11	family=Chisel | pulse='CyberSuperMan's Intrusion: How an AI Agent Targeted Micro-Lending Platforms' pulse_id=6b1bb31c337236a34426a3da
+148.66.13.70	OTX	2026-12-11	family=Chisel | pulse='CyberSuperMan's Intrusion: How an AI Agent Targeted Micro-Lending Platforms' pulse_id=6b1bb31c337236a34426a3da
+148.66.13.106	OTX	2026-12-11	family=Chisel | pulse='CyberSuperMan's Intrusion: How an AI Agent Targeted Micro-Lending Platforms' pulse_id=6b1bb31c337236a34426a3da

@@ -1,0 +1,34 @@
+title: Network Connection to Phantompulse Infrastructure
+id: a2d0a787-5d09-4a1a-b419-97597a4a9e38
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Phantompulse.
+date: 2026-12-11
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - anti-analysis
+    - blockchain c2
+    - cryptocurrency wallet
+    - ethereum
+    - loader
+    - malware.phantompulse
+    - phantompulse
+    - powershell persistence
+    - psbridge
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'sergifdhs.com'
+        - 'fddddee32.com'
+        - 'panel.fefea22134.net'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium
