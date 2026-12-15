@@ -1,0 +1,33 @@
+title: DNS Query to Windowsservicehost.Exe Domains
+id: cc6b843b-0328-41bd-9075-a5c5dbed2f60
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Windowsservicehost.Exe.
+date: 2026-12-15
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - credential harvesting
+    - hvnc
+    - malware.windowsservicehost.exe
+    - mfa bypass
+    - phonelinksyncnotice
+    - phonelinksyncnotice.exe
+    - remote access trojan
+    - rmm malware
+    - rmm.agent.console.exe
+    - screen locker
+    - studiogalaktika
+    - windowsservicehost.exe
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'studiogalaktika.com'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium

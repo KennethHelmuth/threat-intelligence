@@ -1,0 +1,34 @@
+title: Network Connection to Cloud Tokens Infrastructure
+id: 314c51cc-6130-4bd6-b904-3f9d5f31a2a2
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Cloud Tokens.
+date: 2026-12-15
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - agentic offensive framework
+    - artex
+    - browser credentials
+    - cloud tokens
+    - credential theft
+    - deutz
+    - malware.cloud_tokens
+    - serdia
+    - ssh keys
+    - supply chain attack
+    - vbscript
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'deutz-diagnose.de'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

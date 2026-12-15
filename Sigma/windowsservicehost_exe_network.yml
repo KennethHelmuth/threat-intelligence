@@ -1,0 +1,35 @@
+title: Network Connection to Windowsservicehost.Exe Infrastructure
+id: b4a422fe-0079-47e0-a86c-7fc5e6531a20
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Windowsservicehost.Exe.
+date: 2026-12-15
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - credential harvesting
+    - hvnc
+    - malware.windowsservicehost.exe
+    - mfa bypass
+    - phonelinksyncnotice
+    - phonelinksyncnotice.exe
+    - remote access trojan
+    - rmm malware
+    - rmm.agent.console.exe
+    - screen locker
+    - studiogalaktika
+    - windowsservicehost.exe
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'studiogalaktika.com'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

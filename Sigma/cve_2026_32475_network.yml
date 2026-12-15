@@ -1,0 +1,40 @@
+title: Network Connection to Cve-2026-32475 Infrastructure
+id: 83a2fef5-8f5a-42c6-aed8-b0b4f05c2162
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Cve-2026-32475.
+date: 2026-12-15
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - agentic offensive framework
+    - artex
+    - autonomous exploitation
+    - cve-2026-32475
+    - cve-2026-49772
+    - cve-2026-82901
+    - cve-2026-87902
+    - cve-2026-95515
+    - exploit_agent
+    - joomla compromise
+    - llmjacking
+    - malware.cve_2026_32475
+    - patch diffing
+    - residential proxy
+    - wordpress targeting
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'shiplyx.net'
+        DestinationIp|contains:
+        - '185.87.255.214'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

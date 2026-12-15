@@ -1,0 +1,41 @@
+title: Network Connection to Wallstreet Infrastructure
+id: 6f2a1c19-25d2-41a6-ad0a-55db4868d73e
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Wallstreet.
+date: 2026-12-15
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - agetha
+    - ai-assisted attacks
+    - aoki
+    - autonomous agents
+    - bigmacho
+    - blackmamba
+    - chisel
+    - closedquorum
+    - cobalt strike
+    - credential theft
+    - cve-2020-1472
+    - cve-2022-21882
+    - cve-2026-109618
+    - cve-2026-109619
+    - efspotato
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'sszxcas212s.indevs.in'
+        - 'clientservices.microsoftapis.deno.net'
+        - 'cdn.ai4education.me'
+        - 'bigtech.geo-tech.tech'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

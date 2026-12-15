@@ -1,0 +1,36 @@
+title: Network Connection to Cairn Infrastructure
+id: 892eff69-07a4-45e4-b52d-e0223dfa2767
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Cairn.
+date: 2026-12-15
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - ai agent attack
+    - amazon bedrock
+    - autonomous attack
+    - cairn
+    - cairn framework
+    - cloud credentials theft
+    - disposable email
+    - dns rebinding
+    - malware.cairn
+    - ssrf
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'rensumo-bot.rensumo.com'
+        - 'roomsranked.com'
+        - 'marchslurp.com'
+        - 'arcadehearth.com'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

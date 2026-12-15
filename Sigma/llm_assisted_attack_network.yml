@@ -1,0 +1,33 @@
+title: Network Connection to Llm-Assisted Attack Infrastructure
+id: df532256-3018-4756-96e4-d86fdc139dcd
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Llm-Assisted Attack.
+date: 2026-12-15
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - agentic attack
+    - apereo cas
+    - credential harvesting
+    - cve-2026-52910
+    - initial access broker
+    - lateral movement
+    - llm-assisted attack
+    - malware.llm_assisted_attack
+    - spel injection
+    - sso compromise
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationIp|contains:
+        - '84.75.40.95'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

@@ -1,0 +1,50 @@
+title: Network Connection to Automated Account Takeover Infrastructure
+id: dee330a7-3947-4d93-837a-9a32632df964
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Automated Account Takeover.
+date: 2026-12-15
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - adversary-in-the-middle
+    - automated account takeover
+    - cloudflare turnstile
+    - inbox rules
+    - malware.automated_account_takeover
+    - mfa bypass
+    - oauth redirection abuse
+    - phishing kit
+    - residential proxy
+    - session hijacking
+    - totp authenticator
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'yjmssdxcsi.jacobsncompany.com'
+        - 'uvqyzxjggd.prestigewaterestate.com'
+        - 'thdferjgfq.zimageeditor.com'
+        - 'pvfzfufzek.plandekl.pl'
+        - 'gqitipysyn.xavofflence.com'
+        - 'xavofflence.com'
+        - 'shelngroup.com'
+        - 'samoaworshipcentre.shop'
+        - 'marutizeolite.com'
+        - 'kvmfindr.xyz'
+        - 'knjigovodstvo-actormm.com'
+        - 'grupocapp.com'
+        - 'fenimoraxu.com'
+        - 'deck-luck.com'
+        DestinationIp|contains:
+        - '2a12'
+        - '2a02'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium
