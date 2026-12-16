@@ -1,0 +1,63 @@
+title: Network Connection to 123 Crypted.Exe Infrastructure
+id: 846a4c16-5534-4fb4-8817-d636722a8496
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with 123 Crypted.Exe.
+date: 2026-12-16
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - 123_crypted.exe
+    - clickfix
+    - cracked software
+    - credential theft
+    - game cheats
+    - github
+    - infostealer
+    - malware.123_crypted.exe
+    - roblox executors
+    - social engineering
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'wiredevelop.pt'
+        - 'theabctribe.com'
+        - 'terrasphere.com.ng'
+        - 'tefhvibe.com'
+        - 'sowcommunity.com'
+        - 'solihome.ge'
+        - 'simpol.info'
+        - 'rivasco-traiteur.com'
+        - 'release.md'
+        - 'rateclue.com'
+        - 'racinefeminine.org'
+        - 'lexantix.ro'
+        - 'latan8.com'
+        - 'labycare.com'
+        - 'jkhealth.in'
+        - 'gitapp.click'
+        - 'geoergasia.gr'
+        - 'evolvemarketinggroup.com'
+        - 'ertiic-afrique.com'
+        - 'eraamimarlik.com'
+        - 'dleading.com'
+        - 'denspaulelectric.com'
+        - 'delmarimport.com.py'
+        - 'climodo.com'
+        - 'cinthiacareagadecame.com.py'
+        - 'buggergame.onl'
+        - 'apriloil-ci.com'
+        - 'afmotorsrent.it'
+        - 'abbouwen.nl'
+        DestinationIp|contains:
+        - '93.152.211.32'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

@@ -1,0 +1,41 @@
+title: DNS Query to Connectwise Screenconnect Domains
+id: 7be060e6-2b38-456d-8a32-14d420ffc20d
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Connectwise Screenconnect.
+date: 2026-12-16
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - christmas attacks
+    - connectwise screenconnect
+    - credential theft
+    - holiday phishing
+    - malware.connectwise_screenconnect
+    - qr code phishing
+    - remote access software
+    - seasonal campaigns
+    - soc operations
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'solidladder.fearandthefarbank.surf'
+        - 'endyeardinnerparty.brainworks.digital'
+        - 'dinnerivparty.brainworks.digital'
+        - 'christmasdinnerparty.brainworks.digital'
+        - 'walmart-noelpack.com'
+        - 'urospinxmas.com'
+        - 'uqwtrcf.com'
+        - 'rzwec.com'
+        - 'ptgbyas.com'
+        - 'msfoodsantapack.com'
+        - 'fundline.vu'
+        - 'arcorglowhamper.com'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium

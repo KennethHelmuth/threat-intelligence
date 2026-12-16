@@ -1,0 +1,32 @@
+title: DNS Query to Crashpad Domains
+id: 4c8c4ff8-f2ad-476b-bb8e-5968012cf4f4
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Crashpad.
+date: 2026-12-16
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - agent.bin
+    - ai agent manipulation
+    - crashpad
+    - credential theft
+    - cryptocurrency mining
+    - gguf
+    - hugging face
+    - malware.crashpad
+    - prompt injection
+    - rat
+    - tor anonymization
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'aghvsjoomolwovvuhaqeeqj2hstdodgefrzncijqqsodwy73ian6a3yd.onion'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium

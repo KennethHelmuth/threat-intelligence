@@ -1,0 +1,54 @@
+rule mirai_20261216
+{
+    meta:
+        description = "Auto-generated stub for mirai based on 35 hashes"
+        author      = "ti-pipeline (auto-generated)"
+        date        = "2026-12-16"
+        version     = "1.0"
+        source      = "MalwareBazaar"
+        family      = "mirai"
+        hash_count  = "35"
+
+    strings:
+        // Hashes (SHA-256) – reference only; add byte-strings/imphash conditions below
+        // de8d3e01c6d3dc7aea8d40f2550b7d67c17f966ae44882812414fc2a0ba2ea57
+        // 8e5fa602c1bb1e7ca1bbb1234354c317445dfc346c9ffd0d66269a31a5768451
+        // d6c52031b48d04346186fe6fbaed80bb8698d178a2c825d5a56241b7f3fb38b0
+        // 413d34f9344e62310da2013b1a5bb9562433339e112995153e5d5586a23411e6
+        // 825d29d535448782af67069ba0bd382c3895c23233ef63614b6781eb25a6e776
+        // bb963272dd146c3cf35d89e78d6498dce98429034f547774287c58726a0f6576
+        // 3376d20ba2493e50ef5fab3ebcaf2fd27ad78e6e5d567c3701b4d70a30e5bd78
+        // 38731bf78e33e582aba4bd37ed0e00969897c95f0929eea3930b249ebdc94699
+        // f636c0d2cd47201f38dc1e7b1b310b1b314ac001f1d41be58f44ce5340041506
+        // 3e0ddb67529f8753b252acfb438d4275de38eeb035314e0c0ee4c74ee48ca773
+        // 87978dec0ab9704602af429a28f0f50c8bca7bcf7c99190f903f2debfc7f4471
+        // 07da3ec51d48de62e11d27000630ba22e2ecefe9284483cdfd1402805772c8b2
+        // c41686c8050bf7581a44ac6a4207006415173b749068f6152314cdd009179b26
+        // 15685826a477b825d6621048aef20c7f0145415cfc47a7d2e31bc14e590f34f0
+        // fad1d5d1bf62a5c5ec5050487629db930fd7db8a56295d8562652956544a66fd
+        // 7fb2252beefc9d6532ceb1474a59c6ed27ecc99577b362a7623dd96741c86740
+        // 86193496f3d87f0034fd63c05bc24c3970d3765e88939b377e96506e0c0ccd5f
+        // 9c8a74ddb126fbd036fd4dea7cb26cca73d0a406fa90f60004487054b1bec5ab
+        // c9b638adffd6b05f74993b5423f5a37aab1f6e0d65d20e5992c0acb32a7a68ce
+        // a3608e11515b3c9bd30834312052f2f47d74acbc33e5428f052051e355ef0b25
+        // 155242610f4c4db70c01449194c94aa1ab4e5dd6145dc03c160da8bd5a0dd029
+        // fee38fe40ad8a5ccc479b788ca495012568d753014b0d3b00c5e89855f1f970d
+        // 31d898d86adebf381b73d84402ad49e56cfbaa342b8034c200c9a08ab0577a53
+        // a40d1a961f6926bda6f50b3b523ed39a4e45a1a51c75a8dfb7c34f270ee30322
+        // f7237409a7cd97440b667b088d8513d47308a96e2bed5357d44c643935b187e4
+        // 2b01f9d534fdefa346f543e22a56801115510828f2af628f076fc4432dc54852
+        // ffcf381ae82f4be9b516037106a529567963144879349d944e46ee13263782d0
+        // c7a75587ac9e1c054272c6551a8d9e954205302171127d46fe37b90ea66e7fe3
+        // 0ae05f927fce9fb4f841c94f2016690a5fb24a93ad693b9c273cbbb4cd8329bd
+        // e60bbaa90a8b51608b1d886b184334fc5fe2f7f8940de86f88eb5c4b178107b5
+        // e68ccd29a81b78dde6bc8f06f5ac78aed457e25cb9e1df6b61414d0b347d2a9f
+        // 7045464cd67e3d6ddaa829d06c0e1fc62b9543397bda7e182b7ad678096f6560
+        // 496505a9a0bcbbdf382284497942240e4c469f6cf7cb79d64da8e9f522d23524
+        // 56630e38a338ff353f6a196f031a0f3cfb982f7f7a1dc0bcb1bae9e6440064c5
+        // 422af4600907bf692c66504da856602a915ee2c88181719109bd66c6037eed93
+
+    condition:
+        // TODO: replace with byte-level strings, pe.imphash(), or hash.sha256() checks
+        // Example: pe.imphash() == "aabbccdd..."
+        false  // stub – analyst must complete this rule
+}

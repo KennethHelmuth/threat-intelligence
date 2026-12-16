@@ -1,0 +1,59 @@
+title: DNS Query to 123 Crypted.Exe Domains
+id: 880893fe-293a-4ac5-a8fd-d809bcbe32c6
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with 123 Crypted.Exe.
+date: 2026-12-16
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - 123_crypted.exe
+    - clickfix
+    - cracked software
+    - credential theft
+    - game cheats
+    - github
+    - infostealer
+    - malware.123_crypted.exe
+    - roblox executors
+    - social engineering
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'wiredevelop.pt'
+        - 'theabctribe.com'
+        - 'terrasphere.com.ng'
+        - 'tefhvibe.com'
+        - 'sowcommunity.com'
+        - 'solihome.ge'
+        - 'simpol.info'
+        - 'rivasco-traiteur.com'
+        - 'release.md'
+        - 'rateclue.com'
+        - 'racinefeminine.org'
+        - 'lexantix.ro'
+        - 'latan8.com'
+        - 'labycare.com'
+        - 'jkhealth.in'
+        - 'gitapp.click'
+        - 'geoergasia.gr'
+        - 'evolvemarketinggroup.com'
+        - 'ertiic-afrique.com'
+        - 'eraamimarlik.com'
+        - 'dleading.com'
+        - 'denspaulelectric.com'
+        - 'delmarimport.com.py'
+        - 'climodo.com'
+        - 'cinthiacareagadecame.com.py'
+        - 'buggergame.onl'
+        - 'apriloil-ci.com'
+        - 'afmotorsrent.it'
+        - 'abbouwen.nl'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium

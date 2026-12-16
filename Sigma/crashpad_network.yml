@@ -1,0 +1,34 @@
+title: Network Connection to Crashpad Infrastructure
+id: 68b607ea-654d-4ddd-a1f3-4e550fc117bb
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Crashpad.
+date: 2026-12-16
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - agent.bin
+    - ai agent manipulation
+    - crashpad
+    - credential theft
+    - cryptocurrency mining
+    - gguf
+    - hugging face
+    - malware.crashpad
+    - prompt injection
+    - rat
+    - tor anonymization
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'aghvsjoomolwovvuhaqeeqj2hstdodgefrzncijqqsodwy73ian6a3yd.onion'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

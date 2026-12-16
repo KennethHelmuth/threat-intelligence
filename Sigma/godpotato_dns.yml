@@ -1,0 +1,31 @@
+title: DNS Query to Godpotato Domains
+id: 1a6390c3-7e70-463b-8787-93b901dd3568
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Godpotato.
+date: 2026-12-16
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - CVE-2026-142748
+    - DCOMPotato
+    - GhostScript
+    - GodPotato
+    - MinerMonitor
+    - NemesIIS
+    - SorryRansomware
+    - malware.godpotato
+    - reverseshell
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'microsoftupdateonline.com'
+        - 'proxy2.plexmex1bcd.tech'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium

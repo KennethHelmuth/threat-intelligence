@@ -1,0 +1,33 @@
+title: Network Connection to Orion Infrastructure
+id: 0e04eae4-c027-4a38-ae23-10b32fd2dc87
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Orion.
+date: 2026-12-16
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - affiliate program
+    - data exfiltration
+    - double extortion
+    - lockbit variant
+    - malware.orion
+    - orion
+    - phishing
+    - ransomware
+    - rdp compromise
+    - sme targeting
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'cjfntkj5qeizxowuy3srceg7zo6namc3kfeor7pfn6bpdkl3w265ooid.onion'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

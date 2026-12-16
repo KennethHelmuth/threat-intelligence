@@ -1,0 +1,34 @@
+title: Network Connection to Nemesiis Infrastructure
+id: fbc1666c-c128-4e7a-933b-4afe213f6c6f
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Nemesiis.
+date: 2026-12-16
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - agentless detection
+    - ai-assisted exploitation
+    - asp.net
+    - credential theft
+    - cve-2026-142748
+    - iis servers
+    - machine keys
+    - malware.nemesiis
+    - nemesiis
+    - viewstate
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationIp|contains:
+        - '188.253.121.25'
+        - '152.32.201.214'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

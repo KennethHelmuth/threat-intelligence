@@ -1,0 +1,31 @@
+title: DNS Query to Orion Domains
+id: e354cb80-aa74-4637-a450-205b32db9179
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Orion.
+date: 2026-12-16
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - affiliate program
+    - data exfiltration
+    - double extortion
+    - lockbit variant
+    - malware.orion
+    - orion
+    - phishing
+    - ransomware
+    - rdp compromise
+    - sme targeting
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'cjfntkj5qeizxowuy3srceg7zo6namc3kfeor7pfn6bpdkl3w265ooid.onion'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium

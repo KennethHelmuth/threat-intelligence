@@ -1,0 +1,44 @@
+title: DNS Query to Ottercandy Domains
+id: 14df5876-47a4-4358-b78d-91d49f808269
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Ottercandy.
+date: 2026-12-16
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - beavertail
+    - clickfix
+    - cryptocurrency theft
+    - developer targeting
+    - etherhiding
+    - fake recruiter
+    - git clean filter
+    - malware.ottercandy
+    - netsupport manager
+    - ottercandy
+    - ottercookie
+    - ratatouille
+    - smart contract c2
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'www.leadgg.com'
+        - 'summer-bitter-slug.matic.quiknode.pro'
+        - 'side-distinguished-putty.matic.quiknode.pro'
+        - 'get.cuponcodes.org'
+        - 'code.deaisolutions.org'
+        - 'softify.lat'
+        - 'licensecheckmax.com'
+        - 'leadgg.com'
+        - 'fonttimecloud.com'
+        - 'deaisolutions.org'
+        - 'cuponcodes.org'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium

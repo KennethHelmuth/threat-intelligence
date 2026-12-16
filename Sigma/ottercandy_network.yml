@@ -1,0 +1,53 @@
+title: Network Connection to Ottercandy Infrastructure
+id: cda3b4c1-dfb1-4562-9a65-5d95c38c7fcb
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Ottercandy.
+date: 2026-12-16
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - beavertail
+    - clickfix
+    - cryptocurrency theft
+    - developer targeting
+    - etherhiding
+    - fake recruiter
+    - git clean filter
+    - malware.ottercandy
+    - netsupport manager
+    - ottercandy
+    - ottercookie
+    - ratatouille
+    - smart contract c2
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'www.leadgg.com'
+        - 'summer-bitter-slug.matic.quiknode.pro'
+        - 'side-distinguished-putty.matic.quiknode.pro'
+        - 'get.cuponcodes.org'
+        - 'code.deaisolutions.org'
+        - 'softify.lat'
+        - 'licensecheckmax.com'
+        - 'leadgg.com'
+        - 'fonttimecloud.com'
+        - 'deaisolutions.org'
+        - 'cuponcodes.org'
+        DestinationIp|contains:
+        - '80.190.79.39'
+        - '13.140.43.237'
+        - '13.140.43.225'
+        - '13.140.233.50'
+        - '13.140.233.253'
+        - '13.140.228.125'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

@@ -1,0 +1,37 @@
+title: Network Connection to Godpotato Infrastructure
+id: a54b8a42-3d9f-4efe-984b-489959d1ddb4
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Godpotato.
+date: 2026-12-16
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - CVE-2026-142748
+    - DCOMPotato
+    - GhostScript
+    - GodPotato
+    - MinerMonitor
+    - NemesIIS
+    - SorryRansomware
+    - malware.godpotato
+    - reverseshell
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'microsoftupdateonline.com'
+        - 'proxy2.plexmex1bcd.tech'
+        DestinationIp|contains:
+        - '188.166.79.240'
+        - '198.211.104.54'
+        - '45.77.21.127'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium
