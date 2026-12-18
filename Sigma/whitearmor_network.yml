@@ -1,0 +1,38 @@
+title: Network Connection to Whitearmor Infrastructure
+id: 020eb131-ca11-4c53-87a2-1ad8943344b4
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Whitearmor.
+date: 2026-12-18
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - affiliate panel
+    - byovd
+    - cve-2025-60349
+    - data extortion
+    - edr evasion
+    - malware.whitearmor
+    - ransomware
+    - rust encryptor
+    - whitearmor
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'whitearz6uvtfdefgsc4r3mzmyswtte65k5umcmv6cu6zhi4l5k4irad.onion'
+        - 'whitearmor.cc'
+        DestinationIp|contains:
+        - '94.183.156.10'
+        - '91.210.146.185'
+        - '198.44.118.17'
+        - '172.93.215.118'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

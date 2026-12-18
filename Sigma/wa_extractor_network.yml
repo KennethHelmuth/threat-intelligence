@@ -1,0 +1,48 @@
+title: Network Connection to Wa Extractor Infrastructure
+id: c9efe65a-cbf7-4337-b268-e09bafc43aa3
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Wa Extractor.
+date: 2026-12-18
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - 10fxrat
+    - asia-pacific
+    - business email compromise
+    - credential theft
+    - malware.wa_extractor
+    - manageengine abuse
+    - session hijacking
+    - wa extractor
+    - wa sync
+    - whatsapp account theft
+    - winos 4.0
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'gooddowning.com'
+        - 'esgo.top'
+        - 'dow-world.com'
+        DestinationIp|contains:
+        - '216.118.251.2'
+        - '207.57.188.168'
+        - '182.16.109.18'
+        - '143.92.40.224'
+        - '143.92.40.187'
+        - '137.220.205.159'
+        - '134.122.173.212'
+        - '119.42.146.46'
+        - '111.68.6.142'
+        - '103.70.77.22'
+        - '103.203.48.26'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

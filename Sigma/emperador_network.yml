@@ -1,0 +1,57 @@
+title: Network Connection to Emperador Infrastructure
+id: b1826259-85c8-47a5-b125-cee07222bb07
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Emperador.
+date: 2026-12-18
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - chacha20
+    - cobalt strike
+    - cobalt-strike
+    - data-theft
+    - emperador
+    - extortion
+    - leak-site
+    - linux-encryptor
+    - malware.emperador
+    - ransomware-as-a-service
+    - rust
+    - vm-evasion
+    - windows-encryptor
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'mx.morke.ru'
+        - 'dev.microsoft-server.top'
+        - 'cert.subject.cn'
+        - 'viclian.com'
+        - 'morke.ru'
+        - 'morke.org'
+        - 'microsoft-server.top'
+        - 'mailmicrosoft.com'
+        - 'lumitakes5gcreatinedaily.xyz'
+        - 'local.org'
+        - 'googleapi2.com'
+        - 'dooitcom.com'
+        DestinationIp|contains:
+        - '89.19.223.126'
+        - '89.19.223.121'
+        - '31.59.220.14'
+        - '193.235.207.69'
+        - '188.127.247.117'
+        - '172.81.133.169'
+        - '165.154.225.239'
+        - '130.94.75.105'
+        - '111.228.54.74'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

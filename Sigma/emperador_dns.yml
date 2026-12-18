@@ -1,0 +1,45 @@
+title: DNS Query to Emperador Domains
+id: f2c5854e-6ca8-4954-bb15-21b9d640ff33
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Emperador.
+date: 2026-12-18
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - chacha20
+    - cobalt strike
+    - cobalt-strike
+    - data-theft
+    - emperador
+    - extortion
+    - leak-site
+    - linux-encryptor
+    - malware.emperador
+    - ransomware-as-a-service
+    - rust
+    - vm-evasion
+    - windows-encryptor
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'mx.morke.ru'
+        - 'dev.microsoft-server.top'
+        - 'cert.subject.cn'
+        - 'viclian.com'
+        - 'morke.ru'
+        - 'morke.org'
+        - 'microsoft-server.top'
+        - 'mailmicrosoft.com'
+        - 'lumitakes5gcreatinedaily.xyz'
+        - 'local.org'
+        - 'googleapi2.com'
+        - 'dooitcom.com'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium

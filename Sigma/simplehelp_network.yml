@@ -1,0 +1,62 @@
+title: Network Connection to Simplehelp Infrastructure
+id: 9acefc27-a636-430d-b7c2-462bae2d72f8
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Simplehelp.
+date: 2026-12-18
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - asyncrat
+    - github abuse
+    - hebrew lures
+    - invoice theme
+    - israel targeting
+    - malware.simplehelp
+    - phishing
+    - police impersonation
+    - remote access
+    - simplehelp
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'zn.ophyhs.net'
+        - 'zj5156m936jmafq6.ddncsoso.com'
+        - 'zi.ophyhs.net'
+        - 'yy.ophyhs.net'
+        - 'xzwc121657661.ddncsoso.com'
+        - 'xf.ophyhs.net'
+        - 'w30vmwvv67n1obua.ddncsoso.com'
+        - 'uj9yseik5uj3wyiq.infosuport.com'
+        - 'uat.infosuport.com'
+        - 'tf.ophyhs.net'
+        - 'tc1vi5j8o515zjwz.infosuport.com'
+        - 'support.invos-sc.com'
+        - 'shop.infosuport.com'
+        - 'sandbox.infosuport.com'
+        - 'rl.ophyhs.net'
+        - 'relay.storonger.com'
+        - 'qx.ophyhs.net'
+        - 'qkneeridfwul033c.ddncsoso.com'
+        - 'qa.infosuport.com'
+        - 'pq.ophyhs.net'
+        - 'p9xnnc2ncujj27bt.ddncsoso.com'
+        - 'or.ophyhs.net'
+        - 'on.ophyhs.net'
+        - 'nztohs4ku7zin09t.infosuport.com'
+        - 'morco.rovider.net'
+        - 'lm.ophyhs.net'
+        - 'lightc.rovider.net'
+        - 'l907x91qogseccbj.ddncsoso.com'
+        - 'l4htgaqaz64bwrkj.ddncsoso.com'
+        - 'kmkne74605352-1254-4eba-925c-fe58572641d6.info4pdf.com'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

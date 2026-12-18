@@ -1,0 +1,34 @@
+title: Network Connection to Toolkit V2 Infrastructure
+id: 59bb7129-dbf8-4049-80ff-4c97a6354282
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Toolkit V2.
+date: 2026-12-18
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - ci/cd abuse
+    - cpanel exploitation
+    - credential harvesting
+    - cve-2026-33725
+    - cve-2026-41940
+    - cve-2026-44825
+    - github ci hijacking
+    - internet scanning
+    - malware.toolkit_v2
+    - shellpanel
+    - toolkit v2
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationIp|contains:
+        - '191.217.233.4'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

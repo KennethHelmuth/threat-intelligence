@@ -1,0 +1,34 @@
+title: DNS Query to Wa Extractor Domains
+id: ccd866b8-17f1-461f-8d17-23158af5c2d9
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Wa Extractor.
+date: 2026-12-18
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - 10fxrat
+    - asia-pacific
+    - business email compromise
+    - credential theft
+    - malware.wa_extractor
+    - manageengine abuse
+    - session hijacking
+    - wa extractor
+    - wa sync
+    - whatsapp account theft
+    - winos 4.0
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'gooddowning.com'
+        - 'esgo.top'
+        - 'dow-world.com'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium
