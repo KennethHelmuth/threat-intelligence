@@ -34065,3 +34065,105 @@ f9ccf20db192b8ff5854d5d3f1cf28aa	OTX	2026-12-16	family=Remcos | pulse='Beware of
 5914dbed61e331bc8ed125af86c771a3	OTX	2026-12-16	family=Remcos | pulse='Beware of phishing emails being circulated to disguise themselves as requests to verify shipping documents related to maritime transport' pulse_id=6b224a688fa86fb7842735ae
 5837fd3f3b0b6090d216aeed5dbefba9	OTX	2026-12-16	family=Remcos | pulse='Beware of phishing emails being circulated to disguise themselves as requests to verify shipping documents related to maritime transport' pulse_id=6b224a688fa86fb7842735ae
 22f9dc68a3eae7b94a98329ee694e070	OTX	2026-12-16	family=Remcos | pulse='Beware of phishing emails being circulated to disguise themselves as requests to verify shipping documents related to maritime transport' pulse_id=6b224a688fa86fb7842735ae
+579d956d0297d67a3bcd084c0ece80c259f5401c3a13fa174231dee49e9e8f3e	ThreatFox	2026-12-19	family=unknown | confidence=50% threat=payload | vt=8/73
+4f9acaed0f8bf7cdd2899ba7b24de27cf3b20c0bc22785227f52866f12d4d8da	ThreatFox	2026-12-19	family=unknown | confidence=100% threat=payload | vt=0/73
+660616f0a3430ed072bb089e7f49e0da8bfdeb8be1dc6786be57a8318bb9e22b	ThreatFox	2026-12-19	family=unknown | confidence=50% threat=payload | vt=4/73
+1afe44aff6ed47f5597f097e24e2bed058d51fdb07619cb31532307e84191124	ThreatFox	2026-12-18	family=unknown_stealer | confidence=50% threat=payload | vt=0/73
+284a7a47e3b584e1cb7919100b190bdbd524b13c8134237259a5b1d3e1b5f9e6	ThreatFox	2026-12-18	family=unknown_stealer | confidence=50% threat=payload | vt=0/73
+a06f1571a87ad9aa3137a203e9d9a1f76167dd7c7ac705f80123192b6367f7f9	ThreatFox	2026-12-18	family=unknown | confidence=50% threat=payload | vt=14/73
+10d8eee3ed7df319fb744b8d09200693a397456e19ebf9582ca5901f560075a5	ThreatFox	2026-12-18	family=unknown | confidence=50% threat=payload | vt=7/73
+732CB4ED71E84810C4EFFC9AD84734B67AF0D590E217EDE06C710E7B79200F46	ThreatFox	2026-12-18	family=unknown | confidence=75% threat=payload | vt=24/73
+40C5EEF52DE16D19009EDEF9E651C9975A30965D8F54D3EDAB4B00B6BD8789D5	ThreatFox	2026-12-18	family=unknown | confidence=75% threat=payload
+7c126dba9fc75dfeef69d7967620efa9d314253de4f8fdc43acbb468515bd788	MalwareBazaar	2026-12-19	filetype=zip md5=963ce14ee1cc8685b81bee82caad0932 sha1=3b15826235497776b7a80387651d9dd09694bf17
+e3244be1b9a1a41c0af965484f445607f727d81bbeeb1a1b3eb2f84499da0ef3	MalwareBazaar	2026-12-19	filetype=elf md5=359dcf646b2d54f300cd9dbf8c6a5dac sha1=909872ea3f41ac34f9fa6f6bfc62af72b1d237a5 | vt=27/73
+2b2cb31fe53e5ff2314d4d9c133d6937bba0ce5d11f4e5668f0036e3d77b6d9d	MalwareBazaar	2026-12-19	filetype=elf md5=a7910f6d0aa347075ba659ad5447dc60 sha1=75dd9d138c5b3b749e9b3748f88f569629d45436
+330512872f56ef5af82fba776f7490e21a28fad36a8013a12cf8c5fd586d98fe	ThreatFox	2026-12-19	family=win.remus | confidence=75% threat=payload
+6da6bd7cdba9ded577974d8d4274b8e0bcc49ea18b6151c143209fc5583bf2bc	ThreatFox	2026-12-19	family=win.remus | confidence=75% threat=payload
+179F81CE2DC9C7411D13D7C3E9490E7870E6175DE39CCACDC296F7E9198DF0BA	ThreatFox	2026-12-18	family=win.hijackloader | confidence=90% threat=payload
+E1812FB542E0595CA969B848B02131BB63366178D52F8D918FDEB1759656C6A6	ThreatFox	2026-12-18	family=win.hijackloader | confidence=90% threat=payload
+97AB0E6E2047C11A4D714AF363D6B04D5B0C6FF1FC51FB3AF01CE1CA1B6FF3E4	ThreatFox	2026-12-18	family=win.hijackloader | confidence=90% threat=payload
+127996C527BB99DF22B62EAC901DC490B2A5107A3285CF088EB708D379D584B3	ThreatFox	2026-12-18	family=win.hijackloader | confidence=90% threat=payload
+A4312558F14A029837AA5FA151EC95CBDB5377BE33433502BB559140D8753CC5	ThreatFox	2026-12-18	family=win.hijackloader | confidence=90% threat=payload
+351fad77079cb368e9b887ca04eef0fe6103fba8c44c2df74178f21283ff4837	ThreatFox	2026-12-18	family=win.meterpreter | confidence=99% threat=payload
+d3f130f63fd1a047de96c9acad193626b74196ef62dbc12e0aca05c15e46a723	ThreatFox	2026-12-18	family=unknown_rat | confidence=97% threat=payload
+fa6b431dea0572e6c7b8f931b0080e6c47a11a024036fb05251ceef25b8f139b	ThreatFox	2026-12-18	family=unknown_rat | confidence=95% threat=payload
+20d1e485ce7cf3470475c276da49f53b1570faa5e84023004bbf5d6d089ee651	ThreatFox	2026-12-18	family=unknown_loader | confidence=98% threat=payload
+e69be84d89f853d00be9f69230f4e2ae111826f0ffa14ac3e9a78ac931513d7f	OTX	2026-12-18	family=Rekoobe | pulse='A new Rekoobe backdoor variant targeting Linux' pulse_id=6b252267d8d3f325ed7d528f
+c778ad608000f9c6a62dfb3aa7c7c38632bf86ba8d459183eb0f21328bc48f2f	OTX	2026-12-18	family=Rekoobe | pulse='A new Rekoobe backdoor variant targeting Linux' pulse_id=6b252267d8d3f325ed7d528f
+97c5d1c3ad396bdbba15f158b661ec0627518d028d41810c329159cad74fb089	OTX	2026-12-18	family=Rekoobe | pulse='A new Rekoobe backdoor variant targeting Linux' pulse_id=6b252267d8d3f325ed7d528f
+49d2296fbe9cfba2006fefcceb1ea5e0f87f69a8b027fb84bbd7af2953515f0e	OTX	2026-12-18	family=Rekoobe | pulse='A new Rekoobe backdoor variant targeting Linux' pulse_id=6b252267d8d3f325ed7d528f
+41d74db82175efba3e91a6ff23da25e37c296097d623a7fd94019509fc447269	OTX	2026-12-18	family=Rekoobe | pulse='A new Rekoobe backdoor variant targeting Linux' pulse_id=6b252267d8d3f325ed7d528f
+3d2040050d8d8be3de6d30fcebbe46eaf8e650e8b67a562b1f9deb0e92e3af56	OTX	2026-12-18	family=Rekoobe | pulse='A new Rekoobe backdoor variant targeting Linux' pulse_id=6b252267d8d3f325ed7d528f
+ebb9f634ae7fec9b4627b7d33479ea802454e661	OTX	2026-12-18	family=Rekoobe | pulse='A new Rekoobe backdoor variant targeting Linux' pulse_id=6b252267d8d3f325ed7d528f
+b1862e1f31e79fa2388da314f50146761e3a7b64	OTX	2026-12-18	family=Rekoobe | pulse='A new Rekoobe backdoor variant targeting Linux' pulse_id=6b252267d8d3f325ed7d528f
+a7a1b6191ca1c39111bc6381e2c9003d38918bcf	OTX	2026-12-18	family=Rekoobe | pulse='A new Rekoobe backdoor variant targeting Linux' pulse_id=6b252267d8d3f325ed7d528f
+95cac022787ff610c593d4cf5f903e49f3e4d1da	OTX	2026-12-18	family=Rekoobe | pulse='A new Rekoobe backdoor variant targeting Linux' pulse_id=6b252267d8d3f325ed7d528f
+86ac9177d8cd0bd02b4a3b010a528c8f4db9d586	OTX	2026-12-18	family=Rekoobe | pulse='A new Rekoobe backdoor variant targeting Linux' pulse_id=6b252267d8d3f325ed7d528f
+6f01cd49c559ff36f86ddb79d1833f591f81c9ea	OTX	2026-12-18	family=Rekoobe | pulse='A new Rekoobe backdoor variant targeting Linux' pulse_id=6b252267d8d3f325ed7d528f
+517a4f1c197b1c757df23a57b85562dd07e13d4e	OTX	2026-12-18	family=Rekoobe | pulse='A new Rekoobe backdoor variant targeting Linux' pulse_id=6b252267d8d3f325ed7d528f
+3f6f9c376c6049131374aaaf2518c91db28501a8	OTX	2026-12-18	family=Rekoobe | pulse='A new Rekoobe backdoor variant targeting Linux' pulse_id=6b252267d8d3f325ed7d528f
+2c659f552f54428dc6bc8c7212741e897344b7a0	OTX	2026-12-18	family=Rekoobe | pulse='A new Rekoobe backdoor variant targeting Linux' pulse_id=6b252267d8d3f325ed7d528f
+284e8a0b6b8d5bd7fd657fbe011137914ec1fb61	OTX	2026-12-18	family=Rekoobe | pulse='A new Rekoobe backdoor variant targeting Linux' pulse_id=6b252267d8d3f325ed7d528f
+254fb4f4ebb48d779dad37c672e26a6b9a67bbf8	OTX	2026-12-18	family=Rekoobe | pulse='A new Rekoobe backdoor variant targeting Linux' pulse_id=6b252267d8d3f325ed7d528f
+febd396fa821ef109939f6bfde325b53	OTX	2026-12-18	family=Rekoobe | pulse='A new Rekoobe backdoor variant targeting Linux' pulse_id=6b252267d8d3f325ed7d528f
+f9b8efdce56a6c1385d17f0c597af110	OTX	2026-12-18	family=Rekoobe | pulse='A new Rekoobe backdoor variant targeting Linux' pulse_id=6b252267d8d3f325ed7d528f
+d73c09336b37de03d4853b42180f5ddc	OTX	2026-12-18	family=Rekoobe | pulse='A new Rekoobe backdoor variant targeting Linux' pulse_id=6b252267d8d3f325ed7d528f
+7b7daeb961603b80d30753bd38a28fc6	OTX	2026-12-18	family=Rekoobe | pulse='A new Rekoobe backdoor variant targeting Linux' pulse_id=6b252267d8d3f325ed7d528f
+1c74be1465653c9a790895577800590f	OTX	2026-12-18	family=Rekoobe | pulse='A new Rekoobe backdoor variant targeting Linux' pulse_id=6b252267d8d3f325ed7d528f
+1648e3a22ed3685ca313027f655f4aa6	OTX	2026-12-18	family=Rekoobe | pulse='A new Rekoobe backdoor variant targeting Linux' pulse_id=6b252267d8d3f325ed7d528f
+ffc35c48d8a5cb1ee3e5bdc80e0df3e8509e8dd840edd0b9fb0ff5d5880834d0	OTX	2026-11-23	family=Bazuka | pulse='Bazuka: The Fraud Framework That Can Do It All' pulse_id=6afdaa42ee27fc70ccfe0fad
+f046b50166c8229b49839eeebcc7fd14bf3f198e4ec1bfde8a5b271e1407dec5	OTX	2026-11-23	family=Bazuka | pulse='Bazuka: The Fraud Framework That Can Do It All' pulse_id=6afdaa42ee27fc70ccfe0fad
+de97f4864e94eb9fecd018d51c36fc0a2e0d3a67e9bb83ab0e5ac29ad101f292	OTX	2026-11-23	family=Bazuka | pulse='Bazuka: The Fraud Framework That Can Do It All' pulse_id=6afdaa42ee27fc70ccfe0fad
+d0fc542db2602d3a881c825c4d58e5ae34db054496d64c9185a84dceab30a850	OTX	2026-11-23	family=Bazuka | pulse='Bazuka: The Fraud Framework That Can Do It All' pulse_id=6afdaa42ee27fc70ccfe0fad
+d0ba986440b06c4b587690acd3e594cc674c82408cd4f5c59c7f6675a2b4d9c0	OTX	2026-11-23	family=Bazuka | pulse='Bazuka: The Fraud Framework That Can Do It All' pulse_id=6afdaa42ee27fc70ccfe0fad
+c181d5c6c098f9f4ac6b10e4b1d69a0278bb3e07f260d0013244113c8504f39a	OTX	2026-11-23	family=Bazuka | pulse='Bazuka: The Fraud Framework That Can Do It All' pulse_id=6afdaa42ee27fc70ccfe0fad
+c08a5f3df1693b03540db8c6c001b5e7f98ea6121ad4aca9c6904c798f4f4635	OTX	2026-11-23	family=Bazuka | pulse='Bazuka: The Fraud Framework That Can Do It All' pulse_id=6afdaa42ee27fc70ccfe0fad
+b97b3ca1fdce56ae41418b287ca0e97d93ea16ec7b9182bdde459bba8b09f661	OTX	2026-11-23	family=Bazuka | pulse='Bazuka: The Fraud Framework That Can Do It All' pulse_id=6afdaa42ee27fc70ccfe0fad
+b7987e06d515fa06751a014a034b680f5a2c185bf0eb1fcf76c29b8626527d53	OTX	2026-11-23	family=Bazuka | pulse='Bazuka: The Fraud Framework That Can Do It All' pulse_id=6afdaa42ee27fc70ccfe0fad
+adf9a4689e4c178a8c8fedef5e0bdf7be6ab443264125efabfadd8e1594bd471	OTX	2026-11-23	family=Bazuka | pulse='Bazuka: The Fraud Framework That Can Do It All' pulse_id=6afdaa42ee27fc70ccfe0fad
+ac57a003ad4464ac357ae78e8e4eb24aae9d8442545129f82ad683efa1b2ad99	OTX	2026-11-23	family=Bazuka | pulse='Bazuka: The Fraud Framework That Can Do It All' pulse_id=6afdaa42ee27fc70ccfe0fad
+ac34c61cb7368ba4409311a7492bf14316e1cee1f2984955005915d6ec7336f3	OTX	2026-11-23	family=Bazuka | pulse='Bazuka: The Fraud Framework That Can Do It All' pulse_id=6afdaa42ee27fc70ccfe0fad
+910911b7d1be3f67c926067e923ba86be6100366e52f0fe30484176353bf1701	OTX	2026-11-23	family=Bazuka | pulse='Bazuka: The Fraud Framework That Can Do It All' pulse_id=6afdaa42ee27fc70ccfe0fad
+8ee9d88db8874662c7743bb0f7d06e852c372b2bdb1846a12afb71a62b8f0a7b	OTX	2026-11-23	family=Bazuka | pulse='Bazuka: The Fraud Framework That Can Do It All' pulse_id=6afdaa42ee27fc70ccfe0fad
+84849921d229c4e6c1a43af86582bff7560e938e96ad8b01b0ff13dafe559757	OTX	2026-11-23	family=Bazuka | pulse='Bazuka: The Fraud Framework That Can Do It All' pulse_id=6afdaa42ee27fc70ccfe0fad
+7361a1ad372367dfc11421385632586da4aaf164c41f67e0acb2ccdb7931e3c1	OTX	2026-11-23	family=Bazuka | pulse='Bazuka: The Fraud Framework That Can Do It All' pulse_id=6afdaa42ee27fc70ccfe0fad
+5cf38406fbed48fe110bcf1e84314429e1f649a2539c00b78216a5808fb53aa0	OTX	2026-11-23	family=Bazuka | pulse='Bazuka: The Fraud Framework That Can Do It All' pulse_id=6afdaa42ee27fc70ccfe0fad
+5be63e04a98988d8d15d12cdf2af8cd6b1b6b8681e511587bb1a22ebcb32583f	OTX	2026-11-23	family=Bazuka | pulse='Bazuka: The Fraud Framework That Can Do It All' pulse_id=6afdaa42ee27fc70ccfe0fad
+4dcad3a1547c72d08ccb86dc393e14935c7f06ebe3ca63ba30e51b98ab4930e1	OTX	2026-11-23	family=Bazuka | pulse='Bazuka: The Fraud Framework That Can Do It All' pulse_id=6afdaa42ee27fc70ccfe0fad
+4d572669d6000304a692874c1583021dfdb4f2f113ea487e470f7e4c486e503a	OTX	2026-11-23	family=Bazuka | pulse='Bazuka: The Fraud Framework That Can Do It All' pulse_id=6afdaa42ee27fc70ccfe0fad
+3da80bbcf6c6e7ff117db4cdfe1422375ecf1db97b61574359f97a1da43566ae	OTX	2026-11-23	family=Bazuka | pulse='Bazuka: The Fraud Framework That Can Do It All' pulse_id=6afdaa42ee27fc70ccfe0fad
+3cb8711a51331123247476eef768c435d6286a21cd8ac5479a6276349632c82b	OTX	2026-11-23	family=Bazuka | pulse='Bazuka: The Fraud Framework That Can Do It All' pulse_id=6afdaa42ee27fc70ccfe0fad
+38bf5b694512cf14620edc0af700c08e7570fa5a20b4c3c052c7fe8823b2ec5f	OTX	2026-11-23	family=Bazuka | pulse='Bazuka: The Fraud Framework That Can Do It All' pulse_id=6afdaa42ee27fc70ccfe0fad
+2cc693857f47758e974c3ee928a4fe0fdba444b7efe5a284dcfc0d3b47429275	OTX	2026-11-23	family=Bazuka | pulse='Bazuka: The Fraud Framework That Can Do It All' pulse_id=6afdaa42ee27fc70ccfe0fad
+1c29e14001edcfc548e1ae43572aa17f91ad89ce09a0e9028737077d7af97d30	OTX	2026-11-23	family=Bazuka | pulse='Bazuka: The Fraud Framework That Can Do It All' pulse_id=6afdaa42ee27fc70ccfe0fad
+0785f8ca820ccfb62be61ac4bd55fd5295a771cab9e4cd91fc4eb1e3c43af3db	OTX	2026-11-23	family=Bazuka | pulse='Bazuka: The Fraud Framework That Can Do It All' pulse_id=6afdaa42ee27fc70ccfe0fad
+2dcf95bc02e3078e30da9494d7effde22b0ff777	OTX	2026-12-18	family=EtherSnake | pulse='EtherSnake Backdoor Can Survive Microsoft's NemesIIS Patch' pulse_id=6b24583c6f54d89334359e60
+3d2e26885f737664050cbe3ea148c82e	OTX	2026-12-18	family=EtherSnake | pulse='EtherSnake Backdoor Can Survive Microsoft's NemesIIS Patch' pulse_id=6b24583c6f54d89334359e60
+aef6249d5e30a2ecbac3ae595ad44f405d3ecafbbd2dd8683a5cbe69efc23fdd	OTX	2026-12-18	family=VShell | pulse='From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign' pulse_id=6b24e752edee397a303e773d
+937ad04de87892a1956cee1bb22beddb810740978308f8a1b7d8e5c2f810812c	OTX	2026-12-18	family=VShell | pulse='From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign' pulse_id=6b24e752edee397a303e773d
+8996ab82a143d5847bc314b602fe1b43017f292ff9e547e025758f2c99eec678	OTX	2026-12-18	family=VShell | pulse='From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign' pulse_id=6b24e752edee397a303e773d
+2a9b7177b71e68e0e37ab4b981844744e468a06c83e0112139207e112a89ef58	OTX	2026-12-18	family=VShell | pulse='From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign' pulse_id=6b24e752edee397a303e773d
+04b30666c874f522bd1af91deef2b19a4dba7f1ed55ae1a9546b6c2f2fdac7b3	OTX	2026-12-18	family=VShell | pulse='From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign' pulse_id=6b24e752edee397a303e773d
+da3315df2f5202a9c877a262443323b5986bc4ae	OTX	2026-12-17	family=Fiber.Program.dll | pulse='Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2' pulse_id=6b241d5d01b67b36910b6de4
+d83cd2feee765ea5a1d4402052a886e0abd0b06f	OTX	2026-12-17	family=Fiber.Program.dll | pulse='Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2' pulse_id=6b241d5d01b67b36910b6de4
+5fab1a19921d490637fb03cd50c93f52cd82c6e1	OTX	2026-12-17	family=Fiber.Program.dll | pulse='Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2' pulse_id=6b241d5d01b67b36910b6de4
+0f91e8c77dc84751a48612223ce3ba62f2287fdf	OTX	2026-12-17	family=Fiber.Program.dll | pulse='Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2' pulse_id=6b241d5d01b67b36910b6de4
+e29ff16b451a01993d3ba540e5e39201	OTX	2026-12-17	family=Fiber.Program.dll | pulse='Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2' pulse_id=6b241d5d01b67b36910b6de4
+7f89713dbf7299f4c42443111182f4d4	OTX	2026-12-17	family=Fiber.Program.dll | pulse='Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2' pulse_id=6b241d5d01b67b36910b6de4
+0b07c42d848825a218f558dd8528373d	OTX	2026-12-17	family=Fiber.Program.dll | pulse='Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2' pulse_id=6b241d5d01b67b36910b6de4
+0332f87ac69ec47dbb1d517c5cae384b	OTX	2026-12-17	family=Fiber.Program.dll | pulse='Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2' pulse_id=6b241d5d01b67b36910b6de4
+bfde3dc366b8bcd653fad880e8e3c00340f0d98d5f65b0d2b78c1ed21fcb5c35	OTX	2026-12-17	family=ransomware extortion | pulse='Operation WhiteArmor' pulse_id=6b241d5ea29d0ed737cd419a
+becffa7cfec70af41624da2985e710196f56fd34fe9a50fe9c0c5bfa1260be33	OTX	2026-12-17	family=ransomware extortion | pulse='Operation WhiteArmor' pulse_id=6b241d5ea29d0ed737cd419a
+b47411036ca3832f70c70755420dbcbe565b4fc4cd8490e08c2226beab119bcf	OTX	2026-12-17	family=ransomware extortion | pulse='Operation WhiteArmor' pulse_id=6b241d5ea29d0ed737cd419a
+43f85ab2a147c46a1959f4e5757c338826c9df34f41e0bd4ae0a049cc0d6dc24	OTX	2026-12-17	family=ransomware extortion | pulse='Operation WhiteArmor' pulse_id=6b241d5ea29d0ed737cd419a
+cfc4c9a9222671481fe84ec1820e753d100bb352d965c59dfa02c3fd801f9ca9	OTX	2026-12-17	family=supply-chain | pulse='Analysis of Lazarus Fake Interview Campaign and Victim Fund Triage Platform' pulse_id=6b241d5e917bb2efdfa38ca4
+b76ef23fd565bcb7ccb650333ac6b01907d4e9dea7cc2417683969ceaf077497	OTX	2026-12-17	family=supply-chain | pulse='Analysis of Lazarus Fake Interview Campaign and Victim Fund Triage Platform' pulse_id=6b241d5e917bb2efdfa38ca4
+3f6df462b2d0a69d8edce7d2b2d7e41a733b4c1cd7bd1a1aeeb7a082b7b311f3	OTX	2026-12-17	family=supply-chain | pulse='Analysis of Lazarus Fake Interview Campaign and Victim Fund Triage Platform' pulse_id=6b241d5e917bb2efdfa38ca4
+3c9b341d5ce4c6a0ff3e52c108f3d18f14a840a6377b8aafd7417d447c9a38f3	OTX	2026-12-17	family=supply-chain | pulse='Analysis of Lazarus Fake Interview Campaign and Victim Fund Triage Platform' pulse_id=6b241d5e917bb2efdfa38ca4
+31d1661d9633c9bc825c6739814dc568b761e2426e5c5c4154d95bffc28ee6b1	OTX	2026-12-17	family=supply-chain | pulse='Analysis of Lazarus Fake Interview Campaign and Victim Fund Triage Platform' pulse_id=6b241d5e917bb2efdfa38ca4
+066c64b5c20fcde63e0acea7b5b0a97b75cf10bae8f19565476d634d4afdd2f9	OTX	2026-12-17	family=supply-chain | pulse='Analysis of Lazarus Fake Interview Campaign and Victim Fund Triage Platform' pulse_id=6b241d5e917bb2efdfa38ca4
+33ff3edaf55a8e03dcbc7cb40d498a49	OTX	2026-12-17	family=supply-chain | pulse='Analysis of Lazarus Fake Interview Campaign and Victim Fund Triage Platform' pulse_id=6b241d5e917bb2efdfa38ca4
+e38566d272c3815254dd202e625dd9b51f552803ca0cb7a7064386058678cd6f	OTX	2026-12-17	family=Warden | pulse='Automated C2 Extraction For The Warden Information Stealer' pulse_id=6b24583e8d285d57b8edff11
+4278827f081f297490d6d26d4d84cd0618ce7d7835cef867e3cee587e550f6cc	OTX	2026-12-17	family=Warden | pulse='Automated C2 Extraction For The Warden Information Stealer' pulse_id=6b24583e8d285d57b8edff11
+5bb13aab46d3aa2d2beb042141e8f783f8b6603e	OTX	2026-12-17	family=Warden | pulse='Automated C2 Extraction For The Warden Information Stealer' pulse_id=6b24583e8d285d57b8edff11
+46880546a102cab750520bded33f15b8	OTX	2026-12-17	family=Warden | pulse='Automated C2 Extraction For The Warden Information Stealer' pulse_id=6b24583e8d285d57b8edff11

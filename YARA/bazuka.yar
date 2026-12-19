@@ -1,0 +1,45 @@
+rule bazuka
+{
+    meta:
+        description = "Auto-generated stub for bazuka based on 26 hashes"
+        author      = "ti-pipeline (auto-generated)"
+        date        = "2026-12-19"
+        version     = "1.0"
+        source      = "OTX"
+        family      = "bazuka"
+        hash_count  = "26"
+
+    strings:
+        // Hashes (SHA-256) – reference only; add byte-strings/imphash conditions below
+        // ffc35c48d8a5cb1ee3e5bdc80e0df3e8509e8dd840edd0b9fb0ff5d5880834d0
+        // f046b50166c8229b49839eeebcc7fd14bf3f198e4ec1bfde8a5b271e1407dec5
+        // de97f4864e94eb9fecd018d51c36fc0a2e0d3a67e9bb83ab0e5ac29ad101f292
+        // d0fc542db2602d3a881c825c4d58e5ae34db054496d64c9185a84dceab30a850
+        // d0ba986440b06c4b587690acd3e594cc674c82408cd4f5c59c7f6675a2b4d9c0
+        // c181d5c6c098f9f4ac6b10e4b1d69a0278bb3e07f260d0013244113c8504f39a
+        // c08a5f3df1693b03540db8c6c001b5e7f98ea6121ad4aca9c6904c798f4f4635
+        // b97b3ca1fdce56ae41418b287ca0e97d93ea16ec7b9182bdde459bba8b09f661
+        // b7987e06d515fa06751a014a034b680f5a2c185bf0eb1fcf76c29b8626527d53
+        // adf9a4689e4c178a8c8fedef5e0bdf7be6ab443264125efabfadd8e1594bd471
+        // ac57a003ad4464ac357ae78e8e4eb24aae9d8442545129f82ad683efa1b2ad99
+        // ac34c61cb7368ba4409311a7492bf14316e1cee1f2984955005915d6ec7336f3
+        // 910911b7d1be3f67c926067e923ba86be6100366e52f0fe30484176353bf1701
+        // 8ee9d88db8874662c7743bb0f7d06e852c372b2bdb1846a12afb71a62b8f0a7b
+        // 84849921d229c4e6c1a43af86582bff7560e938e96ad8b01b0ff13dafe559757
+        // 7361a1ad372367dfc11421385632586da4aaf164c41f67e0acb2ccdb7931e3c1
+        // 5cf38406fbed48fe110bcf1e84314429e1f649a2539c00b78216a5808fb53aa0
+        // 5be63e04a98988d8d15d12cdf2af8cd6b1b6b8681e511587bb1a22ebcb32583f
+        // 4dcad3a1547c72d08ccb86dc393e14935c7f06ebe3ca63ba30e51b98ab4930e1
+        // 4d572669d6000304a692874c1583021dfdb4f2f113ea487e470f7e4c486e503a
+        // 3da80bbcf6c6e7ff117db4cdfe1422375ecf1db97b61574359f97a1da43566ae
+        // 3cb8711a51331123247476eef768c435d6286a21cd8ac5479a6276349632c82b
+        // 38bf5b694512cf14620edc0af700c08e7570fa5a20b4c3c052c7fe8823b2ec5f
+        // 2cc693857f47758e974c3ee928a4fe0fdba444b7efe5a284dcfc0d3b47429275
+        // 1c29e14001edcfc548e1ae43572aa17f91ad89ce09a0e9028737077d7af97d30
+        // 0785f8ca820ccfb62be61ac4bd55fd5295a771cab9e4cd91fc4eb1e3c43af3db
+
+    condition:
+        // TODO: replace with byte-level strings, pe.imphash(), or hash.sha256() checks
+        // Example: pe.imphash() == "aabbccdd..."
+        false  // stub – analyst must complete this rule
+}

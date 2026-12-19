@@ -1,0 +1,34 @@
+title: Network Connection to Ethersnake Infrastructure
+id: 78e306e9-5cf7-4799-ab8b-0fe4b7dabf92
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Ethersnake.
+date: 2026-12-19
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - asp.net exploitation
+    - blockchain infrastructure
+    - cve-2026-142748
+    - etherrat
+    - ethersnake
+    - iis servers
+    - malware.ethersnake
+    - nemesiis
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'plexmex1bcd.tech'
+        DestinationIp|contains:
+        - '85.192.42.38'
+        - '68.164.5.179'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

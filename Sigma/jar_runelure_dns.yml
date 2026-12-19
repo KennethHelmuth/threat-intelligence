@@ -1,0 +1,24 @@
+title: DNS Query to Jar.Runelure Domains
+id: 72e4b8db-42e6-4325-9668-98437b755af4
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Jar.Runelure.
+date: 2026-12-19
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - malware.jar.runelure
+    - runelure
+    - stealer
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'stellaspicy.com'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium

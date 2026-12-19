@@ -1,0 +1,32 @@
+title: Network Connection to Fiber.Program.Dll Infrastructure
+id: 63577346-c340-4e9c-819a-b5c2c6189af6
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Fiber.Program.Dll.
+date: 2026-12-19
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - blockchain c2
+    - developer targeting
+    - ethereum
+    - malware.fiber.program.dll
+    - smart contract
+    - solidity
+    - steganography
+    - supply chain attack
+    - typosquatting
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'vault88x.secure-efficient2.su'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

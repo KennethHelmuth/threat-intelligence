@@ -1,0 +1,30 @@
+title: Network Connection to Ransomware Extortion Infrastructure
+id: c56a400a-02f0-4618-b6a0-09ee12474adc
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Ransomware Extortion.
+date: 2026-12-19
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - cve-2026-76954
+    - database destruction
+    - malware.ransomware_extortion
+    - ransomware extortion
+    - sql injection
+    - urosoft
+    - whitearmor
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationIp|contains:
+        - '138.117.109.101'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium
