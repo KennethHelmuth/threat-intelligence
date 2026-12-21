@@ -1,0 +1,36 @@
+title: Network Connection to Win.Hermes Stealer Infrastructure
+id: 7ce8a90b-d0f2-431b-af2a-3dd42ac72f4f
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Win.Hermes Stealer.
+date: 2026-12-21
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - ClickFix
+    - DesktopStreamClient
+    - Hvnc
+    - Lold
+    - MaaS
+    - SyncService
+    - abe-bypass
+    - com-hijacking
+    - hermes
+    - hermes-stealer
+    - infostealer
+    - loader-c2
+    - malware.win.hermes_stealer
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationIp|contains:
+        - '38.97.40.133'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium
