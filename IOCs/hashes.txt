@@ -34388,3 +34388,172 @@ f6cb1b634e69b2f1dda725051df0d93f5c2d60e0	OTX	2026-11-21	family=citrix vdi | puls
 0258676e0a3ca7eaa2002fbb546c34b8	OTX	2026-11-20	family=XenoRAT | pulse='October 2026 APT Attack Trends Report (Domestic)' pulse_id=6b0055920249dca4654a73bb
 0121013a2620f58f26cf153da49002df	OTX	2026-11-20	family=XenoRAT | pulse='October 2026 APT Attack Trends Report (Domestic)' pulse_id=6b0055920249dca4654a73bb
 00fb5037e6a111c55f9d6673a103bf0a	OTX	2026-11-20	family=XenoRAT | pulse='October 2026 APT Attack Trends Report (Domestic)' pulse_id=6b0055920249dca4654a73bb
+39baee281798c97f278a2073dc6c8a927c3cafa5d59283b9ea5d687f982bab66	ThreatFox	2026-12-22	family=unknown | confidence=100% threat=payload
+1299613cd50b2930aa21ed867a4391606be1bcb6fd19fab40965a66ca689f9ca	ThreatFox	2026-12-22	family=unknown | confidence=100% threat=payload
+187d4767c1492c66d24388ebad24bb21401b6188693363114c80de198f8abc2b	ThreatFox	2026-12-22	family=unknown | confidence=75% threat=payload | vt=5/74
+6ad46cf47e607149a5fd96c0eb5907e1783927b47067afebeddaf1db22204374	ThreatFox	2026-12-22	family=unknown | confidence=75% threat=payload | vt=2/74
+0fcc726272f5acd84cf5e23b426ad16a1ccefff3aaff762045c37a4ee3487445	ThreatFox	2026-12-22	family=unknown | confidence=50% threat=payload | vt=2/74
+c84615bfca83ebf85c4e48ee2ded23841046f5eaeaab7867d9b601961d6efdf0	ThreatFox	2026-12-22	family=unknown | confidence=100% threat=payload | vt=13/73
+047789a2bfe09197bc3b8023d0ac23f932fe20d7d4db49cfd3f39a96988348ac	ThreatFox	2026-12-22	family=win.asyncrat | confidence=50% threat=payload | vt=61/74
+c48104caf420b760048570b9d525b5ab2fb07c00c7c7bd83c6fca527004f94af	ThreatFox	2026-12-22	family=win.asyncrat | confidence=50% threat=payload | vt=57/73
+445cf4157b6aea8618ef93b449f0821c3b24732973f26c915c86026782988ee3	ThreatFox	2026-12-22	family=unknown | confidence=50% threat=payload | vt=6/74
+222111fe853fe1fbf9d04ee11edd7c9e2520bb1c1eac44c67c2a2ff03951faaa	ThreatFox	2026-12-22	family=unknown | confidence=75% threat=payload | vt=1/73
+ff32ac4c36b2ee35a6cb617477e4f59e1bbc1e0e0f6598b3fe7d26c549e1311a	ThreatFox	2026-12-22	family=unknown | confidence=100% threat=payload
+0dee8daad3f11fb6e63ab62b936022f78b11be87f600689d9636dff74d1ac9b6	MalwareBazaar	2026-12-22	filetype=elf md5=d57ff6f59225dcad01ef5a7ae39fec3f sha1=bebfed575ca8b2f585e2344c691fbf1688fbea0b | vt=31/75
+46a230a230e34329ec69d7840613ec208f694654cbf0befddcb406075df2dd08	MalwareBazaar	2026-12-22	filetype=exe md5=e1e556d50eda47f59b5837e93ca87893 sha1=3b673009248c96c40b5e4deb58b2edcd2bd1f846
+ff40bdce7780e6e8277e62ef499217261515e74980985f20864e813f1d887c5b	MalwareBazaar	2026-12-22	filetype=exe md5=ee059672347144a842ea255f8c0ccda3 sha1=1bbb0b84070a0b4aff211cebfef59c868bdfecd3
+efd85a0b45c522805f7d39f6c67224b399e5f8c0ab10cc0b298d719dca0645a3	MalwareBazaar	2026-12-22	filetype=exe md5=be657f0dcd9a00997bfb520f1879aa28 sha1=0f9979896f3ede1f6027d1f133735b50a83ceed6
+6f78a2b31c507a8e03a5a6f02154a7815c6563f3f01b04369ffbf4537ed6bec6	MalwareBazaar	2026-12-22	filetype=exe md5=5faf69a6b71da5238fbc7757602239c7 sha1=1bad9ede6af4f0869531a7d5f945cebd6610abe2
+d0869c85fe891c3040594db8ae7212f148061ddb7fc3ad6408361346646dab69	MalwareBazaar	2026-12-22	filetype=exe md5=4e2f006d610834cccd9caddfa518c908 sha1=e83772c2558282099b94dfa62f94a2b51b68f714
+cc399c4f2f029a09ec042599330f75d8696c2c3bc4437a40e8d330d8adc6719a	MalwareBazaar	2026-12-22	filetype=sh md5=d9648df4ba87ed783ebdfdd210ee815e sha1=aff156ff71b165a34d9462b0ff5a9f1292a2d864
+c4de7d641a49bb71e0e40041f3b64d4c39fc4900d4156ae8da9b66e226c3a2ad	MalwareBazaar	2026-12-22	filetype=sh md5=509858ce6f247c3dc1afd8728fa7bfa3 sha1=943027a442fffff0fe81cea6946d68e40f4411f7 | vt=7/73
+53cce9546b2227e681f38e24f426106ec082ff28cb0917e66b2b25ddfbc148d4	MalwareBazaar	2026-12-22	filetype=elf md5=57b81701e59208d89f1db407bf9e4545 sha1=7a9ba45b1685c1f1aef2ca74b48f46b651936a60
+c49e17ec4a507655ed5d1fee38d19a6c2792150d0bf55e39d28d48e811016211	ThreatFox	2026-12-22	family=unknown_rat | confidence=92% threat=payload
+869af4c6a9d85741f7720265ec0f6547a3d9078cc432b9c7dfdb2ba1c4a65a6d	ThreatFox	2026-12-22	family=unknown_rat | confidence=92% threat=payload
+39b0603c96f27ddf3f5a715947513fd4dc411679ac0b373466eeec6fbf65363d	ThreatFox	2026-12-22	family=unknown_loader | confidence=92% threat=payload
+84a9b1c2ce3df2654a6bf05b82c1e9a640d39514e9f093c8793ac9d33b8125de	ThreatFox	2026-12-22	family=unknown_rat | confidence=95% threat=payload
+cbbc8001d4d2374e4b15054f9f2f398238482cc6b5f2dff6a458229a3b0a8e23	ThreatFox	2026-12-22	family=unknown_stealer | confidence=100% threat=payload
+3a00d73ec5be73acec021fe7fa166d57cb0343aac7ca2f1dadff75e2556788b7	ThreatFox	2026-12-22	family=unknown_stealer | confidence=100% threat=payload
+cbcb7eaba2ca205affc8ae3950894548c38c295cfd5e3098d2fcddbf1f2b8a9a	ThreatFox	2026-12-22	family=unknown_stealer | confidence=100% threat=payload
+92fba20fa672b02a1597648aae283ea336e93cbe34dc4ce819aab1cdd33dc79c	ThreatFox	2026-12-22	family=unknown_stealer | confidence=100% threat=payload
+bf5a87cda27d138c68f3ff5255161b356ac89ae98b0945bc92b472c637bdb26f	ThreatFox	2026-12-22	family=unknown_stealer | confidence=100% threat=payload
+d347a145bf353ea232534bbdfb939aa2ce7e5d9d150027e11dbcbbd38bbe4b3c	ThreatFox	2026-12-22	family=unknown_stealer | confidence=100% threat=payload
+f655d58092bf5b30b39568b6d4c1ae87003c93ceb68043708221fa2796d1c672	ThreatFox	2026-12-22	family=unknown_stealer | confidence=100% threat=payload
+ef7cbce1e6c593f12c939960d674984b4581222562b2b9de30463302edea3197	ThreatFox	2026-12-22	family=unknown_stealer | confidence=100% threat=payload
+14856fd5c2a04367a96a2b0a2001406b9d04df9d3ecc6bdde5eb131af52406d5	ThreatFox	2026-12-22	family=unknown_stealer | confidence=100% threat=payload
+4565609083ba783f55814e7a73946457a05f85136e564afee500da57e0ccbdc0	ThreatFox	2026-12-22	family=unknown_stealer | confidence=100% threat=payload
+811fd55d747bfbf40180aae527a6e935f7b074972810c66f7abbb7dd2e2a9b71	ThreatFox	2026-12-22	family=unknown_stealer | confidence=100% threat=payload
+e1be723b2785c14ed16d66b803ed43c6f9ea6dabb3f664e730fabe1d03b98a5a	ThreatFox	2026-12-22	family=unknown_stealer | confidence=100% threat=payload
+43e1bfe9e3e7a144e8985012a7d2a6ed939ab2ce062667e0934b0dc03cc9ef24	ThreatFox	2026-12-22	family=unknown_stealer | confidence=100% threat=payload
+3937fdca2c1edbc75c7679791cd8f6667f15952131ee83034effcd2fa708b09a	ThreatFox	2026-12-22	family=unknown_stealer | confidence=100% threat=payload
+f883494519f6269abbc703e1e11fffd03966589de3a49a627674770316cd940a	ThreatFox	2026-12-22	family=unknown_stealer | confidence=100% threat=payload
+d7de2bee4c2dc8fb1f83056b5385c4802231471ddf8d17defc2a05c4c6116cd2	ThreatFox	2026-12-22	family=unknown_stealer | confidence=100% threat=payload
+e627cbd95bf9a9ecc479137caedd63d240c5a1944b58282e7ef061afe9843c46	ThreatFox	2026-12-22	family=unknown_stealer | confidence=100% threat=payload
+414d722bf4f5a70de0cb98f1d7f309ac6043b28ea29ecc44f42b9c203a59798a	ThreatFox	2026-12-22	family=unknown_stealer | confidence=100% threat=payload
+758af5213a43b486c4b944e143a08b43f3226f3edc16cfb2d898712a69849ab1	ThreatFox	2026-12-22	family=unknown_stealer | confidence=100% threat=payload
+298e250ea6dd41adc69242309d6d88e764cad30474754a5b5ffa26edbf3367e2	ThreatFox	2026-12-22	family=unknown_stealer | confidence=100% threat=payload
+3fe0db771a5f010e9f0900ff8e349609d71d87ac2654559ee71c0c576164bfc2	ThreatFox	2026-12-22	family=unknown_loader | confidence=95% threat=payload
+bb4fd317e25647d1f0ee34436876dfc78096a3dfca4ce9606db359e9db5d4bb9	ThreatFox	2026-12-22	family=elf.xmrig | confidence=95% threat=payload
+06308e3e181cbac59c529a47bcb9addf2b6d242389a781cc00551c5dd071ce57	ThreatFox	2026-12-22	family=unknown_stealer | confidence=100% threat=payload
+ebdb6f846957bb8ce52aa88bd48e6882f52462699a1433343c0b8acc04083c93	ThreatFox	2026-12-22	family=unknown_stealer | confidence=100% threat=payload
+14c18b78fda52e56d18b06b9f93a8db4b6885c22a9adc386766dc288c0a4eaf2	ThreatFox	2026-12-22	family=unknown_stealer | confidence=100% threat=payload
+f22b9d214a0be57ee0a7183376610de9679a682dc8488f0957bb90f0e9142999	ThreatFox	2026-12-22	family=osx.amos | confidence=100% threat=payload
+74853de22684b68f72d40596749756e6fdcc637452d4efaec7b89329d888b207	ThreatFox	2026-12-22	family=osx.amos | confidence=100% threat=payload
+33390d038a90aed7bcf7f5729e72c6b5a9db3c4d11cdd141216df9e3b9180eb7	ThreatFox	2026-12-22	family=osx.amos | confidence=100% threat=payload
+369c9896d6a3004615de8f12da686ef90bc5f9d70391baafa2385a03a14a1314	ThreatFox	2026-12-22	family=osx.amos | confidence=100% threat=payload
+f76b48ea57bff40ccca8f09dd64dd2d2fb47b5fe59b408ad894b65b198050900	ThreatFox	2026-12-22	family=osx.amos | confidence=100% threat=payload
+1360f21c13defb6abfb70dc2302a4790443738bb93954924b8b5f6db630f1696	ThreatFox	2026-12-22	family=osx.amos | confidence=100% threat=payload
+7f924bc61a335e8bd3a7785ae5faf0fe07e33d4675fdfdab821bc8e00f8067a9	ThreatFox	2026-12-22	family=osx.amos | confidence=100% threat=payload
+b3486b8d22426fd7f201194aa025ecac340a3318f2bde8b5962c2df220a47c67	ThreatFox	2026-12-22	family=osx.amos | confidence=100% threat=payload
+8f6c15540f8ebbd5da32f459c2cb78ef2d47f1c0d2daa8661be17a233bbc3283	ThreatFox	2026-12-22	family=osx.amos | confidence=100% threat=payload
+ce3f22005cbd3e4aeaccd928a07971fa3da4cfcf0f7ef86b9bdca60d1ce52aea	ThreatFox	2026-12-22	family=osx.amos | confidence=100% threat=payload
+aa0b18508a413999e0be21c8c76b8daba66952c562567498affa310cea7988c1	ThreatFox	2026-12-22	family=osx.amos | confidence=100% threat=payload
+83de517530fe80521a32349a5052dd8dd8095e219bbc88816ce7665a68d17672	ThreatFox	2026-12-22	family=osx.amos | confidence=100% threat=payload
+a7b5f759084c1403bfd24db8e8f1e449172fcb5783bfee65cd02f88af5adedf6	ThreatFox	2026-12-22	family=osx.amos | confidence=100% threat=payload
+8a5f8146dd29c6471b88ed7d5ad0dc61940a1115a8fe4a5c3c6beb0f938654e6	ThreatFox	2026-12-22	family=osx.amos | confidence=100% threat=payload
+1fd3cd10da3603253cb94c1a3a82462c9cdbbb67b91da760ecec2e924399b061	ThreatFox	2026-12-22	family=osx.amos | confidence=100% threat=payload
+61c79767aa2fb61c24951a833f0fa1952c022642233f640794be6441675508f8	ThreatFox	2026-12-22	family=osx.amos | confidence=100% threat=payload
+f03b6cfd17f3080cc72a1cf182eb4c703ca7c86bcf3088e4648a0cc121b9f879	ThreatFox	2026-12-22	family=osx.amos | confidence=100% threat=payload
+bef0f592189cd5296528a3bd5696abc68b0a93eb5afe060436ecb07fe69022f5	ThreatFox	2026-12-22	family=osx.amos | confidence=100% threat=payload
+feda5a2697206747694c47dfafc47187460d53122b6918e4d047670a6e6fc185	OTX	2026-12-21	family=Sorry | pulse='Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS' pulse_id=6b28f4fa7c92b4dc378f3617
+f9c9daa466d4e45414bb95130d0931ec80b2750c8093f19ab0e4988a71245a75	OTX	2026-12-21	family=Sorry | pulse='Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS' pulse_id=6b28f4fa7c92b4dc378f3617
+f6c6e0973ac0fa1ba93c7976b85ef52a8a4bfbf11d17954b34bf5dc73cd0be46	OTX	2026-12-21	family=Sorry | pulse='Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS' pulse_id=6b28f4fa7c92b4dc378f3617
+e4b7a0bdd7fd1892bc85e025b6dfd80fedeb8ac5ec080005cb02671db68c55d2	OTX	2026-12-21	family=Sorry | pulse='Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS' pulse_id=6b28f4fa7c92b4dc378f3617
+d53079317ca87a4d617e2590192c1acc522ac364f8a8bad690b7eaf79a68c722	OTX	2026-12-21	family=Sorry | pulse='Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS' pulse_id=6b28f4fa7c92b4dc378f3617
+d23897cf40167c05f713689b408d0235e0623887a722aaed54cb66a8d85049c5	OTX	2026-12-21	family=Sorry | pulse='Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS' pulse_id=6b28f4fa7c92b4dc378f3617
+cc3eba161ec50fead5ed633a259ba5faba92df1bff3aae86d7474376374d315a	OTX	2026-12-21	family=Sorry | pulse='Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS' pulse_id=6b28f4fa7c92b4dc378f3617
+ba1014dc121b23081a10fd94cdd97471f86c963d45a62d88faeefb0103db5a3e	OTX	2026-12-21	family=Sorry | pulse='Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS' pulse_id=6b28f4fa7c92b4dc378f3617
+af80e8d26f1a6ef3d8662ca79e7db2d80232119ee2adf1752c97c6829f5b164e	OTX	2026-12-21	family=Sorry | pulse='Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS' pulse_id=6b28f4fa7c92b4dc378f3617
+9fb5d2f7b0e6fa176cc34dee77706d51126128f9b03291baf31fd834a3b1d63c	OTX	2026-12-21	family=Sorry | pulse='Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS' pulse_id=6b28f4fa7c92b4dc378f3617
+9320afe66c18375ed34127874ab1ea7cbaf0e4cd845281da5cb40b515ff05533	OTX	2026-12-21	family=Sorry | pulse='Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS' pulse_id=6b28f4fa7c92b4dc378f3617
+8ddf797dfa004354e920a7576c8dd04a032519036a9065c4c6fde12f0163ea72	OTX	2026-12-21	family=Sorry | pulse='Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS' pulse_id=6b28f4fa7c92b4dc378f3617
+651c19579d6448c72974c71e595fd5053e633a4fbd2cf03d8f6eb1814c51cc08	OTX	2026-12-21	family=Sorry | pulse='Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS' pulse_id=6b28f4fa7c92b4dc378f3617
+5e208e10ca595eae76df08d45304846d6c50342dd8ef435bde034028cb3b9a34	OTX	2026-12-21	family=Sorry | pulse='Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS' pulse_id=6b28f4fa7c92b4dc378f3617
+53f19a6e5bdcfb82065620a7456d0ee95f185e7a7db515e77fcef1614c36d4a3	OTX	2026-12-21	family=Sorry | pulse='Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS' pulse_id=6b28f4fa7c92b4dc378f3617
+3cd0bbe3e4729d8ffd540d6c84e1c2cb087e278e0d59666cc8146ad75ee45e5d	OTX	2026-12-21	family=Sorry | pulse='Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS' pulse_id=6b28f4fa7c92b4dc378f3617
+33e2972836180534766168e6971e8ac2ec098b849bba6fa6de45499e6d86bad0	OTX	2026-12-21	family=Sorry | pulse='Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS' pulse_id=6b28f4fa7c92b4dc378f3617
+2eca750ab108faf086d5e41909a8a50092280dec7bc648e4de6ceac161b88e99	OTX	2026-12-21	family=Sorry | pulse='Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS' pulse_id=6b28f4fa7c92b4dc378f3617
+2c73196ddf7d8167db43c59c60f45aab89122cb2d5dc8ac69f74e80b57ca8bb2	OTX	2026-12-21	family=Sorry | pulse='Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS' pulse_id=6b28f4fa7c92b4dc378f3617
+1bedcc884b374dfed1da02f21e38f3d7df8c3c0e3b0914b2f2b15c527e95b5e5	OTX	2026-12-21	family=Sorry | pulse='Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS' pulse_id=6b28f4fa7c92b4dc378f3617
+031d6ccb926926f5ad0cec35bb5ab61b480a21f1db3f1826cee1174266916ff1	OTX	2026-12-21	family=Sorry | pulse='Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS' pulse_id=6b28f4fa7c92b4dc378f3617
+ba2fbba0deaeb799dc5605f05fa10b2a7ff885f1	OTX	2026-12-21	family=Sorry | pulse='Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS' pulse_id=6b28f4fa7c92b4dc378f3617
+93b2fbc10a13f1ae7f7d2a7fca187e70ccf5724d	OTX	2026-12-21	family=Sorry | pulse='Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS' pulse_id=6b28f4fa7c92b4dc378f3617
+ec098b849bba6fa6de45499e6d86bad0	OTX	2026-12-21	family=Sorry | pulse='Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS' pulse_id=6b28f4fa7c92b4dc378f3617
+dae02f32a21e03ce65412f6e56942daa	OTX	2026-12-21	family=Sorry | pulse='Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS' pulse_id=6b28f4fa7c92b4dc378f3617
+baf0e4cd845281da5cb40b515ff05533	OTX	2026-12-21	family=Sorry | pulse='Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS' pulse_id=6b28f4fa7c92b4dc378f3617
+9bb007b4648afc22442f324c68135dd0	OTX	2026-12-21	family=Sorry | pulse='Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS' pulse_id=6b28f4fa7c92b4dc378f3617
+979982c2b41f7aa17aa3acc79b470aa2	OTX	2026-12-21	family=Sorry | pulse='Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS' pulse_id=6b28f4fa7c92b4dc378f3617
+9320afe66c18375ed34127874ab1ea7c	OTX	2026-12-21	family=Sorry | pulse='Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS' pulse_id=6b28f4fa7c92b4dc378f3617
+79b3b8b1760bb33a4040d6c4c7d23937	OTX	2026-12-21	family=Sorry | pulse='Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS' pulse_id=6b28f4fa7c92b4dc378f3617
+78f8120254674805fa0aff543b53300d	OTX	2026-12-21	family=Sorry | pulse='Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS' pulse_id=6b28f4fa7c92b4dc378f3617
+651c19579d6448c72974c71e595fd505	OTX	2026-12-21	family=Sorry | pulse='Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS' pulse_id=6b28f4fa7c92b4dc378f3617
+616655b9a3f6735e58eaa828ef63c94f	OTX	2026-12-21	family=Sorry | pulse='Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS' pulse_id=6b28f4fa7c92b4dc378f3617
+4d5a90000300000004000000ffff0000	OTX	2026-12-21	family=Sorry | pulse='Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS' pulse_id=6b28f4fa7c92b4dc378f3617
+492cc8805c0ed0d65bd0e942ebfe633d	OTX	2026-12-21	family=Sorry | pulse='Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS' pulse_id=6b28f4fa7c92b4dc378f3617
+3e633a4fbd2cf03d8f6eb1814c51cc08	OTX	2026-12-21	family=Sorry | pulse='Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS' pulse_id=6b28f4fa7c92b4dc378f3617
+33e2972836180534766168e6971e8ac2	OTX	2026-12-21	family=Sorry | pulse='Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS' pulse_id=6b28f4fa7c92b4dc378f3617
+afa276e9e3539bf0ba3f946b837fff9013911693b70be4da7118b92f08c7e357	OTX	2026-12-21	family=RandApp | pulse='Iranian Hackers Use Fake CBS News and Atlantic Council Websites to Deliver macOS and Windows Backdoors' pulse_id=6b290e676b67eaaf9b8c712e
+a161b00ecc60e4c53924921336d394f2fc44b2f8f5929738b3015e420ab0b03b	OTX	2026-12-21	family=RandApp | pulse='Iranian Hackers Use Fake CBS News and Atlantic Council Websites to Deliver macOS and Windows Backdoors' pulse_id=6b290e676b67eaaf9b8c712e
+a10f2262f00dbabd45ef9c0646537175515b4a11abd6bcb919bca59d1c2bcd3e	OTX	2026-12-21	family=RandApp | pulse='Iranian Hackers Use Fake CBS News and Atlantic Council Websites to Deliver macOS and Windows Backdoors' pulse_id=6b290e676b67eaaf9b8c712e
+e6c71dc2f094f416d28d729c582fdcfc180cc4cf	OTX	2026-12-21	family=RandApp | pulse='Iranian Hackers Use Fake CBS News and Atlantic Council Websites to Deliver macOS and Windows Backdoors' pulse_id=6b290e676b67eaaf9b8c712e
+6f7c98c071df65bef8af794e30e8933e46c4ea59	OTX	2026-12-21	family=RandApp | pulse='Iranian Hackers Use Fake CBS News and Atlantic Council Websites to Deliver macOS and Windows Backdoors' pulse_id=6b290e676b67eaaf9b8c712e
+378b22d9e1ea96d27bc9ebfef9cc3b2afd03fa5f	OTX	2026-12-21	family=RandApp | pulse='Iranian Hackers Use Fake CBS News and Atlantic Council Websites to Deliver macOS and Windows Backdoors' pulse_id=6b290e676b67eaaf9b8c712e
+fbefa9b4cdd44efdeedf4199a910fc47	OTX	2026-12-21	family=RandApp | pulse='Iranian Hackers Use Fake CBS News and Atlantic Council Websites to Deliver macOS and Windows Backdoors' pulse_id=6b290e676b67eaaf9b8c712e
+9a0f66df80e178ec2695aeeed7d54365	OTX	2026-12-21	family=RandApp | pulse='Iranian Hackers Use Fake CBS News and Atlantic Council Websites to Deliver macOS and Windows Backdoors' pulse_id=6b290e676b67eaaf9b8c712e
+668be7ffac39584325e6e6550b2d78b1	OTX	2026-12-21	family=RandApp | pulse='Iranian Hackers Use Fake CBS News and Atlantic Council Websites to Deliver macOS and Windows Backdoors' pulse_id=6b290e676b67eaaf9b8c712e
+ed3c5de5a9a9a3082b3e66d3138e866d26435b3a9eb518ebc05d4242ea77cfa0	OTX	2026-12-21	family=SUOMIRAT | pulse='Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows' pulse_id=6b290f4a054e56a1fa1dd5e7
+cc35a8c69dec2140c8df50c95ba3b0faa2b83e794846c067265f619966086372	OTX	2026-12-21	family=SUOMIRAT | pulse='Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows' pulse_id=6b290f4a054e56a1fa1dd5e7
+aa0507d4629f1d74a13bc9b78d486322b9ede87c48d925bff6c4044589e8d43a	OTX	2026-12-21	family=SUOMIRAT | pulse='Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows' pulse_id=6b290f4a054e56a1fa1dd5e7
+8b2658a47e119be434d91ef43784de82426265541f871adf2d28f03a1f3418ce	OTX	2026-12-21	family=SUOMIRAT | pulse='Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows' pulse_id=6b290f4a054e56a1fa1dd5e7
+84b732858159de26ba44b079870cdea0e90583c0165e85a840108ec8039ed775	OTX	2026-12-21	family=SUOMIRAT | pulse='Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows' pulse_id=6b290f4a054e56a1fa1dd5e7
+8232e7c54717dd64532a0942a2e16d59c9713ba73ad4028922b039527515d0b1	OTX	2026-12-21	family=SUOMIRAT | pulse='Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows' pulse_id=6b290f4a054e56a1fa1dd5e7
+2e6d1fbb7b63f4f284931d61a4fe8d7ca796812d14350289e5cab82e9862b48f	OTX	2026-12-21	family=SUOMIRAT | pulse='Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows' pulse_id=6b290f4a054e56a1fa1dd5e7
+182464195b349309998c3eb07ae16e5fcaa12867f16089c6d946880c9a3ea87c	OTX	2026-12-21	family=SUOMIRAT | pulse='Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows' pulse_id=6b290f4a054e56a1fa1dd5e7
+101415ccdb892b1d2b567fc719afc063f7844ca517a919a2452989b74f138b1e	OTX	2026-12-21	family=SUOMIRAT | pulse='Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows' pulse_id=6b290f4a054e56a1fa1dd5e7
+0fa6f0913269fa1390ec1ee288d023b336c2d87ba0b1c06cc5806ae39931ed81	OTX	2026-12-21	family=SUOMIRAT | pulse='Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows' pulse_id=6b290f4a054e56a1fa1dd5e7
+0a24f3799389010ffe3dccbca13fa9d4a91c429d1e7db5f25a9293263d546dc5	OTX	2026-12-21	family=SUOMIRAT | pulse='Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows' pulse_id=6b290f4a054e56a1fa1dd5e7
+fbc3b6de2e7992608de0e565c8fe7114da42134d	OTX	2026-12-21	family=SUOMIRAT | pulse='Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows' pulse_id=6b290f4a054e56a1fa1dd5e7
+faf41f9897ec9e5fbe4593ca355c193d2321ad79	OTX	2026-12-21	family=SUOMIRAT | pulse='Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows' pulse_id=6b290f4a054e56a1fa1dd5e7
+ebdfb27e977a97512c16bcec9586e6c6541293fd	OTX	2026-12-21	family=SUOMIRAT | pulse='Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows' pulse_id=6b290f4a054e56a1fa1dd5e7
+b09f7aa56a9501aaf049aad2ba19ca905d17fdfa	OTX	2026-12-21	family=SUOMIRAT | pulse='Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows' pulse_id=6b290f4a054e56a1fa1dd5e7
+a12819c82f86f72d248b4d298e3d8d3183d5c916	OTX	2026-12-21	family=SUOMIRAT | pulse='Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows' pulse_id=6b290f4a054e56a1fa1dd5e7
+9af216c96bdacb6098d24f0c8961f61ca3a9ada0	OTX	2026-12-21	family=SUOMIRAT | pulse='Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows' pulse_id=6b290f4a054e56a1fa1dd5e7
+762915d9610537371a5585cc24b630a854797b34	OTX	2026-12-21	family=SUOMIRAT | pulse='Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows' pulse_id=6b290f4a054e56a1fa1dd5e7
+5855db1be83718797d1eadd402fc40a59e2a9f50	OTX	2026-12-21	family=SUOMIRAT | pulse='Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows' pulse_id=6b290f4a054e56a1fa1dd5e7
+3eaf4b8da3f8ac6b1ff4cb8870b51a80adc32324	OTX	2026-12-21	family=SUOMIRAT | pulse='Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows' pulse_id=6b290f4a054e56a1fa1dd5e7
+361251519c5210833d32ce826f4d995315a7bd89	OTX	2026-12-21	family=SUOMIRAT | pulse='Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows' pulse_id=6b290f4a054e56a1fa1dd5e7
+25fbf9da9fdb567cba8fb9dc402f76e34da0fd21	OTX	2026-12-21	family=SUOMIRAT | pulse='Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows' pulse_id=6b290f4a054e56a1fa1dd5e7
+f0ec9fe7a06e309eb550966aaf8c8a6b	OTX	2026-12-21	family=SUOMIRAT | pulse='Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows' pulse_id=6b290f4a054e56a1fa1dd5e7
+de3e28d3a4ec96d9527f3ac7315a34c6	OTX	2026-12-21	family=SUOMIRAT | pulse='Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows' pulse_id=6b290f4a054e56a1fa1dd5e7
+b855ef5691d9123e2e03787107f5aa69	OTX	2026-12-21	family=SUOMIRAT | pulse='Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows' pulse_id=6b290f4a054e56a1fa1dd5e7
+b7cc02458f52da1fc6d1e5d7aa73a23d	OTX	2026-12-21	family=SUOMIRAT | pulse='Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows' pulse_id=6b290f4a054e56a1fa1dd5e7
+b7b499e1d0893acda69173cdec340c19	OTX	2026-12-21	family=SUOMIRAT | pulse='Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows' pulse_id=6b290f4a054e56a1fa1dd5e7
+b5938fa7bfc7c5fe5484a73d2f8611c8	OTX	2026-12-21	family=SUOMIRAT | pulse='Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows' pulse_id=6b290f4a054e56a1fa1dd5e7
+6898c4363f8121b3fdc2f758fda51cbe	OTX	2026-12-21	family=SUOMIRAT | pulse='Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows' pulse_id=6b290f4a054e56a1fa1dd5e7
+5d139a4c29004016041560432df70653	OTX	2026-12-21	family=SUOMIRAT | pulse='Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows' pulse_id=6b290f4a054e56a1fa1dd5e7
+2b79784edd44f4799ef7e791a47e983f	OTX	2026-12-21	family=SUOMIRAT | pulse='Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows' pulse_id=6b290f4a054e56a1fa1dd5e7
+21abcd1ccfadd64e10236abdceec2df5	OTX	2026-12-21	family=SUOMIRAT | pulse='Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows' pulse_id=6b290f4a054e56a1fa1dd5e7
+0140b921710351efc7ad894f73a0eeba	OTX	2026-12-21	family=SUOMIRAT | pulse='Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows' pulse_id=6b290f4a054e56a1fa1dd5e7
+041111392197f7d3b868b2cc03da05ef2900d419e5684aa49b7e24a173d77956	OTX	2026-12-21	family=ForeverLoader | pulse='ClickFix to SnappyClient: Trojanized OutlineVPN Client and Three Signed Binaries' pulse_id=6b254c6fd3da313b6958781f
+4e4770239a27c6292a5050b54d962a344f609684a2529992ada0bba88d337fda	OTX	2026-12-21	family=ForeverLoader | pulse='ClickFix to SnappyClient: Trojanized OutlineVPN Client and Three Signed Binaries' pulse_id=6b254c6fd3da313b6958781f
+eaf2d843dc23f62130e16e24eeb9025b11bcacb951e8b06e69864aa316e6bd5a	OTX	2026-12-18	family=SUOMIRAT | pulse='SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities' pulse_id=6b259c41f1d66bc1a037f66a
+a67a1ef50ffbd674a20c635c110b5e46d0a5735c	OTX	2026-12-18	family=SUOMIRAT | pulse='SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities' pulse_id=6b259c41f1d66bc1a037f66a
+9dac36d3d735d66539287338691d217bc34937f3	OTX	2026-12-18	family=SUOMIRAT | pulse='SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities' pulse_id=6b259c41f1d66bc1a037f66a
+ce629bdbf4af58f6057efd24a5cece59	OTX	2026-12-18	family=SUOMIRAT | pulse='SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities' pulse_id=6b259c41f1d66bc1a037f66a
+c4091f8f3752d06947c9f1ccbca9e5e7	OTX	2026-12-18	family=SUOMIRAT | pulse='SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities' pulse_id=6b259c41f1d66bc1a037f66a
+bea2310036b9258dde41df42300ee4ba	OTX	2026-12-18	family=SUOMIRAT | pulse='SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities' pulse_id=6b259c41f1d66bc1a037f66a
+3a96d529ea67bc69bc71fbfb5059e5c4	OTX	2026-12-18	family=SUOMIRAT | pulse='SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities' pulse_id=6b259c41f1d66bc1a037f66a
+ead90362e3f9feb4fd6dbc186a2f7a4d79c84b63416b1140fba5a135c429ddd2	OTX	2026-12-19	family=ChatSDK | pulse='WebRTC card skimmer targets furniture stores through RenCommerce's CDN' pulse_id=6b25d7d9212b22bdee012fb5
+e62495e1e7195c1dbcec684d15e62944d4986fb2d1d05e1523c3f723ec7f3038	OTX	2026-12-19	family=ChatSDK | pulse='WebRTC card skimmer targets furniture stores through RenCommerce's CDN' pulse_id=6b25d7d9212b22bdee012fb5
+d75cbe861f66224023c73af9d8173b02f554eee52b7979953869d99aa56c31d0	OTX	2026-12-19	family=ChatSDK | pulse='WebRTC card skimmer targets furniture stores through RenCommerce's CDN' pulse_id=6b25d7d9212b22bdee012fb5
+e1b8f23f390256f5e162c99a579c871cf2d215d932943fe4096e60c9e200a21f	OTX	2026-12-18	family=DotNetAgent | pulse='Iranian espionage campaign uses fake Atlantic Council and CBS News pages to stage macOS and Windows backdoors' pulse_id=6b254df4268c66feff9fe4d9
+8a21ce8b7448f7fae8e1a4122b581d1c0f91952f32c3c83a313fe9123b139930	OTX	2026-12-18	family=DotNetAgent | pulse='Iranian espionage campaign uses fake Atlantic Council and CBS News pages to stage macOS and Windows backdoors' pulse_id=6b254df4268c66feff9fe4d9
+4fea302b4c2c150aa42e2779d15c2101501d0748a5c934d3db225ffd91f320db	OTX	2026-12-18	family=DotNetAgent | pulse='Iranian espionage campaign uses fake Atlantic Council and CBS News pages to stage macOS and Windows backdoors' pulse_id=6b254df4268c66feff9fe4d9
+49ae6615e50973ea7775182aa821fa662cf60de79eebb18c6555d93b90040180	OTX	2026-12-18	family=DotNetAgent | pulse='Iranian espionage campaign uses fake Atlantic Council and CBS News pages to stage macOS and Windows backdoors' pulse_id=6b254df4268c66feff9fe4d9
+493b20635496708c38c68b2d923fca8816235f7a818d1d81506112515cd2d68e	OTX	2026-12-18	family=DotNetAgent | pulse='Iranian espionage campaign uses fake Atlantic Council and CBS News pages to stage macOS and Windows backdoors' pulse_id=6b254df4268c66feff9fe4d9
+29b0b72430d0acdce3e367b80fed4e7b5bc22608aba64fbba071997c3c48f14e	OTX	2026-12-18	family=DotNetAgent | pulse='Iranian espionage campaign uses fake Atlantic Council and CBS News pages to stage macOS and Windows backdoors' pulse_id=6b254df4268c66feff9fe4d9
+27c6ce5b3dc4ebda91a54c067542bca3e030572f440dda9a0f28141fa43581e5	OTX	2026-12-18	family=DotNetAgent | pulse='Iranian espionage campaign uses fake Atlantic Council and CBS News pages to stage macOS and Windows backdoors' pulse_id=6b254df4268c66feff9fe4d9
+27413dc144e9440717b59f5bd97d973addfb2a82ea6850067bd9f7a04a5bf4c5	OTX	2026-12-18	family=DotNetAgent | pulse='Iranian espionage campaign uses fake Atlantic Council and CBS News pages to stage macOS and Windows backdoors' pulse_id=6b254df4268c66feff9fe4d9
+224e1ac4867f1639dbe6c002aab0bf34d6a997fc4dffb020d362dcf85618176a	OTX	2026-12-18	family=DotNetAgent | pulse='Iranian espionage campaign uses fake Atlantic Council and CBS News pages to stage macOS and Windows backdoors' pulse_id=6b254df4268c66feff9fe4d9
+20f65535e993d83411e3a272d8deecea51880da1	OTX	2026-12-18	family=DotNetAgent | pulse='Iranian espionage campaign uses fake Atlantic Council and CBS News pages to stage macOS and Windows backdoors' pulse_id=6b254df4268c66feff9fe4d9
+7159483a5bfa1f5a1b16a439cfc46b03	OTX	2026-12-18	family=DotNetAgent | pulse='Iranian espionage campaign uses fake Atlantic Council and CBS News pages to stage macOS and Windows backdoors' pulse_id=6b254df4268c66feff9fe4d9

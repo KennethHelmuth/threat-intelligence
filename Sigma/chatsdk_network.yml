@@ -1,0 +1,32 @@
+title: Network Connection to Chatsdk Infrastructure
+id: 20e67979-4177-4af4-977f-9714505915f7
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Chatsdk.
+date: 2026-12-22
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - card skimmer
+    - cdn compromise
+    - chatsdk
+    - e-commerce
+    - furniture stores
+    - malware.chatsdk
+    - papercut
+    - rencommerce
+    - webrtc
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationIp|contains:
+        - '187.52.42.25'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

@@ -1,0 +1,46 @@
+title: DNS Query to Suomirat Domains
+id: 8072c779-5189-4dd5-aeb4-39d4fd895dd8
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Suomirat.
+date: 2026-12-22
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - clickfix
+    - dll sideloading
+    - domain generation algorithm
+    - fake browser verification
+    - ghostweaver
+    - interlockrat
+    - kongtuke
+    - malware.suomirat
+    - mintsloader
+    - nodesnake
+    - rust backdoor
+    - smb worm
+    - stealc
+    - suomirat
+    - traffic distribution system
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'webupdate6281.net'
+        - 'syncservice9638.com'
+        - 'syncjob4080.com'
+        - 'microrun2689.net'
+        - 'linktrust1611.com'
+        - 'linkbyte9229.net'
+        - 'globalupdate7834.net'
+        - 'glegchner.com'
+        - 'cdnhash8202.com'
+        - 'cdnbox7258.com'
+        - 'authmail8781.net'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium

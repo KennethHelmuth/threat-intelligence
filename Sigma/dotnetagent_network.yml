@@ -1,0 +1,47 @@
+title: Network Connection to Dotnetagent Infrastructure
+id: a1e2f9ae-235a-4801-9c51-40634c3ce7f4
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Dotnetagent.
+date: 2026-12-22
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - clickfix
+    - clipboard-prompt
+    - dotnetagent
+    - iran-nexus
+    - macos-backdoor
+    - malware.dotnetagent
+    - nativeaot
+    - randapp
+    - think-tank-targeting
+    - umpdc.dll
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'meet.atlanticcouncil.live'
+        - 'meet.atlanticcouncil.co'
+        - 'politicsurvey.com'
+        - 'politicrand.org'
+        - 'dpoliticsurvey.com'
+        - 'dpoliticrand.org'
+        - 'cpoliticsurvey.com'
+        - 'cpoliticrand.org'
+        - 'bpoliticsurvey.com'
+        - 'bpoliticrand.org'
+        - 'atlanticcouncil.co'
+        - 'apoliticsurvey.com'
+        - 'apoliticrand.org'
+        DestinationIp|contains:
+        - '194.0.206.18'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

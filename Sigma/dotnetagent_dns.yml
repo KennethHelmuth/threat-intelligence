@@ -1,0 +1,43 @@
+title: DNS Query to Dotnetagent Domains
+id: b64a7ca0-03aa-4134-ad10-eec656157438
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Dotnetagent.
+date: 2026-12-22
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - clickfix
+    - clipboard-prompt
+    - dotnetagent
+    - iran-nexus
+    - macos-backdoor
+    - malware.dotnetagent
+    - nativeaot
+    - randapp
+    - think-tank-targeting
+    - umpdc.dll
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'meet.atlanticcouncil.live'
+        - 'meet.atlanticcouncil.co'
+        - 'politicsurvey.com'
+        - 'politicrand.org'
+        - 'dpoliticsurvey.com'
+        - 'dpoliticrand.org'
+        - 'cpoliticsurvey.com'
+        - 'cpoliticrand.org'
+        - 'bpoliticsurvey.com'
+        - 'bpoliticrand.org'
+        - 'atlanticcouncil.co'
+        - 'apoliticsurvey.com'
+        - 'apoliticrand.org'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium

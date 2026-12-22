@@ -1,0 +1,47 @@
+title: Network Connection to Gophish Infrastructure
+id: c9b78a6a-ca18-4c6c-884b-259819b19b95
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Gophish.
+date: 2026-12-22
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - aitm
+    - credential-theft
+    - evilginx2
+    - evilgophish
+    - gophish
+    - malware.gophish
+    - mfa-bypass
+    - multi-continent
+    - office365-impersonation
+    - phishing
+    - session-hijacking
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'pelenq.by'
+        - 'pt-monitoring.ru'
+        - 'agroconcern.biz'
+        - 'vtb.news'
+        - 'office365-soporte.es'
+        - 'beehacker.es'
+        - 'mail.vtb.news'
+        - 'i.pelenq.by'
+        - '45-56-69-210.ip.linodeusercontent.com'
+        DestinationIp|contains:
+        - '195.133.74.82'
+        - '193.23.137.40'
+        - '178.172.173.84'
+        - '177.253.94.237'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

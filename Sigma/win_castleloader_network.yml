@@ -1,0 +1,35 @@
+title: Network Connection to Win.Castleloader Infrastructure
+id: 3a7298c3-0213-41fa-b1c8-46fe84fd9fa1
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Win.Castleloader.
+date: 2026-12-22
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - AS202412
+    - CastleLoader
+    - ClickFix
+    - Discord-Phishing
+    - GrayBravo
+    - PS_PythonLOADER
+    - TAG-150
+    - malware.win.castleloader
+    - uac-bypass
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'doublecounter2fa.com'
+        DestinationIp|contains:
+        - '178.16.55.223'
+        - '87.58.199.109'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

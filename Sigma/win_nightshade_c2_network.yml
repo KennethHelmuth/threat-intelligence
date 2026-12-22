@@ -1,0 +1,34 @@
+title: Network Connection to Win.Nightshade C2 Infrastructure
+id: 64f58f6d-2073-43b5-abe2-e72899a0c901
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Win.Nightshade C2.
+date: 2026-12-22
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - ClickFix
+    - GrayBravo
+    - LOLD_CFG_V1
+    - Lold
+    - NightshadeC2
+    - OBS-Sideload
+    - TAG-150
+    - WMI
+    - dll-sideload
+    - malware.win.nightshade_c2
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationIp|contains:
+        - '94.26.83.71'
+        - '96.62.218.76'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

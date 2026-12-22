@@ -1,0 +1,35 @@
+title: Network Connection to Randapp Infrastructure
+id: 9cf03986-3a15-4cb1-870f-419dd9b82fc1
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Randapp.
+date: 2026-12-22
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - atlantic council impersonation
+    - cbs news impersonation
+    - clickfix lure
+    - dotnetagent
+    - iranian espionage
+    - macos backdoor
+    - malware.randapp
+    - randapp
+    - randapp campaign
+    - umpdc.dll
+    - windows backdoor
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationIp|contains:
+        - '95.164.93.127'
+        - '77.239.120.155'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium
