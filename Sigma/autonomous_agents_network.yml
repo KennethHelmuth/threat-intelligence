@@ -1,0 +1,41 @@
+title: Network Connection to Autonomous Agents Infrastructure
+id: 3a398706-383e-4567-b39b-db90016add30
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Autonomous Agents.
+date: 2026-12-23
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - aerospace targeting
+    - ai-driven exploitation
+    - artex framework
+    - autonomous agents
+    - chinese-language operators
+    - cve-2022-1388
+    - cve-2024-3400
+    - cve-2024-47575
+    - cve-2026-12795
+    - cve-2026-59822
+    - cve-ops
+    - defense industrial base
+    - hermes pipeline
+    - jfrog artifactory
+    - malware.autonomous_agents
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationIp|contains:
+        - '64.94.85.174'
+        - '203.25.119.71'
+        - '185.220.236.52'
+        - '130.94.114.30'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

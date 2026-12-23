@@ -1,0 +1,31 @@
+title: DNS Query to Js.Tsundere Domains
+id: d55593d1-29a1-4b88-8be0-498db249cfb5
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Js.Tsundere.
+date: 2026-12-23
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - 207043
+    - DinDoor
+    - c2
+    - fofa
+    - malware.js.tsundere
+    - tsundere
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'linkdhen.com'
+        - 'linkdonk.com'
+        - 'gildtown.com'
+        - 'groomfory.com'
+        - 'townstyles.com'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium

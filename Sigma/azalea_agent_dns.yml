@@ -1,0 +1,29 @@
+title: DNS Query to Azalea Agent Domains
+id: fc2697db-c31f-46d7-87e6-b4843e38b418
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Azalea Agent.
+date: 2026-12-23
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - azalea agent
+    - hiodropper
+    - maas
+    - malware.azalea_agent
+    - multi-stage infection
+    - nativeloader
+    - spear-phishing
+    - stageloader
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - '151-244-30-176.shatel.ir'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium

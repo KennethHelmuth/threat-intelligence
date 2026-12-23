@@ -34557,3 +34557,71 @@ e1b8f23f390256f5e162c99a579c871cf2d215d932943fe4096e60c9e200a21f	OTX	2026-12-18	
 224e1ac4867f1639dbe6c002aab0bf34d6a997fc4dffb020d362dcf85618176a	OTX	2026-12-18	family=DotNetAgent | pulse='Iranian espionage campaign uses fake Atlantic Council and CBS News pages to stage macOS and Windows backdoors' pulse_id=6b254df4268c66feff9fe4d9
 20f65535e993d83411e3a272d8deecea51880da1	OTX	2026-12-18	family=DotNetAgent | pulse='Iranian espionage campaign uses fake Atlantic Council and CBS News pages to stage macOS and Windows backdoors' pulse_id=6b254df4268c66feff9fe4d9
 7159483a5bfa1f5a1b16a439cfc46b03	OTX	2026-12-18	family=DotNetAgent | pulse='Iranian espionage campaign uses fake Atlantic Council and CBS News pages to stage macOS and Windows backdoors' pulse_id=6b254df4268c66feff9fe4d9
+a0599468ba51b6857aac75b0a408433833c092c1714dd6cd8d8a24c40404f2e8	ThreatFox	2026-12-23	family=unknown | confidence=75% threat=payload | vt=0/74
+0f1e2e33da0e16920abb4c3cf94973fc7715e569ec7ab8ffdca89baad7404813	ThreatFox	2026-12-23	family=unknown | confidence=75% threat=payload | vt=1/74
+5dec12fc0c27114dbc519f50bc582cb87897ae8bc6eaac64a98850471a361c1d	ThreatFox	2026-12-23	family=unknown | confidence=100% threat=payload | vt=9/73
+317303811836cab2078dcf6cbd8878fba6b4e156ed3d0179cc6511f3284a472a	ThreatFox	2026-12-23	family=unknown | confidence=100% threat=payload | vt=16/74
+118b7d323401814ea8b4e2562fc1e3a94e13837b73c1e97be898fe421538c0f8	ThreatFox	2026-12-22	family=unknown | confidence=50% threat=payload | vt=16/74
+e7bea68d7ee0b08f254b920dc8778c4c68a7202bd93668f9a061e940943c1377	ThreatFox	2026-12-22	family=unknown | confidence=50% threat=payload | vt=30/74
+883baefb785097be5ea4dc86e77f34d1d13f250314d92d2ddc542aa503cc8ffd	ThreatFox	2026-12-22	family=unknown | confidence=100% threat=payload | vt=19/74
+b0f613fc8bbc2d284eaa32b418c48fa3b120b32421a7f5cb0aa69fb0aaa8c36d	MalwareBazaar	2026-12-23	filetype=gz md5=8fc906fe206ddeb9948577fcf54fb415 sha1=5c5e17892b992c95b84bafeff7e23a614d743c93
+ef6c5a51d07b6e6bfe33a26be209ebe6a43ba8f4e087bbb5a53ee91051615284	MalwareBazaar	2026-12-23	filetype=elf md5=c57ac8cceef19d9dce8cbc0bc6b1f84b sha1=0169c783ab4326306cdb4dcd7195ec5ec6f9854a | vt=6/74
+b94b195f5c0e9290b3cd411965caddb9566b06047262a98d2d636309cc28f7bd	MalwareBazaar	2026-12-23	filetype=elf md5=a15c47f23dab77547c20050d8e504990 sha1=4b3cc209ce8762482b41b2f4c1fcf7be51b67614 | vt=29/74
+f5aedaef22db7f4737dab0773feafc63469bdaf2115c3c67eda6cc006eb41230	MalwareBazaar	2026-12-23	filetype=apk md5=b7f9ab5fd61e20d5b142496977d28089 sha1=0b210425dc547408791b1474d80690d2dc32836d | vt=13/74
+d522bd93b4e5bbecbedde2a5f36cad96c9dc90167d8b6be2a3ebe0dedde51b80	ThreatFox	2026-12-23	family=osx.amos | confidence=100% threat=payload
+658afc31a20c4aae8423e1298c8bfdcf3112d2c1d4fd0725ad9c0728edb59ae7	ThreatFox	2026-12-23	family=osx.amos | confidence=100% threat=payload
+e1711d12aadbf99d88134cbc9dcb9c9bb994fb201fc72e4ef48ee9c033b199f7	ThreatFox	2026-12-23	family=unknown_rat | confidence=93% threat=payload
+c0e148cff173ae30579858adf123fd0d8a102b60dc3130c304d4df1fc0708a0f	ThreatFox	2026-12-23	family=osx.amos | confidence=100% threat=payload
+02a4281e384f432f7fd33758edd40479de14a0ae75cb28c713fe64d76954cf02	ThreatFox	2026-12-23	family=osx.amos | confidence=100% threat=payload
+90d244f1284ae630cc1678ca20ff01144807b8fe52425bc59952b398d53015c9	ThreatFox	2026-12-23	family=unknown_loader | confidence=91% threat=payload
+f6d435c67b697a33be5c2304b912ab428326492c3b59f5bb42461f53e3e9a34d	ThreatFox	2026-12-23	family=unknown_loader | confidence=92% threat=payload
+7770528f584ac90ee4e21ba644528b799c60724d1df6536fe85f1732c862f6a8	ThreatFox	2026-12-23	family=unknown_rat | confidence=100% threat=payload
+66bed729ee9dee7c5a072771baa64ed793c41d20004b0eb891bb512404535521	ThreatFox	2026-12-23	family=unknown_stealer | confidence=100% threat=payload
+f84c68227d3e07d3ec317773d9c69b14706c37d69c2ee54485a971e7ffcd5399	ThreatFox	2026-12-23	family=unknown_stealer | confidence=100% threat=payload
+053132e9350629664468f3ae6a62b9a096efe4ef6ef66118472745cae6724846	ThreatFox	2026-12-23	family=osx.amos | confidence=100% threat=payload
+d9704d619fb644a1503d5f26c0f1a0a63d862b696e8eebd5a2285462907c14ce	ThreatFox	2026-12-23	family=osx.amos | confidence=100% threat=payload
+18bd247a6747dddaffe38702f57b16ac719ec8d30d856ba6d27dcc87289fb2af	ThreatFox	2026-12-23	family=osx.amos | confidence=100% threat=payload
+9461ae3003c7bf4fb80b10755a38a7e82fa79aafa94e972233b3f56fcad4ade1	ThreatFox	2026-12-23	family=osx.amos | confidence=100% threat=payload
+33416157bb03bc15781e2e4499c8234ef834974a47ee28c2080accd7b87ab499	ThreatFox	2026-12-23	family=unknown_rat | confidence=92% threat=payload
+022c3a00c3b88659cccdf1abcf682eb564c3e902401eda9a9b6af2f8084a505d	ThreatFox	2026-12-23	family=osx.amos | confidence=100% threat=payload
+f37d7bdf2808e115326c629b4063bdd04c4ff27e53c6e6d41369e67f30ec9881	ThreatFox	2026-12-23	family=osx.amos | confidence=100% threat=payload
+fca90e5454d1d36e0a19871658760edc6ce346dd9429bdfcdb83e53c2b018581	ThreatFox	2026-12-23	family=osx.amos | confidence=100% threat=payload
+5341bf55fbcba4c0c24fbc5d9e66b59aa4f12f6ec1337ca8871eaab0ff3c5c70	ThreatFox	2026-12-23	family=osx.amos | confidence=100% threat=payload
+97f2542647b82f922c6ed1b514a76dc7ba5add287f49469bee16e66a120b77e3	ThreatFox	2026-12-23	family=osx.amos | confidence=100% threat=payload
+7c9dbbab9e0379512057bc32f7a54ff140a68466e770b5dc1d558d95d2c16da3	ThreatFox	2026-12-23	family=osx.amos | confidence=100% threat=payload
+142c65bd3773e741befe55c80929e8d04c7872a05d10d07920131003dcdc4317	ThreatFox	2026-12-23	family=osx.amos | confidence=100% threat=payload
+539f9e10780ad18420794bda51fef29af96611815fbb774e8142154bd2528174	ThreatFox	2026-12-23	family=osx.amos | confidence=100% threat=payload
+f564dc92380013b654a869b0a27d268a7a8c2a06ad4ca6f3313fe528e467606f	ThreatFox	2026-12-23	family=osx.amos | confidence=100% threat=payload
+756b8e74960e6558efa8e9a52d5477bfabb3cc759a309e8b48f853c01d03a142	ThreatFox	2026-12-23	family=osx.amos | confidence=100% threat=payload
+be3446f9856c521091b337743e8b1a52cdf0eab68d3342f753bb8214552aeb0e	ThreatFox	2026-12-23	family=elf.mirai | confidence=92% threat=payload
+3035623abbe1024a0ba0f39694c00b5d8b46ede242768eb7ac7be019a6dcdb27	ThreatFox	2026-12-22	family=unknown_rat | confidence=92% threat=payload
+41119c90f1806208ce882da78764a41b12ca34a4d827563c666ad60ccfb79638	ThreatFox	2026-12-22	family=unknown_stealer | confidence=100% threat=payload
+9468ec658be52836bbec5c8cdd3fe08d12027947cf90d25a1dde4ad6f33f800a	ThreatFox	2026-12-22	family=unknown_loader | confidence=92% threat=payload
+2ddac7aa143d11c8472f51951030aa5f678a8c5ca46cd5e4256baa9f5b067124	ThreatFox	2026-12-22	family=unknown_stealer | confidence=100% threat=payload
+c7d7dc92c849be9b33e34ae6b6caa8c775e84b52dcc876cc37502522b0dd0aca	ThreatFox	2026-12-22	family=unknown_stealer | confidence=100% threat=payload
+774369d7e2ca699e067e2287d71996954b56a10004a5c14bb1e55810c678a009	ThreatFox	2026-12-22	family=unknown_stealer | confidence=100% threat=payload
+ddad45d12e94dd50f234a827444782da7cbe2d6ed03df37a3a96ef7402b4e3d1	ThreatFox	2026-12-22	family=unknown_stealer | confidence=100% threat=payload
+b81764a312c50c87c7e65391037eaa76ce111a358c6c6db22d653dfbe6564d6f	MalwareBazaar	2026-12-23	family=CoinMiner | filetype=exe md5=adae960722e1b1370fbef9718ebfffe8 sha1=f8b92c78a68166eb7bffa76b8c92a622d3bac5c5
+f0900a55abbc0ceaca9954127bc3ba60309ad3c6	OTX	2026-12-17	family=RandReaper | pulse='Iran-Linked Hackers Target Israeli Defense-Linked Firm With RandReaper UEFI Wiper' pulse_id=6b239fb59ebee574365827fc
+eed5dd20ba44c51d284a76604c30a731b0907b01	OTX	2026-12-17	family=RandReaper | pulse='Iran-Linked Hackers Target Israeli Defense-Linked Firm With RandReaper UEFI Wiper' pulse_id=6b239fb59ebee574365827fc
+6f17461b5ac0cc0d59a996eb8f6bd5960ba216dc421791d9ad8fd29160fd43de	OTX	2026-12-21	family=ai tools | pulse='Inside a new InstallFix campaign delivered via Bing search' pulse_id=6b29309cac03b181130a1220
+6b62b9e6bbbbdbae48a8ffcc3b90ab5da3dac9c7c327009c738db54a21dc0a8e	OTX	2026-12-21	family=ai tools | pulse='Inside a new InstallFix campaign delivered via Bing search' pulse_id=6b29309cac03b181130a1220
+1cf0b466bf51e19650cc84d393f4d45549e306743865e5eaeb8c0990018273f8	OTX	2026-12-21	family=ai tools | pulse='Inside a new InstallFix campaign delivered via Bing search' pulse_id=6b29309cac03b181130a1220
+f796f77d41fe7c2f07e6fcc1ffedd492870733c803ece66b16dfb59bc8113de6	OTX	2026-12-21	family=CryRaster | pulse='CryRaster: A Four-Stage npm Attack That Drops a Windows RAT' pulse_id=6b29309dcaa8dbc81fdf96dd
+b5517a2213d4ea9095011717025bf6e6c75976887bb07428e08f4ad896f729c2	OTX	2026-12-21	family=CryRaster | pulse='CryRaster: A Four-Stage npm Attack That Drops a Windows RAT' pulse_id=6b29309dcaa8dbc81fdf96dd
+b281406876c7d90d97b6ee19ba812d7a7a6f184207ff50b26ee8ca0e5173c4c1	OTX	2026-12-21	family=CryRaster | pulse='CryRaster: A Four-Stage npm Attack That Drops a Windows RAT' pulse_id=6b29309dcaa8dbc81fdf96dd
+9ad082d9e788f6d7870c72f45e64b789a0e44423927ee6a7a04838bc06fec13d	OTX	2026-12-21	family=CryRaster | pulse='CryRaster: A Four-Stage npm Attack That Drops a Windows RAT' pulse_id=6b29309dcaa8dbc81fdf96dd
+8c98e2473b551bd169d9348818c84375415d0373352b7baf549e31fe7201abd8	OTX	2026-12-21	family=CryRaster | pulse='CryRaster: A Four-Stage npm Attack That Drops a Windows RAT' pulse_id=6b29309dcaa8dbc81fdf96dd
+89c82948859923d17747ff8f6104dfb6add4596995ff6882d403d46f6a7648c9	OTX	2026-12-21	family=CryRaster | pulse='CryRaster: A Four-Stage npm Attack That Drops a Windows RAT' pulse_id=6b29309dcaa8dbc81fdf96dd
+5713f05de876d75384eb51c41dfbecaa65725582d89d96e8b878ecb5f8194227	OTX	2026-12-21	family=CryRaster | pulse='CryRaster: A Four-Stage npm Attack That Drops a Windows RAT' pulse_id=6b29309dcaa8dbc81fdf96dd
+5550e0862b85a329c07a7011506aa2bf46fb7bf641f68ac66b971ff92a458c97	OTX	2026-12-21	family=CryRaster | pulse='CryRaster: A Four-Stage npm Attack That Drops a Windows RAT' pulse_id=6b29309dcaa8dbc81fdf96dd
+35a7f15a14d9b3898a24ae8662f648050e60ed14abf9d8e5eb07b4e6c1e677a5	OTX	2026-12-21	family=CryRaster | pulse='CryRaster: A Four-Stage npm Attack That Drops a Windows RAT' pulse_id=6b29309dcaa8dbc81fdf96dd
+2d453e6bb605a42dd8e96265b57b20033a08f623ae81a0c1ccab0dd973e91b2f	OTX	2026-12-21	family=CryRaster | pulse='CryRaster: A Four-Stage npm Attack That Drops a Windows RAT' pulse_id=6b29309dcaa8dbc81fdf96dd
+2d0f3b843af70d8a8e9a52bd6fbc98c25d7a4130702d04974ea85fc501c98dcb	OTX	2026-12-21	family=CryRaster | pulse='CryRaster: A Four-Stage npm Attack That Drops a Windows RAT' pulse_id=6b29309dcaa8dbc81fdf96dd
+27c9fbf820ef5ce042eea3d5a06c7ec63b3a92b93b4762a71f84f599788680a2	OTX	2026-12-21	family=CryRaster | pulse='CryRaster: A Four-Stage npm Attack That Drops a Windows RAT' pulse_id=6b29309dcaa8dbc81fdf96dd
+260d30a876963024d3a0a481b354ca6d9dac002515dbefed5087160111d39153	OTX	2026-12-21	family=CryRaster | pulse='CryRaster: A Four-Stage npm Attack That Drops a Windows RAT' pulse_id=6b29309dcaa8dbc81fdf96dd
+1ec69ff66addfeea9f59e602e8bd16c90175505996e52e7feebbef9239c5bf82	OTX	2026-12-21	family=CryRaster | pulse='CryRaster: A Four-Stage npm Attack That Drops a Windows RAT' pulse_id=6b29309dcaa8dbc81fdf96dd
+08028c9f9b93be24124569b325d4c63aa22f49b0e1fd4eecbdab57c012874d66	OTX	2026-12-21	family=CryRaster | pulse='CryRaster: A Four-Stage npm Attack That Drops a Windows RAT' pulse_id=6b29309dcaa8dbc81fdf96dd
+1f0e89d8530e9f934dba86287d8f40c0e2365231	OTX	2026-12-21	family=CryRaster | pulse='CryRaster: A Four-Stage npm Attack That Drops a Windows RAT' pulse_id=6b29309dcaa8dbc81fdf96dd
+c79dfa77d29dc7bd88f6a39efeb5c11a	OTX	2026-12-21	family=CryRaster | pulse='CryRaster: A Four-Stage npm Attack That Drops a Windows RAT' pulse_id=6b29309dcaa8dbc81fdf96dd
+09b7c60c84c24472572e8d00990194c8	OTX	2026-12-21	family=CryRaster | pulse='CryRaster: A Four-Stage npm Attack That Drops a Windows RAT' pulse_id=6b29309dcaa8dbc81fdf96dd

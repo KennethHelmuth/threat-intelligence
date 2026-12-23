@@ -1,0 +1,27 @@
+title: Network Connection to Elf.Perlbot Infrastructure
+id: ce117b42-c32f-4871-a338-8d7a62ccc307
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Elf.Perlbot.
+date: 2026-12-23
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - IRC
+    - dota3
+    - malware.elf.perlbot
+    - outlaw
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationIp|contains:
+        - '102.135.110.100'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

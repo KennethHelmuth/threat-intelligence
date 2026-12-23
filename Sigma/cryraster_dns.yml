@@ -1,0 +1,38 @@
+title: DNS Query to Cryraster Domains
+id: 6ceedd32-aaf2-4c55-934a-e6d9e9897e85
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Cryraster.
+date: 2026-12-23
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - cry_advanced.dll
+    - crybound
+    - cryptocurrency theft
+    - cryraster
+    - discord hijacking
+    - electron malware
+    - infostealer
+    - malware.cryraster
+    - npm supply chain
+    - rat
+    - staged publishing
+    - steganography
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'me.art.art'
+        - 'securesystems.dev'
+        - 'crycry.lat'
+        - 'crybound.pw'
+        - 'breakingxz.lat'
+        - 'artxz.lat'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium

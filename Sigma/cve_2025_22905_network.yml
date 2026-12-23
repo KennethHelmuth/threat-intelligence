@@ -1,0 +1,54 @@
+title: Network Connection to Cve-2025-22905 Infrastructure
+id: b7019c04-4459-4d6b-b57a-a1163587ab0c
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Cve-2025-22905.
+date: 2026-12-23
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - agentic offensive framework
+    - ai-driven attacks
+    - artex
+    - autonomous penetration testing
+    - cve-2014-7146
+    - cve-2014-8598
+    - cve-2019-17558
+    - cve-2021-22911
+    - cve-2023-48022
+    - cve-2023-6021
+    - cve-2024-36401
+    - cve-2025-22905
+    - cve-2025-3248
+    - cve-2025-59528
+    - cve-2025-68493
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationIp|contains:
+        - '69.33.88.36'
+        - '68.115.218.87'
+        - '64.188.91.99'
+        - '38.45.72.90'
+        - '219.133.7.140'
+        - '210.0.244.5'
+        - '195.26.246.148'
+        - '191.217.210.48'
+        - '154.64.246.87'
+        - '144.31.221.127'
+        - '130.12.6.88'
+        - '13.143.63.250'
+        - '103.39.108.200'
+        - '103.31.210.168'
+        - '103.190.214.174'
+        - '103.125.233.55'
+        - '114.242.25.133'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium
