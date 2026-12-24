@@ -1,0 +1,34 @@
+title: DNS Query to Demon Cookies Domains
+id: 790021b8-2b4e-46a2-8804-385e358d779d
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Demon Cookies.
+date: 2026-12-24
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - adobe sign lure
+    - aitm phishing
+    - browser-based verification
+    - calendar invitation
+    - credential harvesting
+    - debull
+    - demon cookies
+    - greatness
+    - jivs
+    - malware.demon_cookies
+    - microsoft 365
+    - phishing kit
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'av.f1maimigp.com'
+        - '98oiukjq.f1maimigp.com'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium

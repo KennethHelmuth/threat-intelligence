@@ -1,0 +1,64 @@
+title: Network Connection to Quickfetch Infrastructure
+id: 4e661ec9-4d15-4893-ad82-f382ce57adcf
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Quickfetch.
+date: 2026-12-24
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - card skimmer
+    - ccrtcclient
+    - chatsdk
+    - cloud storage compromise
+    - credential theft
+    - malware.quickfetch
+    - payment data
+    - quickfetch
+    - retail targeting
+    - rsa encryption
+    - supply chain attack
+    - webrtc
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'livingspaces.bigbullmarketing.com'
+        - 'heliumcomedy.heliumcomedy.site'
+        - 'fwrd.northbridgeads.com'
+        - 'digicert.selusogrowh.com'
+        - 'cdn.donorprefect.net'
+        - 'zvxqur.com'
+        - 'zjxqav.com'
+        - 'xzwqen.com'
+        - 'xjzqev.com'
+        - 'wxqzav.com'
+        - 'wvxqaz.com'
+        - 'wusefa.com'
+        - 'wivevi.com'
+        - 'vzqxim.com'
+        - 'vuzqak.com'
+        - 'vuvemo.com'
+        - 'vonuti.com'
+        - 'viwefu.com'
+        - 'tupegu.com'
+        - 'topadi.com'
+        - 'tasebe.com'
+        - 'taruke.com'
+        - 'sutevu.com'
+        - 'sisipe.com'
+        - 'silubo.com'
+        - 'selusogrowh.com'
+        - 'rojuso.com'
+        - 'rafuhu.com'
+        - 'qzmxui.com'
+        - 'qwxjol.com'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

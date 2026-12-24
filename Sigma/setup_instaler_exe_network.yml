@@ -1,0 +1,40 @@
+title: Network Connection to Setup-Instaler.Exe Infrastructure
+id: 6803cf16-6031-4513-8190-6c04d0b0d4e8
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Setup-Instaler.Exe.
+date: 2026-12-24
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - agentic offensive framework
+    - cve-2022-0434
+    - cve-2026-125812
+    - download substitution
+    - game rom sites
+    - malware.setup_instaler.exe
+    - pentestcode
+    - remote access bot
+    - runtimebroker.exe
+    - russian operator
+    - setup-instaler.exe
+    - sql injection
+    - wordpress exploitation
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationIp|contains:
+        - '48.102.161.144'
+        - '45.91.202.47'
+        - '196.251.122.57'
+        - '192.162.199.167'
+        - '188.137.246.156'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

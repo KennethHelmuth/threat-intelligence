@@ -1,0 +1,30 @@
+title: Network Connection to Hermes Infrastructure
+id: 3e9895d7-57e0-4d9a-8b77-df81965db368
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Hermes.
+date: 2026-12-24
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - ai-augmented attack
+    - blackhatsect0r toolchain
+    - ghosthunters
+    - hermes
+    - jailbroken ai agent
+    - malware.hermes
+    - winupdsvc2
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'cloud-z80lft07.hosteur.net'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

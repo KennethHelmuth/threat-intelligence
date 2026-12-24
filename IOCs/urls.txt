@@ -95536,3 +95536,581 @@ https://artxz.lat/c2/commands/	OTX	2026-12-21	family=CryRaster | pulse='CryRaste
 https://artxz.lat	OTX	2026-12-21	family=CryRaster | pulse='CryRaster: A Four-Stage npm Attack That Drops a Windows RAT' pulse_id=6b29309dcaa8dbc81fdf96dd
 http://artxz.lat/screenviewer/ws	OTX	2026-12-21	family=CryRaster | pulse='CryRaster: A Four-Stage npm Attack That Drops a Windows RAT' pulse_id=6b29309dcaa8dbc81fdf96dd
 http://artxz.lat/proxy/ws	OTX	2026-12-21	family=CryRaster | pulse='CryRaster: A Four-Stage npm Attack That Drops a Windows RAT' pulse_id=6b29309dcaa8dbc81fdf96dd
+http://110.38.8.125:41448/i	ThreatFox	2026-12-24	family=unknown | confidence=50% threat=payload_delivery
+http://119.160.214.163:57872/i	ThreatFox	2026-12-24	family=unknown | confidence=50% threat=payload_delivery
+http://144.91.79.155:8899/f/psk8.ps1	ThreatFox	2026-12-24	family=unknown | confidence=95% threat=payload_delivery
+http://107.189.10.95:8000/s.exe?v=c8eec6a87bd24d06a0ce60502cf4c6c8	ThreatFox	2026-12-24	family=unknown | confidence=95% threat=payload_delivery
+https://app.echallanwkk.my/	ThreatFox	2026-12-24	family=unknown | confidence=90% threat=payload_delivery
+http://78.154.103.33:14296/filter/kworkerd-writeback	ThreatFox	2026-12-24	family=unknown | confidence=75% threat=payload_delivery
+http://78.154.103.33:14296/filter/kworkerd-cgroup	ThreatFox	2026-12-24	family=unknown | confidence=75% threat=payload_delivery
+http://78.154.103.33:14296/filter/kworkerd-irq	ThreatFox	2026-12-24	family=unknown | confidence=75% threat=payload_delivery
+http://78.154.103.33:14296/filter/kworkerd	ThreatFox	2026-12-24	family=unknown | confidence=75% threat=payload_delivery
+http://157.254.233.84/dkchk_win.exe	ThreatFox	2026-12-24	family=unknown | confidence=75% threat=payload_delivery
+https://pub-ae10e191fa1b4e4da9fe33aa9008eab5.r2.dev/f5_update_bcn	ThreatFox	2026-12-24	family=elf.sliver | confidence=75% threat=payload_delivery
+http://132.243.166.7/Windows_serviceag.exe	ThreatFox	2026-12-24	family=unknown | confidence=75% threat=payload_delivery
+http://169.128.70.60:8000/bins/bot_linux_x64	ThreatFox	2026-12-24	family=unknown | confidence=50% threat=payload_delivery
+http://86.106.143.180/o	ThreatFox	2026-12-24	family=unknown_loader | confidence=50% threat=payload_delivery
+http://138.124.79.202/api/drop?tag=cbd1ca43da0c	ThreatFox	2026-12-24	family=unknown_loader | confidence=95% threat=payload_delivery
+http://138.124.79.202/d/cb36cb314bfa	ThreatFox	2026-12-24	family=unknown_loader | confidence=94% threat=payload_delivery
+http://202.47.54.175:58600/i	ThreatFox	2026-12-24	family=unknown | confidence=50% threat=payload_delivery
+http://149.245.192.168:80/d/681124c64993a26f/reborn.x86_64	ThreatFox	2026-12-24	family=unknown | confidence=50% threat=payload_delivery
+https://github.com/xmrig/xmrig/releases/download/v6.21.3/xmrig-6.21.3-linux-static-x64.tar.gz	ThreatFox	2026-12-24	family=unknown | confidence=90% threat=payload_delivery
+http://202.47.54.166:54781/i	ThreatFox	2026-12-24	family=unknown | confidence=50% threat=payload_delivery
+https://github.com/xmrig/xmrig/releases/download/v6.22.0/xmrig-6.22.0-linux-static-x64.tar.gz	ThreatFox	2026-12-24	family=unknown | confidence=90% threat=payload_delivery
+http://192.21.160.215:41822/i	ThreatFox	2026-12-24	family=unknown | confidence=50% threat=payload_delivery
+http://110.38.8.196:41448/i	ThreatFox	2026-12-24	family=unknown | confidence=50% threat=payload_delivery
+http://94.183.208.26:80/a/	ThreatFox	2026-12-24	family=unknown_loader | confidence=93% threat=payload_delivery
+http://161.97.68.218:8089/a/	ThreatFox	2026-12-24	family=unknown_loader | confidence=93% threat=payload_delivery
+http://103.191.118.186:36844/i	ThreatFox	2026-12-24	family=unknown | confidence=50% threat=payload_delivery
+http://149.245.192.168:80/d/24aa5d2537f14110/reborn.x86_64	ThreatFox	2026-12-24	family=unknown | confidence=50% threat=payload_delivery
+http://72.255.59.110:33955/i	ThreatFox	2026-12-24	family=unknown | confidence=50% threat=payload_delivery
+http://153.117.40.42:44906/i	ThreatFox	2026-12-24	family=unknown | confidence=50% threat=payload_delivery
+http://220.152.188.161:42621/i	ThreatFox	2026-12-24	family=unknown | confidence=50% threat=payload_delivery
+http://190.109.252.154:35789/i	ThreatFox	2026-12-24	family=elf.mozi | confidence=75% threat=payload_delivery
+http://223.123.34.216:38198/Mozi.m	ThreatFox	2026-12-24	family=elf.mozi | confidence=75% threat=payload_delivery
+ftp://103.153.68.126/mpsl	ThreatFox	2026-12-24	family=elf.mirai | confidence=75% threat=payload_delivery
+ftp://103.153.68.126/arm	ThreatFox	2026-12-24	family=elf.mirai | confidence=75% threat=payload_delivery
+http://149.245.192.168:80/d/6c0ab0ed8384abcb/reborn.x86_64	ThreatFox	2026-12-23	family=unknown | confidence=50% threat=payload_delivery
+http://130.94.16.173/look/jvcfg_domain.json	ThreatFox	2026-12-23	family=elf.xmrig | confidence=96% threat=payload_delivery
+http://113.254.36.153:50415/Mozi.6	ThreatFox	2026-12-23	family=unknown | confidence=50% threat=payload_delivery
+http://125.42.10.56:54573/Mozi.m	ThreatFox	2026-12-23	family=elf.mozi | confidence=75% threat=payload_delivery
+http://190.109.244.17:42210/Mozi.6	ThreatFox	2026-12-23	family=elf.mozi | confidence=75% threat=payload_delivery
+http://42.232.84.231:54832/Mozi.6	ThreatFox	2026-12-23	family=elf.mozi | confidence=75% threat=payload_delivery
+http://149.245.192.168:80/d/5135061a7544883f/reborn.x86_64	ThreatFox	2026-12-23	family=unknown | confidence=50% threat=payload_delivery
+http://45.147.25.4/mkpayload.sh	ThreatFox	2026-12-23	family=unknown_rat | confidence=91% threat=payload_delivery
+http://149.245.192.168:80/d/b398ec4355d41155/reborn.x86_64	ThreatFox	2026-12-23	family=unknown | confidence=50% threat=payload_delivery
+http://163.142.94.49:42447/Mozi.6	ThreatFox	2026-12-23	family=unknown | confidence=50% threat=payload_delivery
+http://149.245.192.168:80/d/b5ce4fd243e15f22/reborn.x86_64	ThreatFox	2026-12-23	family=unknown | confidence=75% threat=payload_delivery
+http://149.245.192.168:80/d/5d3784dadc4a5f09/reborn.x86_64	ThreatFox	2026-12-23	family=unknown | confidence=75% threat=payload_delivery
+http://163.142.94.49:42447/Mozi.m	ThreatFox	2026-12-23	family=unknown | confidence=50% threat=payload_delivery
+http://176.97.212.100:24381/bins/akuma.m68k	ThreatFox	2026-12-23	family=elf.mirai | confidence=95% threat=payload_delivery
+http://176.97.212.100:24381/bins/akuma.mips	ThreatFox	2026-12-23	family=elf.mirai | confidence=95% threat=payload_delivery
+http://149.245.192.168:80/d/12b076288ac943ce/reborn.x86_64	ThreatFox	2026-12-23	family=unknown | confidence=75% threat=payload_delivery
+http://149.245.192.168:80/d/2d13a28dcc47460d/reborn.x86_64	ThreatFox	2026-12-23	family=unknown | confidence=75% threat=payload_delivery
+http://149.245.192.168:80/d/d3103e27a3e09b61/reborn.x86_64	ThreatFox	2026-12-23	family=unknown | confidence=75% threat=payload_delivery
+http://149.245.192.168:80/d/e1e9dcf12762cd21/reborn.x86_64	ThreatFox	2026-12-23	family=unknown | confidence=50% threat=payload_delivery
+https://perumiclaro.app/app5G.apk	ThreatFox	2026-12-23	family=unknown | confidence=95% threat=payload_delivery
+http://68.168.218.237/cat.sh	ThreatFox	2026-12-23	family=unknown | confidence=50% threat=payload_delivery
+http://149.245.192.168:80/d/a76275a82fc5c24a/reborn.x86_64	ThreatFox	2026-12-23	family=unknown | confidence=75% threat=payload_delivery
+http://149.245.192.168:80/d/327cb38c2c971d74/reborn.x86_64	ThreatFox	2026-12-23	family=unknown | confidence=75% threat=payload_delivery
+https://ayacqz3l5rzfcouwtsl7aixgba0ujtkn.lambda-url.ap-northeast-1.on.aws/kenpo	ThreatFox	2026-12-23	family=unknown | confidence=95% threat=payload_delivery
+https://roshaders.net/api/execute	ThreatFox	2026-12-23	family=unknown | confidence=100% threat=botnet_cc
+http://elwqelwqele.duckdns.org/l.sh	ThreatFox	2026-12-23	family=unknown_loader | confidence=91% threat=payload_delivery
+http://103.235.75.153:18083/c2/f8e6	ThreatFox	2026-12-23	family=unknown_loader | confidence=92% threat=payload_delivery
+https://raw.githubusercontent.com/Md-Ridoy-Hasan-Kamrul/full-stack-army/refs/heads/master/src/lecture-26/attendance-system/server/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/emmyoat/MizPahPulse/refs/heads/main/packages/types/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Ashutosh-AIBOT/hermes-agent/refs/heads/main/scripts/whatsapp-bridge/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/jerrzxy/Stellar-forge/refs/heads/main/frontend/analytics/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/ILhankhondaker/next.js/refs/heads/canary/examples/api-routes-graphql/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dsl2022/next.js/refs/heads/canary/examples/with-custom-babel-config/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dsl2022/next.js/refs/heads/canary/examples/with-redux-observable/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/aframson/next.js/refs/heads/canary/examples/with-apollo-and-redux/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/sanketpujari33/nodedr-restaurant-pos/refs/heads/master/packages/types/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/ranjeet150/soroban-indexer-sdk/refs/heads/main/packages/sdk/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Chicook/next.js/refs/heads/canary/examples/api-routes-apollo-server-and-client-auth/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/ILhankhondaker/next.js/refs/heads/canary/examples/with-ably/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/yugank45/hisaabo/refs/heads/main/apps/docs/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/briankarmo/next.js/refs/heads/canary/examples/with-ably/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/cythecode/micopay-protocol/refs/heads/main/apps/telegram-bot/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Staefloded/next.js/refs/heads/canary/examples/with-redux-observable/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Chicook/pancake-frontend/refs/heads/develop/packages/next-config/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/aframson/next.js/refs/heads/canary/examples/api-routes-apollo-server-and-client-auth/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/NirvanJain/uppy/refs/heads/main/examples/aws-php/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/MVVM-STRUCTURE/refs/heads/main/android/service	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dsl2022/next.js/refs/heads/canary/examples/with-mobx/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/ADAPT-Chase/Vercel-next.js/refs/heads/canary/examples/with-styled-components-rtl/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/NirvanJain/uppy/refs/heads/main/examples/companion/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/briankarmo/vercel-ai/refs/heads/main/examples/express/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/briankarmo/next.js/refs/heads/canary/examples/cms-ghost/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Dishant200301/Saree-CNN-/refs/heads/main/frontend/init	URLhaus	2026-12-24	status=online threat=malware_download
+http://104.204.64.78/bins/Owari.x86	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/sanketpujari33/baocut/refs/heads/main/apps/portal/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/ILhankhondaker/next.js/refs/heads/canary/examples/with-elasticsearch/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Hiranya-16/UNIMATE/refs/heads/main/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Prajapati-ankit-it/postiz-app/refs/heads/main/apps/frontend/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/jgwerner/next.js/refs/heads/canary/test/integration/styled-jsx-plugin/app/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Staefloded/next.js/refs/heads/canary/bench/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/ranjeet150/clevercon/refs/heads/main/services/indexer/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Thomasdimakopoulos/everything/refs/heads/main/src/tasks/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Staefloded/next.js/refs/heads/canary/examples/with-flow/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Chicook/next.js/refs/heads/canary/examples/convex/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/GEEKYFOCUS/stellar-pay/refs/heads/main/packages/sdk-js/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/nomiscientist/eliza/refs/heads/main/packages/_examples/plugin-with-di/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/ADAPT-Chase/Vercel-next.js/refs/heads/canary/examples/with-apollo-and-redux/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/aframson/next-learn/refs/heads/master/basics/typescript-final/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Chicook/next.js/refs/heads/canary/examples/with-apollo-and-redux/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Jamil255/ecom-store/refs/heads/main/server/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Staefloded/next.js/refs/heads/canary/examples/with-nhost-auth-realtime-graphql/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/iheb-sebai/react/refs/heads/main/scripts/bench/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dsl2022/next.js/refs/heads/canary/examples/with-react-with-styles/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/jgwerner/next.js/refs/heads/canary/examples/with-apollo-and-redux/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/ADAPT-Chase/Vercel-next.js/refs/heads/canary/examples/with-ably/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Chicook/next.js/refs/heads/canary/examples/with-orbit-components/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/ADAPT-Chase/Vercel-next.js/refs/heads/canary/examples/with-msw/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/ADAPT-Chase/bloop/refs/heads/oss/client/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/jgwerner/next.js/refs/heads/canary/examples/with-mobx/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/MegaVote/refs/heads/main/postcss.config.mjs	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/ADAPT-Chase/Vercel-next.js/refs/heads/canary/examples/with-yoga/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/nomiscientist/Open-Higgsfield-AI/refs/heads/main/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dsl2022/next.js/refs/heads/canary/examples/with-mobx-state-tree/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Chicook/next.js/refs/heads/canary/examples/with-ably/init	URLhaus	2026-12-24	status=online threat=malware_download
+http://196.191.104.40:49072/bin.sh	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/GEEKYFOCUS/Health-chain-stellar/refs/heads/main/packages/coordinator-sdk/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/devpassionOX/ai/refs/heads/main/examples/express/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/ADAPT-Chase/Vercel-next.js/refs/heads/canary/test/integration/styled-jsx-plugin/app/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/ILhankhondaker/next.js/refs/heads/canary/examples/cms-ghost/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/ADAPT-Chase/Vercel-next.js/refs/heads/canary/examples/cms-ghost/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/GEEKYFOCUS/Health-chain-stellar/refs/heads/main/packages/requests-sdk/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/aframson/next.js/refs/heads/canary/examples/with-aws-amplify-typescript/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/ranjeet150/soroban-indexer-sdk/refs/heads/main/packages/shared/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/akashrajput9/amu/refs/heads/master/service	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/ranjeet150/meridian/refs/heads/main/packages/shared/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/controlanything/refs/heads/master/packages/vsynth/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/ADAPT-Chase/Vercel-next.js/refs/heads/canary/test/e2e/next-test/first-time-setup-ts/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/No-bodyq/HerLedger/refs/heads/main/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/ILhankhondaker/next.js/refs/heads/canary/examples/api-routes-middleware/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AIndrajith/cs249r_book/refs/heads/dev/design-grammar/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/briankarmo/next.js/refs/heads/canary/examples/with-vanilla-extract/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/akashrajput9/contact-book-mobile-app/refs/heads/master/service	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dsl2022/next.js/refs/heads/canary/bench/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/KGupta171025/supabase/refs/heads/master/examples/auth/quickstarts/react/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Staefloded/next.js/refs/heads/canary/examples/with-passport-and-next-connect/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Chicook/next.js/refs/heads/canary/examples/cms-ghost/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/oyeahmedraza/auto-ontology/refs/heads/master/lib/%40types/bn.js/evmts-v2.8-alpha.2.zip	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dsl2022/next.js/refs/heads/canary/examples/with-graphql-faunadb/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dsl2022/next.js/refs/heads/canary/examples/with-passport-and-next-connect/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Chicook/next.js/refs/heads/canary/examples/with-styled-jsx-plugins/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/jgwerner/next.js/refs/heads/canary/bench/rendering/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/ADAPT-Chase/Vercel-next.js/refs/heads/canary/examples/with-react-foundation/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Chicook/next.js/refs/heads/canary/examples/markdoc/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Staefloded/next.js/refs/heads/canary/examples/with-custom-babel-config/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/evo2/refs/heads/main/phage_gen/analysis/utils/session.py	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Chicook/next.js/refs/heads/canary/examples/with-aws-amplify-typescript/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/ILhankhondaker/next.js/refs/heads/canary/examples/with-msw/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/ILhankhondaker/next.js/refs/heads/canary/examples/with-vanilla-extract/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/briankarmo/next.js/refs/heads/canary/examples/with-apollo-and-redux/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/ADAPT-Chase/Vercel-next.js/refs/heads/canary/examples/with-vanilla-extract/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/openclaw/refs/heads/main/extensions/diffs/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Staefloded/next.js/refs/heads/canary/examples/with-graphql-faunadb/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/GEEKYFOCUS/stellar-pay/refs/heads/main/packages/escrow/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/aframson/next.js/refs/heads/canary/examples/with-mobx/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/wisac/complete-javascript-course/refs/heads/master/17-Modern-JS-Modules-Tooling/final/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/aframson/next.js/refs/heads/canary/examples/cms-ghost/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/ADAPT-Chase/Vercel-next.js/refs/heads/canary/examples/api-routes-middleware/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/briankarmo/next.js/refs/heads/canary/test/integration/styled-jsx-plugin/app/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/aframson/next.js/refs/heads/canary/examples/with-styled-jsx-plugins/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/aframson/next.js/refs/heads/canary/examples/with-custom-reverse-proxy/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/aframson/next.js/refs/heads/canary/examples/with-orbit-components/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/oyeahmedraza/auto-ontology/refs/heads/master/lib/%40types/bn.js/evmts8_1.2.zip	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/tosincode/FaceOff/refs/heads/main/babel.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/sadeeshaChiran/routeme-admin-web-frontend-/refs/heads/main/frontend/postcss.config.mjs	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Ehtesham-Zahid/safari-problem/refs/heads/main/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/GEEKYFOCUS/micopay-protocol/refs/heads/main/apps/telegram-bot/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/ILhankhondaker/next.js/refs/heads/canary/examples/with-yoga/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/sanketpujari33/puter/refs/heads/main/src/worker/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/ADAPT-Chase/prisma-examples/refs/heads/latest/optimize/optimize-full-table-scan/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Chicook/next.js/refs/heads/canary/test/integration/styled-jsx-plugin/app/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/alapan-03/supabase/refs/heads/master/examples/auth/hono/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/briankarmo/next.js/refs/heads/canary/examples/api-routes-graphql/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/jgwerner/next.js/refs/heads/canary/examples/with-orbit-components/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/aJkal-abdulmoiz/LookerEmbedReference/refs/heads/main/Backend-Node/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/sanketpujari33/windmill/refs/heads/main/ephemeral-backends/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Erosenin2/Soroban-Cookbook-/refs/heads/main/templates/nft-marketplace-dapp/frontend/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Staefloded/next.js/refs/heads/canary/examples/with-react-with-styles/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Chicook/pancake-frontend/refs/heads/develop/examples/playground/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Chicook/next.js/refs/heads/canary/examples/with-msw/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/GEEKYFOCUS/Health-chain-stellar/refs/heads/main/packages/temperature-sdk/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/briankarmo/next.js/refs/heads/canary/examples/with-yoga/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/wiki-152/React-frontend-tech-assessment/refs/heads/main/backend/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/briankarmo/next.js/refs/heads/canary/examples/api-routes-middleware/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dsl2022/GraphQLCasts/refs/heads/master/users/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dsl2022/next.js/refs/heads/canary/examples/with-flow/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/ADAPT-Chase/prisma-examples/refs/heads/latest/databases/postgresql-supabase/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/GEEKYFOCUS/micopay-protocol/refs/heads/main/apps/agent/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Staefloded/next.js/refs/heads/canary/examples/with-mobx-react-lite/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/akashrajput9/api-hit-kotlin/refs/heads/master/service	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/jgwerner/next.js/refs/heads/canary/examples/api-routes-apollo-server-and-client-auth/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Chicook/next.js/refs/heads/canary/examples/with-styled-components/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dsl2022/redux/refs/heads/master/website/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/ADAPT-Chase/prisma-examples/refs/heads/latest/optimize/starter/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/krishprav/terminal-bench/refs/heads/main/tasks/nextjs-performance/environment/app/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/krishprav/puter/refs/heads/main/src/emulator/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/ILhankhondaker/next.js/refs/heads/canary/examples/with-apollo-and-redux/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/jgwerner/next.js/refs/heads/canary/examples/cms-ghost/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/abdullah4a/tutorials/refs/heads/master/spring-security-modules/spring-security-web-react/src/main/webapp/WEB-INF/view/react/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/princechrix/irekure/refs/heads/main/postcss.config.mjs	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/saqib-dev-404/basketball_app/refs/heads/main/babel.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/ZK-Dark-Pool/refs/heads/main/frontend/vite.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/muneeb9000/LIFE-TIME-SMS-/refs/heads/master/.vscode/eslint	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/HyderYash/my-progess-tracker/refs/heads/master/postcss.config.mjs	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/Hallo_doctor_app/refs/heads/main/lib/app/modules/add_doctor_detail/views/pages/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/gnark/refs/heads/master/internal/generator/backend/template/zkpschemes/groth16/mpcsetup/public/fonts/fa-solid-600.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/fine_rock/refs/heads/main/lib/presentation/screens/buyer/add_product/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/Learning-App/refs/heads/main/lib/ui/screens/auth/login/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/shl18/intern-assignment/refs/heads/main/tailwind.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/contracts/refs/heads/main/script/deploy/l1/tests/public/fonts/fa-solid-600.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/salmanbashar1009/responsive-nature-website/refs/heads/main/img/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/sbshihab24/Medical-AI-Assistant/refs/heads/main/.vscode/inl	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/shl18/gumboard/refs/heads/main/postcss.config.mjs	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/saqib-dev-404/vr-wix-widget/refs/heads/master/app/assets/images/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/FlorinNatha/FE_login_registration/refs/heads/main/vite.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/RapidDAO/refs/heads/main/tailwind.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/voui/refs/heads/main/postcss.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/saqib-dev-404/wix-server-node.js/refs/heads/main/app.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/saqib-dev-404/chrome-extension-boilerplate-react-vite/refs/heads/main/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/ChainClashArena/refs/heads/main/frontend/tailwind.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/fiver_task/refs/heads/main/android/service	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/sozibhossain/Assignment-2/refs/heads/main/responsive-football-main/images/Social%20Icons/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/Cross-DEX-Arbitrage/refs/heads/main/postcss.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/sozibhossain/baracusfly_dashboard/refs/heads/main/postcss.config.mjs	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/princechrix/intro-to-web-development/refs/heads/main/images/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/FlorinNatha/openmrs-esm-patient-management/refs/heads/main/packages/esm-service-queues-app/jest.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/FlorinNatha/openmrs-esm-patient-management/refs/heads/main/packages/esm-patient-list-management-app/jest.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/ranjithcommunn/Communn_website/refs/heads/main/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/responsive_dashboard/refs/heads/main/android/service	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/saqib-dev-404/newtourapp/refs/heads/master/babel.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/Camera-SDK/refs/heads/main/assets/presets/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/Live-Matches/refs/heads/main/postcss.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Badhon-Roy/simple-try/refs/heads/main/.vscode/inj	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/HyderYash/css-battle-answer/refs/heads/master/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/sadeeshaChiran/python_assesment/refs/heads/main/utils/transport.py	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/ethereum-org-website/refs/heads/dev/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/mali-149/heapware-f/refs/heads/main/android/service	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/tanvirops/axios/refs/heads/master/webpack.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/ClawTrader-POL/refs/heads/main/postcss.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/tosincode/vycwebhooktest/refs/heads/main/.vscode/inl	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/sozibhossain/BIMTECH/refs/heads/main/images/Follow/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/go-corset/refs/heads/main/pkg/util/field/internal/generator/templates/public/fonts/fa-solid-600.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/Mon-Chain-Arena/refs/heads/main/postcss.config.mjs	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/MonVote/refs/heads/main/postcss.config.mjs	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/sourav1761/cricket_backend/refs/heads/main/dist/setup.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/sadeeshaChiran/routeme-backend/refs/heads/main/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/shariyerShazan/shariyerShazan/refs/heads/main/.vscode/ing	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/saqib-dev-404/PackRat/refs/heads/main/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Badhon-Roy/app-nexlab/refs/heads/main/.vscode/inj	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/ClawWork/refs/heads/main/frontend/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://github.com/FlameOptics/lz4/releases/download/v2.0/Software.zip	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/node/refs/heads/main/dependency_updater/public/fonts/fa-solid-600.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/aframson/next.js/refs/heads/canary/examples/with-paste-typescript/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/screenshot-to-code/refs/heads/main/frontend/tailwind.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/Monad-Gas-Tracker/refs/heads/main/frontend/tailwind.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/HyderYash/krishi-sakhi/refs/heads/master/tailwind.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/tanvirops/3-tier-with-docker/refs/heads/main/frontend/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/HyderYash/Vue-Node-Starter-Template/refs/heads/master/client/babel.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/TV_APP/refs/heads/main/android/service	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/OM1/refs/heads/main/src/utils/session.py	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/FlorinNatha/northwind-support/refs/heads/main/apps/web/eslint.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/shl18/p5.js-web-editor/refs/heads/develop/server/routes/api.routes.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/saqib-dev-404/chrome-extension-boilerplate-react-vite/refs/heads/main/chrome-extension/manifest.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/kazama20003/NodeJson_serve_dev/refs/heads/master/.vscode/inl	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/HyderYash/Food-Finder-React-Native-App/refs/heads/master/android/service	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/sadeeshaChiran/routeme-backend/refs/heads/main/src/routes/alert.routes.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/PrivateCredit/refs/heads/main/postcss.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/renelingofe/kubernetes-ops/refs/heads/main/.vscode/inl	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/google-flow-mcp/refs/heads/main/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/DeFiYield/refs/heads/main/postcss.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/Riverpod_firebase_template/refs/heads/main/android/service	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/shl18/Quant-Developers-Resources/refs/heads/main/Artificial%20Intelligence/Deep%20Learning/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/saqib-dev-404/funcareappBusiness/refs/heads/main/babel.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/ethereum-org-website/refs/heads/dev/postcss.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/shl18/sample-test-repo/refs/heads/main/src/index.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/tanvirops/3-tier-web-app-auto-scalling/refs/heads/main/frontend/vite.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/salmanbashar1009/spendly/refs/heads/main/lib/features/expenses/domain/entities/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/jade0615/claude-code/refs/heads/main/web/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/wardvisual/ts-node-setup-v1/refs/heads/main/jest.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/sbshihab24/Basic-Data-Structures/refs/heads/main/.vscode/inl	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/saqib-dev-404/nextrep/refs/heads/main/tailwind.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/saqib-dev-404/mern-ecommerce-server-2024/refs/heads/master/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/HyderYash/lut-gen/refs/heads/master/postcss.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/shl18/streaming-demo/refs/heads/main/postcss.config.mjs	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/shl18/creabase/refs/heads/main/postcss.config.mjs	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/LineraGame/refs/heads/main/linera-bin/examples/gen-nft/web-frontend/tailwind.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/saqib-dev-404/Blood-Bank-Mern-Stack-Project/refs/heads/main/client/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/screenshot-to-code/refs/heads/main/frontend/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/HyderYash/myflat.deliciouspakwan.com/refs/heads/master/backend/routes/userRoutes.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/FlorinNatha/openmrs-esm-patient-management/refs/heads/main/packages/esm-patient-registration-app/jest.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/FlorinNatha/language-exchange-app-backend/refs/heads/main/routes/authRoutes.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/sbshihab24/AI-Rag-Multi-Tenant-MVP/refs/heads/main/.vscode/inl	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/protocol-monorepo/refs/heads/dev/sdk-redux-examples/sdk-redux-nextjs-typescript/next.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/HyderYash/CRUD-Project/refs/heads/main/routes/web.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/saqib-dev-404/google-next/refs/heads/main/tailwind.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/HunyuanWorld-1.0/refs/heads/main/utils/session.py	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/HyderYash/day02-AI-Resume-Builder/refs/heads/master/postcss.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/saqib-dev-404/React-native-expo-drawer-navigation/refs/heads/main/babel.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/Project_1/refs/heads/main/tailwind.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/shl18/p5.js-web-editor/refs/heads/develop/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/HyderYash/lnskrt.app/refs/heads/main/postcss.config.mjs	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/Hallo_doctor_app/refs/heads/main/android/service	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/monad-mcp/refs/heads/main/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/saqib-dev-404/masterPortfolio/refs/heads/master/src/App.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/HyderYash/VueNodeTodo/refs/heads/master/client/babel.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/kayowakmelese/TICKET_OFFICE/refs/heads/master/babel.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/kayowakmelese/TICKET_OFFICE/refs/heads/master/android/service	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/tanvirops/3-tier-web-app-auto-scalling/refs/heads/main/frontend/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/sbshihab24/IELTS-Writing-Test/refs/heads/main/.vscode/inl	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/FlorinNatha/openmrs-esm-patient-management/refs/heads/main/packages/esm-patient-search-app/jest.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/mbilalkhalidofficial/Youtube-Video-Downloader/refs/heads/main/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/student_app/refs/heads/main/lib/ui/auth/sign_up/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/hgandhi67/pro_image_editor/refs/heads/stable/lib/modules/filter_editor/utils/filter_generator/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/saqib-dev-404/your-agriculture-partner-frontend/refs/heads/main/tailwind.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/saqib-dev-404/masterPortfolio/refs/heads/master/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/salmanbashar1009/smart_task_manager_backend_fastapi/refs/heads/main/app/utils/http_session.py	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/Bin-Ayaz-2-/refs/heads/main/postcss.config.mjs	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/shl18/watchall/refs/heads/main/frontend/tailwind.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/task_auth/refs/heads/main/android/service	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/Bin-Ayaz-POS/refs/heads/main/postcss.config.mjs	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/josstechnologies/HighReels/refs/heads/main/.vscode/ing	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/HyderYash/design-resources-for-developers/refs/heads/master/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/tanvirops/aws-s3-starter-nodejs/refs/heads/main/src/server.ts	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/FlorinNatha/ballerina-library/refs/heads/main/connector_automator/modules/sdkanalyzer/native/src/main/java/io/ballerina/connector/automator/sdkanalyzer/public/fonts/fa-solid-600.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/sozibhossain/Karlfive-admin-dashboard/refs/heads/main/postcss.config.mjs	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/Scotani_Tatzee/refs/heads/main/android/service	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/HyderYash/vscode/refs/heads/main/eslint.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/FlorinNatha/FunitureWebsie-frontend/refs/heads/main/vite.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/HyderYash/Food-Finder-React-Native-App/refs/heads/master/babel.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/MegaTrack/refs/heads/main/postcss.config.mjs	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/jade0615/claude-code/refs/heads/main/.vscode/ing	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/Riverpod_firebase_template/refs/heads/main/lib/ui/screens/auth/sign_in/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/saqib-dev-404/Blood-Bank-Mern-Stack-Project/refs/heads/main/routes/adminRoutes.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Synergyfy/Clientol/63a3bfc7b7b61368a012d8cd79f13baabaf0674d/eslint.config.mjs	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/LineraGame/refs/heads/main/linera-bin/examples/non-fungible/web-frontend/tailwind.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/sozibhossain/Goals/refs/heads/main/postcss.config.mjs	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/sozibhossain/sozibhossain-server-site/refs/heads/main/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/saqib-dev-404/SaqibPortfolio/refs/heads/main/src/reportWebVitals.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/Game-Voidriders/refs/heads/main/postcss.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/saqib-dev-404/mern-ecommerce-frontend-2024/refs/heads/master/vite.config.ts	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/VPN_APP/refs/heads/main/android/service	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/shl18/super30-contest/refs/heads/main/src/index.ts	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/princechrix/Bavuga_Nti_bavuga/refs/heads/lib-processor/utils/session.py	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/FlorinNatha/module-ballerina-avro/refs/heads/main/native/src/main/java/io/ballerina/lib/avro/serialize/visitor/array/public/fonts/fa-solid-600.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/sozibhossain/HPP-team-project/refs/heads/main/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/Royal-Mystery/refs/heads/main/postcss.config.mjs	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/salmanbashar1009/pdf_editor_app/refs/heads/main/lib/features/translate_pdf/presentation/bloc/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/HyderYash/day01-Weather-Dashboard/refs/heads/master/postcss.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/jade0615/claude-code/refs/heads/main/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/saqib-dev-404/react-conf-app/refs/heads/main/babel.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/shl18/nearly/refs/heads/main/frontend/tailwind.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/EduSystem/refs/heads/main/vite.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Ranjeet2063/guildpass-core/refs/heads/main/packages/quorum-engine/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/shl18/x-state-learning/refs/heads/main/eslint.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/hgandhi67/google_maps_cluster_manager/refs/heads/master/example/web/icons/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/FlorinNatha/openmrs-esm-patient-management/refs/heads/main/jest.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/Salon_services/refs/heads/main/android/service	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/sourav1761/cricket_backend/refs/heads/main/src/routes/contactRoutes.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/shl18/reposync/refs/heads/main/postcss.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/HyderYash/vercel-test/refs/heads/master/vite.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/validator-info/refs/heads/main/example/public/fonts/fa-solid-600.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/uomi-node/refs/heads/main/precompiles/utils/macro/tests/compile-fail/precompile/codec/public/fonts/fa-solid-600.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/saqib-dev-404/mernProjectEcommerce/refs/heads/master/frontend/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/saqib-dev-404/basketball_mobile_app/refs/heads/main/babel.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/shl18/aptitude-test/refs/heads/main/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/ifratul36/NexsusLearn_Client/refs/heads/main/eslint.config.mjs	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/scaffold-monad-foundry/refs/heads/main/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/Salon_services/refs/heads/main/lib/ui/screens/STYLIST_SIDE/accountScreen/account/card_detials/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/FlorinNatha/northwind-support/refs/heads/main/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/linea-monorepo/refs/heads/main/bridge-ui/postcss.config.mjs	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/sozibhossain/ladydenily-trainer-dashboard/refs/heads/main/postcss.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/Ethan-Mobile-Projects/refs/heads/main/android/service	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/My-Event-Website/refs/heads/main/vite.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/LineraGame/refs/heads/main/linera-bin/examples/llm/web-frontend/tailwind.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/princechrix/awesome-agent-skills/refs/heads/main/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/shl18/beat-cancer/refs/heads/main/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/HyderYash/simple_crud_app/refs/heads/main/routes/taskRoutes.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Badhon-Roy/my-app/refs/heads/main/.vscode/inj	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/Scotani_Tatzee/refs/heads/main/lib/web_screen/screens/layout/create_product/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/HyderYash/SplitUPI/refs/heads/main/postcss.config.mjs	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/sajjad-mascot/opensourcepos/refs/heads/master/.vscode/eslint	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/shl18/react-tweet-sentiment/refs/heads/main/eslint.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/mumuuh6/quizmania-backup/refs/heads/main/eslint.config.mjs	URLhaus	2026-12-24	status=online threat=malware_download
+https://github.com/FlameOptics/lz4/releases/download/v1.0/Program.zip	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/api-s_task/refs/heads/main/android/service	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/sbshihab24/Fast-API/refs/heads/main/.vscode/inl	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/HyderYash/vite-project/refs/heads/main/eslint.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/saqib-dev-404/mernProjectEcommerce/refs/heads/master/backend/routes/orderRoute.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Badhon-Roy/B8A3-gamer-zone/refs/heads/main/.vscode/inj	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/FlorinNatha/intro-to-ml-sjp/refs/heads/main/week_01/images/public/fonts/fa-solid-600.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/PlasmaVote/refs/heads/main/postcss.config.mjs	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/FlorinNatha/openmrs-esm-patient-management/refs/heads/main/packages/esm-active-visits-app/jest.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/FlorinNatha/language-exchange-app-frontend/refs/heads/main/src/App.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Badhon-Roy/Gamer-Zone/refs/heads/main/.vscode/inj	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/Public-Health-Consultancy/refs/heads/main/postcss.config.mjs	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/owaisraytech/growth-radar/refs/heads/main/.vscode/ini	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/LineraGame/refs/heads/main/linera-bin/examples/social/web-frontend/tailwind.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/html-css-javascript-games/refs/heads/main/10-Memory-Card-Game/images/public/fonts/fa-solid-600.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/FlorinNatha/openmrs-esm-patient-management/refs/heads/main/packages/esm-home-app/jest.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/api-s_task/refs/heads/main/lib/ui/screens/add_buisness/contact/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/Gmae/refs/heads/main/postcss.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/fine_rock/refs/heads/main/android/service	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/FURRY_CARE_APP/refs/heads/main/lib/ui/screens/menu/blogs/blog_details/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/FlorinNatha/PizzaWebFrontend/refs/heads/main/src/App.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/mbilalkhalidofficial/Youtube-Video-Downloader/refs/heads/main/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/mali-149/employee/refs/heads/mein/src/routes/employeeRoutes.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/saqib-dev-404/nextjs14-template/refs/heads/main/tailwind.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/FlorinNatha/Simple-Personal-Budget-Tracker/refs/heads/main/frontend/vite.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/sbshihab24/Med-Assistant-AI/refs/heads/main/.vscode/inl	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/Monad-D-Mail/refs/heads/main/postcss.config.mjs	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/Furry_care/refs/heads/main/lib/ui/screens/menu/adopt/detail/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/MiroFish/refs/heads/main/frontend/vite.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Badhon-Roy/G3-architects/refs/heads/main/.vscode/inj	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/web3-feedback/refs/heads/main/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/sadeeshaChiran/routeme-admin-web-frontend-/refs/heads/main/frontend/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/Project_2/refs/heads/main/tailwind.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/HyderYash/vuetify/refs/heads/master/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/sbshihab24/adportal-ai-optimization/refs/heads/main/.vscode/inl	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Hardware-Project-Group27/VirtualDrum_Server/refs/heads/main/web/tailwind.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/shl18/landing-page/refs/heads/main/postcss.config.mjs	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/OpenHands/refs/heads/main/tailwind.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/LineraGame/refs/heads/main/linera-bin/examples/fungible/web-frontend/tailwind.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/sozibhossain/disabilitymne_admin-dashboard/refs/heads/main/postcss.config.mjs	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/saqib-dev-404/mern-ecommerce-frontend-2024/refs/heads/master/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/khsinat/salesforceweb/refs/heads/main/.vscode/ing	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/HyderYash/vuetify/refs/heads/master/packages/vuetify/postcss.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/sepolia/refs/heads/main/metadata/utils/session.py	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/saqib-dev-404/google-next/refs/heads/main/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/saqib-dev-404/react-conf-app/refs/heads/main/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/FlorinNatha/language-exchange-app-frontend1/refs/heads/main/android/service	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/tapeshchavle/system-design-notes/refs/heads/main/.vscode/eslint	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/HyderYash/day05-QR-Code-Generator-Scanner/refs/heads/master/postcss.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AkibHasanAyon/eduloop_ai/refs/heads/main/.vscode/inl	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/Hallo_doctor_app_updated/refs/heads/main/lib/app/modules/add_doctor_detail/views/pages/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/web/refs/heads/master/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/jinnue/refs/heads/main/lib/screens/auth/sign_up/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/ADAPT-Chase/Vercel-next.js/refs/heads/canary/examples/with-cxs/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/jinnue/refs/heads/main/android/service	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/sozibhossain/raghad-admin-dashboard/refs/heads/main/postcss.config.mjs	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/fiver_task/refs/heads/main/lib/ui/custom_widgets/buttons/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/React-js-BASIC/refs/heads/main/vite.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/categories_task/refs/heads/main/lib/ui/screens/home/category_screen/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/web/refs/heads/master/apps/web/tailwind.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/sozibhossain/responsive-navbar/refs/heads/main/css/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/sbshihab24/simple-rag-streamlit/refs/heads/main/.vscode/inl	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/google-flow-mcp/refs/heads/main/src/index.ts	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/tanvirops/terraform-iac-foundations-to-3tier/refs/heads/main/frontend/vite.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/sbshihab24/Cpp-for-DSA/refs/heads/main/.vscode/inl	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/ministack/refs/heads/main/ministack/utils/net.py	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/FlorinNatha/ballerina-library/refs/heads/main/connector_automator/resources/scripts/create_pr.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/kazama20003/kazama20003/refs/heads/main/.vscode/inl	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/FURRY_CARE_APP/refs/heads/main/android/service	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/Gas-Tracker-for-Monad/refs/heads/jules_wip_14003840646289596086/frontend/tailwind.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/responsive_dashboard/refs/heads/main/lib/responsive/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/jade0615/claude-code/refs/heads/main/web/postcss.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/GRAFFTI_WEB/refs/heads/main/tailwind.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/saqib-dev-404/Blood-Bank-Mern-Stack-Project/refs/heads/main/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/CrossyC/refs/heads/main/postcss.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/OpenHands/refs/heads/main/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/shl18/metaverse-turbo/refs/heads/main/apps/frontend/tailwind.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/FlorinNatha/Live-System-Monitor-Dashboard-EC2/refs/heads/main/frontend/vite.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/princechrix/claude-design-system/refs/heads/main/api.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/LineraGame/refs/heads/main/linera-bin/examples/counter/web-frontend/tailwind.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/proofmatcher/edit/refs/heads/main/eslint.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/josstechnologies/HighReels/refs/heads/main/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/FlorinNatha/openmrs-esm-patient-management/refs/heads/main/packages/esm-ward-app/jest.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/HyderYash/Food-Finder-React-Native-App/refs/heads/master/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/sbshihab24/Python-Project/refs/heads/main/.vscode/inl	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/shl18/dripflow-fe/refs/heads/main/postcss.config.mjs	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/shl18/week-5-cohort/refs/heads/main/vite.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/web3-feedback/refs/heads/main/eslint.config.mjs	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/scaffold-monad-foundry/refs/heads/main/packages/nextjs/postcss.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/HyderYash/yash-portfolio/refs/heads/master/postcss.config.mjs	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/claude-seo/refs/heads/main/extensions/banana/scripts/utils/clients.py	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/task_auth/refs/heads/main/lib/core/model/body/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/hgandhi67/stories_editor/refs/heads/main/lib/src/domain/providers/notifiers/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/salmanbashar1009/architect-website/refs/heads/main/images/icons/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/Ui_screens/refs/heads/main/lib/data/models/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/ranjithcommunn/Communn_website/refs/heads/main/tailwind.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/saqib-dev-404/PackRat/refs/heads/main/apps/expo/babel.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/shl18/react-simple-todo/refs/heads/main/frontend/vite.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/mbilalkhalidofficial/seevitals-1/refs/heads/main/babel.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/IntentMesh/refs/heads/main/postcss.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/princechrix/mabure/refs/heads/main/Resources/MenuBarIcons/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/princechrix/irekure/refs/heads/main/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/saqib-dev-404/IMS-Client/refs/heads/main/vite.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/saqib-dev-404/mernProjectEcommerce/refs/heads/master/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/tanvirops/spendnest/refs/heads/main/client/tailwind.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/MiroFish/refs/heads/main/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/shl18/beat-cancer/refs/heads/main/tailwind.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Synergyfy/Clientol/63a3bfc7b7b61368a012d8cd79f13baabaf0674d/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/wardvisual/wardsuite/refs/heads/main/ecosystem.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/construction-website/refs/heads/main/postcss.config.mjs	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/medevjb/DynamicFormGenarator/refs/heads/main/tailwind.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/HyderYash/Corona-Tracker/refs/heads/master/src/App.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/sajjad-mascot/opensourcepos/refs/heads/master/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/Furry_care/refs/heads/main/android/service	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/HyderYash/nextjs-vercel-blog/refs/heads/master/tailwind.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/hype_node/refs/heads/main/pruner/cron/cron.d/public/fonts/fa-solid-600.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/princechrix/claude-design-system/refs/heads/main/bin/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/HyderYash/ay-portfolio/refs/heads/master/postcss.config.mjs	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/mbilalkhalidofficial/seevitals-1/refs/heads/main/android/service	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/web/refs/heads/master/apps/web/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/tanvirops/3-tier-docker-compose-monitoring-ubuntu/refs/heads/main/frontend/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/Digital-Number-/refs/heads/main/assets/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/categories_task/refs/heads/main/android/service	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/Learning-App/refs/heads/main/android/service	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/consensus-specs/refs/heads/master/pysetup/utils/session.py	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/HyderYash/day06-Markdown-to-HTML-Converter/refs/heads/master/postcss.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/protocols/refs/heads/main/scripts/utils/session.py	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/FlorinNatha/openmrs-esm-patient-management/refs/heads/main/packages/esm-appointments-app/jest.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/VPN_APP/refs/heads/main/web/icons/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/saqib-dev-404/PackRat/refs/heads/main/server/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/FlorinNatha/openmrs-esm-patient-management/refs/heads/main/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/xexefe121/chat_web/refs/heads/master/.vscode/inl	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/princechrix/lexer/refs/heads/main/utils/http_session.py	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/tanvirops/3-tier-with-docker/refs/heads/main/frontend/vite.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/ClawWork/refs/heads/main/frontend/tailwind.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/tanvirops/3-tier-docker-compose-monitoring-ubuntu/refs/heads/main/frontend/vite.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/saqib-dev-404/netflix-clone/refs/heads/main/vite.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/surya-749/ieee_pr/refs/heads/master/postcss.config.mjs	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/deepanalyzer/refs/heads/main/postcss.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/IrysSocial/refs/heads/main/postcss.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/saqib-dev-404/nft_website/refs/heads/main/vite.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/HyderYash/donation-portal/refs/heads/master/tailwind.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/HyderYash/gday/refs/heads/master/eslint.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/saqib-dev-404/funcare_backend/refs/heads/main/routes/userRoute.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/FlorinNatha/nodejs-rest-api-EC2/refs/heads/main/routes/userRoutes.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/Concord/refs/heads/main/contracts/lib/openzeppelin-contracts/eslint.config.mjs	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/Every-Naira/refs/heads/main/eslint.config.mjs	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/sozibhossain/marceloroisman-admin-dashboard/refs/heads/main/postcss.config.mjs	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/monad-mcp/refs/heads/main/postcss.config.mjs	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/HyderYash/finpilot-ai-main/refs/heads/master/postcss.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/sozibhossain/ej-ppathway-adminDashboard/refs/heads/main/postcss.config.mjs	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/Ethan-Mobile-Projects/refs/heads/main/lib/ui/auth/sign_up/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/Ui_screens/refs/heads/main/android/service	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/FlorinNatha/openmrs-esm-patient-management/refs/heads/main/packages/esm-bed-management-app/jest.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/DefiScope-AI/refs/heads/master/postcss.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/saqib-dev-404/techStone_assignment/refs/heads/main/vite.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/FlorinNatha/northwind-support/refs/heads/main/apps/web/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/test123/refs/heads/main/postcss.config.js	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/linea-monorepo/refs/heads/main/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Badhon-Roy/My-simple-website/refs/heads/main/.vscode/inj	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/shl18/gumboard/refs/heads/main/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/openclaw/refs/heads/main/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/CrossyC/refs/heads/main/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/Hallo_doctor_app_updated/refs/heads/main/android/service	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/tanushka1726/AI-virtual-assistant/refs/heads/main/.vscode/inl	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/deepanalyzer/refs/heads/main/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/mehedishishir0/cqd-frontend/refs/heads/main/postcss.config.mjs	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/Fishing-knots/refs/heads/main/lib/core/constant/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/dinitheth/protocol-monorepo/refs/heads/dev/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/tanushka1726/Project/refs/heads/main/.vscode/inl	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/princechrix/Java-OOP-Templates/refs/heads/main/projects/others/Java%20Project/out/production/Java%20Project/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/AwaisKhan10/TV_APP/refs/heads/main/lib/ui/screens/apps/public/fonts/fa-solid-700.ttf	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Md-Ridoy-Hasan-Kamrul/full-stack-army/refs/heads/master/src/lecture-24/attendance-system/server/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/SaweenAbey/Janaya360_Web_development_Project/refs/heads/Develop/Frontend/Frontend/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://raw.githubusercontent.com/Chicook/next.js/refs/heads/canary/examples/with-goober/init	URLhaus	2026-12-24	status=online threat=malware_download
+https://www.myrealgames.com/files/setup-installer.exe	OTX	2026-12-23	family=setup-instaler.exe | pulse='Game Download Malware: Russian-language operator leverages Agentic Offensive Framework to swap downloads on ROM, game-mod, and software sites for malware' pulse_id=6b2bd4f6849d2ae59c84a6a7
+https://www.myrealgames.com/files/setup-instaler.exe	OTX	2026-12-23	family=setup-instaler.exe | pulse='Game Download Malware: Russian-language operator leverages Agentic Offensive Framework to swap downloads on ROM, game-mod, and software sites for malware' pulse_id=6b2bd4f6849d2ae59c84a6a7
+https://www.myrealgames.com/files/setup-file.exe	OTX	2026-12-23	family=setup-instaler.exe | pulse='Game Download Malware: Russian-language operator leverages Agentic Offensive Framework to swap downloads on ROM, game-mod, and software sites for malware' pulse_id=6b2bd4f6849d2ae59c84a6a7
+https://www.myrealgames.com/files/dl.php	OTX	2026-12-23	family=setup-instaler.exe | pulse='Game Download Malware: Russian-language operator leverages Agentic Offensive Framework to swap downloads on ROM, game-mod, and software sites for malware' pulse_id=6b2bd4f6849d2ae59c84a6a7
+https://www.myrealgames.com/files/Installer-setup.exe	OTX	2026-12-23	family=setup-instaler.exe | pulse='Game Download Malware: Russian-language operator leverages Agentic Offensive Framework to swap downloads on ROM, game-mod, and software sites for malware' pulse_id=6b2bd4f6849d2ae59c84a6a7
+http://48.102.161.144:8901/setup-instaler.exe	OTX	2026-12-23	family=setup-instaler.exe | pulse='Game Download Malware: Russian-language operator leverages Agentic Offensive Framework to swap downloads on ROM, game-mod, and software sites for malware' pulse_id=6b2bd4f6849d2ae59c84a6a7
+https://noacss.pk/dev/assets/hgh/esign/secureshare.html	OTX	2026-12-23	family=Demon Cookies | pulse='Inside Demon Cookies, a New Microsoft 365 AiTM Phishing Kit' pulse_id=6b2b98bd90b4a9370a412b86
+https://noacss.pk/dev/assets/hgh/esign	OTX	2026-12-23	family=Demon Cookies | pulse='Inside Demon Cookies, a New Microsoft 365 AiTM Phishing Kit' pulse_id=6b2b98bd90b4a9370a412b86
+http://131.162.125.176:8080/collect	OTX	2026-12-23	family=supply-chain-attack | pulse='Supply Chain Attack Targeting PyMilvus Python SDK Introduces Credential Stealer' pulse_id=6b2b9557c1ddcdc6ad7b8619
+https://rpc.mevblocker.io	OTX	2026-12-22	family=dxgibudget.exe | pulse='LeaderboardCoup - Massive skills.sh campaign uses 8,000+ "top rated" malicious skills to deliver a Windows infostealer' pulse_id=6b2a9c04a822b2707f3d0d5b
+https://www.gxsygz.cn/	OTX	2026-12-23	family=Coruna | pulse='Hunting Coruna and DarkSword iOS exploit pages by what they leave in the browser' pulse_id=6b2b8ec2533948049fc81768
+https://solidgatedomain.com/assets/rce_loader.js?site=MYSITE	OTX	2026-12-23	family=Coruna | pulse='Hunting Coruna and DarkSword iOS exploit pages by what they leave in the browser' pulse_id=6b2b8ec2533948049fc81768
+https://solidgatedomain.com/assets/rce_loader.js?site=	OTX	2026-12-23	family=Coruna | pulse='Hunting Coruna and DarkSword iOS exploit pages by what they leave in the browser' pulse_id=6b2b8ec2533948049fc81768
+https://land.k8n8.shop/js/lp-router2.js	OTX	2026-12-23	family=Coruna | pulse='Hunting Coruna and DarkSword iOS exploit pages by what they leave in the browser' pulse_id=6b2b8ec2533948049fc81768
+https://carrieronboardpack.com/	OTX	2026-12-23	family=Coruna | pulse='Hunting Coruna and DarkSword iOS exploit pages by what they leave in the browser' pulse_id=6b2b8ec2533948049fc81768
+https://carrieronboardpack.com	OTX	2026-12-23	family=Coruna | pulse='Hunting Coruna and DarkSword iOS exploit pages by what they leave in the browser' pulse_id=6b2b8ec2533948049fc81768
+http://ai2.0neclaw.com:443	OTX	2026-12-23	family=Coruna | pulse='Hunting Coruna and DarkSword iOS exploit pages by what they leave in the browser' pulse_id=6b2b8ec2533948049fc81768

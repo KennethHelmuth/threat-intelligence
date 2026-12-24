@@ -1,0 +1,25 @@
+title: Network Connection to Win.Svcstealer Infrastructure
+id: 64b37aae-c236-446b-b30a-82bd5c50e047
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Win.Svcstealer.
+date: 2026-12-24
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - malware.win.svcstealer
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationIp|contains:
+        - '193.178.158.65'
+        - '193.178.158.57'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

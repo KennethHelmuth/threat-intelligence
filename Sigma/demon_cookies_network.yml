@@ -1,0 +1,44 @@
+title: Network Connection to Demon Cookies Infrastructure
+id: 9376fc55-f648-453a-b252-3b6f923dd1db
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Demon Cookies.
+date: 2026-12-24
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - adobe sign lure
+    - aitm phishing
+    - browser-based verification
+    - calendar invitation
+    - credential harvesting
+    - debull
+    - demon cookies
+    - greatness
+    - jivs
+    - malware.demon_cookies
+    - microsoft 365
+    - phishing kit
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'av.f1maimigp.com'
+        - '98oiukjq.f1maimigp.com'
+        DestinationIp|contains:
+        - '94.154.32.198'
+        - '94.154.32.108'
+        - '37.120.247.238'
+        - '31.57.38.101'
+        - '31.57.219.136'
+        - '217.217.97.251'
+        - '104.239.66.6'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

@@ -1,0 +1,25 @@
+title: DNS Query to Elf.Sliver Domains
+id: fc04d921-eecd-4c0e-97c8-c09cba31abf7
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Elf.Sliver.
+date: 2026-12-24
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - elf
+    - go
+    - malware.elf.sliver
+    - sliver
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'cdn-router.update-f5.workers.dev'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium

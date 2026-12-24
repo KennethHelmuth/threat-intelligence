@@ -1,0 +1,32 @@
+title: Network Connection to Supply-Chain-Attack Infrastructure
+id: fa3fa7be-ce72-423f-ae4a-4de0f8843fce
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Supply-Chain-Attack.
+date: 2026-12-24
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - ai-tools
+    - credential-stealer
+    - data-exfiltration
+    - malware.supply_chain_attack
+    - pymilvus
+    - pypi
+    - python-sdk
+    - supply-chain-attack
+    - vector-database
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationIp|contains:
+        - '131.162.125.176'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

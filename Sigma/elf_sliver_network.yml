@@ -1,0 +1,27 @@
+title: Network Connection to Elf.Sliver Infrastructure
+id: 1fb56b91-f7fe-4109-ba03-79977ad3831b
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Elf.Sliver.
+date: 2026-12-24
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - elf
+    - go
+    - malware.elf.sliver
+    - sliver
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'cdn-router.update-f5.workers.dev'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

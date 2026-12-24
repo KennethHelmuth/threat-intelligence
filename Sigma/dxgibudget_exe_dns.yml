@@ -1,0 +1,34 @@
+title: DNS Query to Dxgibudget.Exe Domains
+id: 334fc28d-20aa-42fb-a09b-3879ff6882d8
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Dxgibudget.Exe.
+date: 2026-12-24
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - browser credential theft
+    - cryptocurrency wallet theft
+    - dxgibudget.exe
+    - etherhiding
+    - icmhost.exe
+    - infostealer
+    - leaderboardcoup
+    - malware.dxgibudget.exe
+    - skills.sh
+    - supply-chain attack
+    - surge.sh
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'm1xed.onl'
+        - 'fruit9.wiki'
+        - 'fl4vour.onl'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium
