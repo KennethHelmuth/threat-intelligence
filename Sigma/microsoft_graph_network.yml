@@ -1,0 +1,52 @@
+title: Network Connection to Microsoft Graph Infrastructure
+id: 632cbde5-6a29-41fb-9172-35e5677a54b4
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Microsoft Graph.
+date: 2026-12-25
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - agentic offensive framework
+    - azure compromise
+    - credential theft
+    - ivanti itsm
+    - malware.microsoft_graph
+    - microsoft graph
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationIp|contains:
+        - '43.162.217.241'
+        - '43.162.133.89'
+        - '43.162.132.81'
+        - '43.159.193.195'
+        - '43.154.207.124'
+        - '43.135.87.132'
+        - '43.135.41.35'
+        - '43.135.19.148'
+        - '43.135.15.21'
+        - '43.132.198.185'
+        - '43.132.193.105'
+        - '43.132.192.10'
+        - '43.132.131.52'
+        - '43.132.115.221'
+        - '43.129.162.44'
+        - '150.109.104.46'
+        - '129.226.67.248'
+        - '129.226.120.225'
+        - '124.156.107.54'
+        - '119.28.10.96'
+        - '101.32.76.2'
+        - '101.32.72.225'
+        - '101.32.207.229'
+        - '101.32.202.214'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

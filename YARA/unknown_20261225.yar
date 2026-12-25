@@ -1,0 +1,65 @@
+rule unknown_20261225
+{
+    meta:
+        description = "Auto-generated stub for unknown based on 46 hashes"
+        author      = "ti-pipeline (auto-generated)"
+        date        = "2026-12-25"
+        version     = "1.0"
+        source      = "ThreatFox"
+        family      = "unknown"
+        hash_count  = "46"
+
+    strings:
+        // Hashes (SHA-256) – reference only; add byte-strings/imphash conditions below
+        // b6298565378faabbeb5d10e02e163e044d0fa69383bd9d6fccc73a29a1692824
+        // 3040ead631bfe9aa2f8b1d257d232c4c8ec4bfeacb7c55d5807067555b7594e8
+        // 9c53c277fd6e9ecdf815dea6ae1080d804fa5b93bdce53971ee3703c5462f62b
+        // 4571d5d350404c3b727dd205c6d04cd5c59a8ecc4cb7ed7a64e81360e036b0ce
+        // 076fdc23829b91711473b04c9e08197437971b425c54e750c6267ac8e1609f5b
+        // 3283e3790bbd2d69359ccc3f57497f90a22078273083c3d32feff91a08687a5c
+        // d161c1155978fb85dcb2cd477417ec2555bb44fd7339483b674ce713ac179ebf
+        // c3453cf461979b86056ea396ff98bfb18c7727cdd6f517f3d2fc5b94120f1b2b
+        // eb791b3d3b4508b556c8bb0b01e9387cf0a7e00c4a8bd26c259453a13bd71be2
+        // 03237e8f29cb22d538650b9ff02a7bbf4c20350bd10730f2c8cef404591f4fa0
+        // ab140505a40e79e80e5959addcb1157c3568a54127dec2c5dee6b2b672056f47
+        // 9284cf410eaa41dac9d6821ae4f1591c7b1dbccd822e90324d332dfe10708bdf
+        // 053ca8ebe332ca02e620f9e8a208c80dc34c489e21b8c64348c205edb45fc695
+        // 7978e6f49f87148fe9627b7978675989df978f86ae352d07dd8e4bef6d00cf5a
+        // 399cc61557f427e3e2712b5a2207dd4aadba90914f56563edc6dec61248cb15b
+        // d318c7d56dd52d00e1b2064335cbfb8974bb00ea685ed0c6d34812d8be53c0ea
+        // b934750358b6f8cf2814b972387f3463213ab8149c1fb66faec639c5d875c2df
+        // fb0be85cb7a4779b8cadbf8f826848895cf0475e8af5d1481695350eb9b52397
+        // 62fd766e66c120dde5a468210c581d54498b119bf5edffcc50d477f36c69dd63
+        // 89665b5472c0fa0abbb8f11bf65093cf652104afee171314813d610470ec592f
+        // 750c287abf0bb46c54e4cc9746b85e6c2ca0651e8cf2a8ffa95398ce3ce65115
+        // 0f6172ec3cbb7474c202b2131bf1ff5ed0cb75a672a635886043d3feba77e85d
+        // 635f2704c94be7ff194eb4080b1f8f69b14065dbcd49f6f8ab540530792b4915
+        // 90623ce87b7fcf273e072e6f75cddc729c73421bc725024bc5362a3ca9b28b54
+        // 0026d4dd855c7b03baf0dfb4739761c7d592edef715aa8cae64b988ef608effe
+        // 556aea293795213eff84db1b084ae5f9be0ccc26698f567b9607e110f8659d0f
+        // c3091818b00e2fa43e3e2fa0dbedd8ea2dc9b9f63a8ee08cda2502b5b29a4086
+        // f1e7f76be12202bd6a2daaeae91539aa79d608498b2a9c3544c6dbf11341e15a
+        // 537127a3dd8ede611484d0d89578d8b9117f80e4ab6562c30bef6a26bb181962
+        // 75b74538193083b814e6c3db678960be556d2443711cb7dca9fabe28e8323723
+        // 877780d0777a5c19039c1b893d268a65b054dcce4e3e15c094996a9889e82ba2
+        // ca8a3d195c809adf865d8fcf11e670cbfd50ddfaca6174f553d089b27acca4fa
+        // ef4adab907d42550104bab6595ebc36bc1882e9f657bf20032c8d15b1584df0c
+        // e6a88bcdc2daf46475cced61cc617b38b093df119699c73b21a0dcbdb75fa80e
+        // c88165d943f59014d668818d99d9819e6d295d355c4e935ad7a2380bbe32ccc4
+        // d3e599af47b110ab526ee38edaae68df3d8ab257e689e6f6f84d6db7d3ba5937
+        // 0683ded3e841b8480b5fd0fe3a531e14b309d477fb68f67081cfbad6efd78c06
+        // 0ae5d2ab2a265242ce0b660d2843a6c98d825eb2c7625844d47c01167acc2778
+        // acf168785da2af246498cc2d898e4c2ab467befa3ca8b3afcefa5ce48b129554
+        // 605479f91e05c143f50012955b7f39eb72967567eb589b71e65b8e62a937caef
+        // 97e2505c5f665fdc4254df8fb1e33e9a1068c839b30c7a4c2e431a26bc764043
+        // e2d411d0c718f4081c82375354039071078327694027b76acd0f4aaa0ee79f39
+        // ea82100beadf8acc50d0193b246317fc6c899c2eba07e552db62591648764cd9
+        // c66dcb7f2ad1ab3dd6620ca545a8c18e8d99357068fd4aa78dd95a6245499e53
+        // 7d6ed4c1dce4243f59703af49742c11ecd60f9508201dc11c26b9567af0efbae
+        // 16f7d391bb791272764088f822ba3275313b8dfaba56780155422dd9685ddf2f
+
+    condition:
+        // TODO: replace with byte-level strings, pe.imphash(), or hash.sha256() checks
+        // Example: pe.imphash() == "aabbccdd..."
+        false  // stub – analyst must complete this rule
+}

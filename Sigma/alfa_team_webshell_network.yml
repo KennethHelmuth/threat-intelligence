@@ -1,0 +1,34 @@
+title: Network Connection to Alfa Team Webshell Infrastructure
+id: 92f84569-a98b-4c9a-b171-c85f638695ba
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Alfa Team Webshell.
+date: 2026-12-25
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - alfa team webshell
+    - file upload vulnerabilities
+    - indonesian university
+    - malware.alfa_team_webshell
+    - mass scanning
+    - opnsense firewall
+    - university firewall compromise
+    - webshell deployment
+    - wordpress exploitation
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'gabimaru.live'
+        DestinationIp|contains:
+        - '103.69.197.43'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

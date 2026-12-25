@@ -1,0 +1,32 @@
+title: DNS Query to Ucx Domains
+id: d95ad107-bc3f-4086-9b4f-93cf68416e46
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Ucx.
+date: 2026-12-25
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - ci/cd abuse
+    - credential harvesting
+    - github compromise
+    - malware.ucx
+    - mimosplice
+    - oidc abuse
+    - pypi poisoning
+    - supply chain attack
+    - ucx
+    - ucx loader
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'dl.deployreport.io'
+        - 'sfqt6.com'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium
