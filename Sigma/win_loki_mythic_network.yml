@@ -1,0 +1,26 @@
+title: Network Connection to Win.Loki Mythic Infrastructure
+id: db71bce8-e3eb-4ee7-99bd-44de6ddccc52
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Win.Loki Mythic.
+date: 2026-12-27
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - Mythic
+    - c2
+    - malware.win.loki_mythic
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationIp|contains:
+        - '185.239.69.96'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

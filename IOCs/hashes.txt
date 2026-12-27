@@ -34956,3 +34956,85 @@ a9cdf7403c782e21946fdf378adb5b5df6ce236717d9b546e940dc7abed24676	MalwareBazaar	2
 355c1e9a8c24c3f2ab8eca30b8e0e4d30e72550367c9e1314b8efddc3682d956	MalwareBazaar	2026-12-26	family=Mirai | filetype=elf md5=a8d9efe60b87170a174818e592997fe5 sha1=6c53726fc5885d5785031f1d4a48441925162dfe
 05f0be3cedb43f5e626272a3233ff704d73727a26b3485033661f3aae7f6243e	MalwareBazaar	2026-12-26	family=Mirai | filetype=elf md5=6b3be6f9fb543cd641f078f762e29bf7 sha1=d7a6eee8908f31e69cf55cd534bd03b043bab7c8
 2c99ddb27c99860e1bd45307b5cbb185c7b1f91cebd52f3e245558474fd3308c	MalwareBazaar	2026-12-26	family=Mirai | filetype=elf md5=5d3f60d1eeeccddfde4551f524aaed06 sha1=02af2c565f276c712653350e0e5050a56d3e7a17
+a5c04bf43a69342c3893fcb945e6f5510223ea9a4876d8ec9a112ed2fb3b0edb	ThreatFox	2026-12-27	family=unknown | confidence=100% threat=payload | vt=16/74
+58795603e49ab34b95f8d85d68b4335c88689a77680ad8541b02df7e27602bb8	ThreatFox	2026-12-27	family=unknown | confidence=100% threat=payload | vt=2/74
+275e0642d6dc985937e64f73fbf19fab9ca6b63a226cc3ee7259b45abb36d694	ThreatFox	2026-12-27	family=unknown | confidence=100% threat=payload | vt=16/74
+1230e2cc819ba34813621e7c9cd2d5f82a87cc4345152bb98b8bcee470203f02	ThreatFox	2026-12-27	family=unknown | confidence=100% threat=payload | vt=15/74
+2c48df529291d1effdccacb1c75fdd54d956c537fcff9661a48bb2539e8e165d	ThreatFox	2026-12-27	family=unknown | confidence=100% threat=payload | vt=16/74
+38a8863289d557bfc084b722b8a30e57c6ac529511e8e662ea7f8388e21ac950	ThreatFox	2026-12-26	family=unknown | confidence=100% threat=payload | vt=6/74
+3e7f8edcee912d9d2a2a0bc0093f8d7272ce72813a94de635c9ec004aa1376bc	ThreatFox	2026-12-26	family=unknown | confidence=100% threat=payload
+c28c44f305bbcb5986fb0e9bc099df1632323f4d67e4f38c0ee7bde37e4b4314	ThreatFox	2026-12-26	family=unknown | confidence=100% threat=payload | vt=1/74
+abb6d847f6ffcd2e9cb36c3aa492cd5a43a54a5c67c75456d778e25c0c8fa34f	ThreatFox	2026-12-26	family=unknown | confidence=100% threat=payload
+f9e055ed6a3f7068cb641b066da715f8c82634db12c450380d79643d9c82b226	ThreatFox	2026-12-26	family=unknown | confidence=100% threat=payload | vt=3/76
+cfe0dbae2e7fe8efdc6ecbde3708e34c7dd1bb0e2a610e5f60f91abe85628cce	ThreatFox	2026-12-26	family=unknown | confidence=100% threat=payload | vt=2/74
+e5acc73c4e4a0066ee8076e36c90b2a9018707e1856aa944ab0191632ccdb82b	ThreatFox	2026-12-26	family=unknown | confidence=100% threat=payload | vt=2/74
+500d8d38fa415a235c8bf80ca5ae001ceade569b9e046a7d8758ea06058f71c4	ThreatFox	2026-12-26	family=unknown | confidence=100% threat=payload | vt=20/74
+35022d00dec6c8902139c37bb990142dbd807effa6cc55e83fcdc2c462159a4e	MalwareBazaar	2026-12-27	filetype=elf md5=7ac593401fca34397ad922121c772d3a sha1=a0820985e95304838a7791930fd42b50cf24bb69
+7aa3e6e88b8910b3bc09f8a9479d1615f43a69454dcc9c7c3578dc37b879e35f	MalwareBazaar	2026-12-27	filetype=elf md5=3d5bff24337f945dc5d490035a996e94 sha1=bfe011d4867f6a19fcc920dc810d2c7bf32a1118 | vt=6/74
+dce5f3c415bc3b2b90f2e31498c495e6b1d4312b6eb3c2c583202628d2cd7bcd	MalwareBazaar	2026-12-27	filetype=sh md5=1c0ac34d8bd1d5dd19eea27672f064e2 sha1=dbcf4e2cf0b1e92c0fc0584702cf64170828b199 | vt=3/74
+07918cf7691672b0afbef46f8c27bdfaa0b75ecb95157a976297ff070e3c5811	MalwareBazaar	2026-12-27	filetype=sh md5=9894e7cf0849e83d8cc0892f620d638b sha1=5ca563e7302131b67e547286ebfc7b322ce11a48 | vt=4/74
+6269b4044c679dd265ee19d6d166a0e6b9680dbbc0f634340742fbe017133cf8	MalwareBazaar	2026-12-27	filetype=sh md5=2afe11e3bf29cd767aeba666c71c1735 sha1=dae1e25dd783b5dbdbb20e2e79ac583b9f02feeb | vt=5/74
+a8f06f54c1550c0204d1b38fa10098d450178d0fe74a3c119f0d583f404fda37	MalwareBazaar	2026-12-27	filetype=elf md5=edf298bc887449f313ba92fa0c11e640 sha1=f9789d258d546e10626ae73e9424bf92d1e286e2 | vt=12/74
+58497e69b28be36aac9f1d9ac4724159f8d034038261b0f0f3d410d2d4a65e23	MalwareBazaar	2026-12-27	filetype=elf md5=9636ee9df3f7cd20e7652448f31509de sha1=ce63fb2e82e3533b56ed8e289c92f6bb60957f36 | vt=23/74
+c5c93837edd504ab41c0b05da0710ca9c1e968a30b735de48bbba96356bc09b4	MalwareBazaar	2026-12-27	filetype=elf md5=bde2209e38bffcc196fdfef2cd639195 sha1=931b9b837cc947f097ebe581513f17e04c328904 | vt=11/74
+c684ab8837ac89f12faa98368a373054f96305f7fd5b8c5dd16bf5c0d029cebf	MalwareBazaar	2026-12-27	filetype=elf md5=8b6dcd8510641d9641e98e47d4e9a8d1 sha1=9eb81573cce062168f90220321036e99f0d2fd80 | vt=1/74
+9b572d77f3c3783c873a854817266e0f454068f07b7d47d1da3c8ccad03bf84c	MalwareBazaar	2026-12-27	filetype=elf md5=0cb424d1d14d21b50ee83fa8f895958f sha1=07611cfb7ccc070ef658447fea7ac3d4fc5880c4 | vt=19/74
+d2ac3640afefe489ffb3133bb75783e9d2747ada299fe6a9c125372c4068bae9	MalwareBazaar	2026-12-27	filetype=sh md5=5b9eafa9bbd8e3b48b48bf59bfe0edab sha1=07c5665bb8ca4552bf56c80059f1582b823aed12 | vt=5/74
+3cf4f032fd9869ad695de783c9dc05cfd6a8676730d0b43801ef994b550f0f3f	MalwareBazaar	2026-12-27	filetype=sh md5=43a10af1068ad180126704e279b13934 sha1=8aa2b375ab95600e7dd3d6077a1e42847da1c404 | vt=4/74
+8da6b1ecd488a2c4df528cd9aae82a8b75793c2a36da0d454e24dc21643d5013	MalwareBazaar	2026-12-27	filetype=sh md5=f31d99f1ecce9a5f546c682d14aca98a sha1=241043c63e6f6836bc7980c881ebc5f7c2b2ada4 | vt=5/74
+800c0948091a4a1951d343af03d50af1cdd70bce79746b66210274a3f786abde	MalwareBazaar	2026-12-27	filetype=sh md5=340f298e96862fe2134776cf1af705cd sha1=52e2cc43ed4bf165344476528b3df9ce9c5a3619 | vt=4/74
+42ca467431deee06fd11c6b7be69e4d48feab7b6e52340a17f582361544750b8	MalwareBazaar	2026-12-27	filetype=sh md5=715001bd340c1f9b404fbd51dc24069f sha1=0de69d90e4dea051fe2ab0367b084063fcc7b838 | vt=4/74
+ac56b0a885041111674c0068f8bc90369754666013d7a55a253dd5edc855c072	MalwareBazaar	2026-12-27	filetype=exe md5=144d0cb486b38b84beb88d620d4b9c38 sha1=7796f98da07b2e1d17a85e52e3bea30a69cb6bea | vt=31/74
+aca544727199a45b3c7cd524cebab77a7d77e1e810c70d19ac6d1a9143521dab	ThreatFox	2026-12-27	family=elf.mirai | confidence=75% threat=payload
+247861a652e9f0b8a852df2d27b8b3f10ff3207bce2b7d4d085de7a4b381faff	ThreatFox	2026-12-27	family=elf.mirai | confidence=75% threat=payload
+c1f3e39833de680f98163daeb2fe0db1686c0be00d55a6bc808fdc531d60fa7b	ThreatFox	2026-12-27	family=elf.mirai | confidence=75% threat=payload
+21aff490e54b8a2d64ad4c71519f8fb3cdb886fad31ad4881cb31e9c23efea37	ThreatFox	2026-12-27	family=elf.mirai | confidence=75% threat=payload
+a91df163f42cf2405d78156aab73de1137deef2d4e51c6a2b58a0cdf9337ef72	ThreatFox	2026-12-27	family=elf.mirai | confidence=75% threat=payload
+5299b01c19432f32ce27a8e7eedbd1eb23402fb06f62f77fc3557a397473d267	ThreatFox	2026-12-27	family=elf.mirai | confidence=75% threat=payload
+fddb6d4a889827219bba5f3638a13f5f78e28ece1ce303de33f5223c6e0ce638	ThreatFox	2026-12-27	family=elf.mirai | confidence=75% threat=payload
+ae5df00ef238b089dfa1723d989422b79da2c387eb21c9295918d1d28be1a66b	ThreatFox	2026-12-27	family=elf.mirai | confidence=75% threat=payload
+0a7517602185d3980d64dee62558d19a5a8294e3a85f863a45d7372e7963756f	ThreatFox	2026-12-27	family=elf.mirai | confidence=75% threat=payload
+82a0e31b07c1c29ff41b7eeaa8501aef1e977190969e26fcf335653b6d3847cc	ThreatFox	2026-12-27	family=elf.mirai | confidence=75% threat=payload
+e780bef80fd31e8353b97d20b74410743e1fcdb88c6ee5e4d933f18d7161413c	ThreatFox	2026-12-27	family=elf.mirai | confidence=75% threat=payload
+9aff606f6dbb72c6b899fe7cf2b84e99b4a3d58df939862a8918f98191cd086e	ThreatFox	2026-12-27	family=unknown_rat | confidence=100% threat=payload
+c4d08fd4b71e74743fc759d34f07e7c695c7c75a78e4d11b7c204a3acde522eb	ThreatFox	2026-12-27	family=unknown_rat | confidence=100% threat=payload
+24d10891cebf017c8ea0cf95599a5ff5b49945fa1524068bc1d201d180e24d3f	ThreatFox	2026-12-27	family=unknown_rat | confidence=100% threat=payload
+dcd2a0aeb9753137f0a6599ef45f92f2fbdfd1a7f7299ce863082d44777ca4d1	ThreatFox	2026-12-27	family=unknown_rat | confidence=100% threat=payload
+673fe5e232b8492dc9855995f911add94ea0b4ef60085e8fb56b148ee790c0d2	ThreatFox	2026-12-27	family=unknown_rat | confidence=100% threat=payload
+3974fe36dc500b1a4af02670c89a3c88bf08b5d570c850a7e9f38252c072ea84	ThreatFox	2026-12-27	family=unknown_rat | confidence=100% threat=payload
+914d3e25fff8303e1e982c58d16e7fce82cf2e8146ff752d75222bd9139514e8	ThreatFox	2026-12-27	family=win.asyncrat | confidence=100% threat=payload
+5d49f1c19bdb0e6b67f47b7968e23685b3f2d273bb45ba5ec6251ce6fc3b3ff3	ThreatFox	2026-12-27	family=osx.amos | confidence=100% threat=payload
+a684e6f16f5748dd61f3bdaa9ad4192a09db42c7a3ce93ba4f9381fb818577e6	ThreatFox	2026-12-27	family=osx.amos | confidence=100% threat=payload
+7a787f9562a3c437b0970cfc70f6f23266e45cfc58008bb44216536b6cfa21f4	ThreatFox	2026-12-27	family=osx.amos | confidence=100% threat=payload
+fda28787e12c0722b7eaf20ff56293e9825a06ab16c11260ba9bf52d74a0c35e	ThreatFox	2026-12-27	family=osx.amos | confidence=100% threat=payload
+7c38995ce37a3c42f74dc835b3845a34939a04e2fcf37a80658e57556660acb3	ThreatFox	2026-12-27	family=osx.amos | confidence=100% threat=payload
+f18780b65723c458ea03cc3b816ae811385d4c1f88023e8fd726ac951388a299	ThreatFox	2026-12-27	family=osx.amos | confidence=100% threat=payload
+7d972ae3396705082f530da9bca0157e39c7fc50bcb6605be89ab20f509c7c95	ThreatFox	2026-12-27	family=osx.amos | confidence=100% threat=payload
+b2d75f9f38c3d254a53f2aa6facbc81b31a357160a3e331d1280e44ef545caa6	ThreatFox	2026-12-27	family=osx.amos | confidence=100% threat=payload
+6240cdcb1c38322c71f56de1f4a5085e9b71192e9442ba1a352fc47302fb03a8	ThreatFox	2026-12-27	family=osx.amos | confidence=100% threat=payload
+56b3c5c0cb278700babe92a17c9b10b3c8340f4529f8471a502933279389280c	ThreatFox	2026-12-27	family=osx.amos | confidence=100% threat=payload
+b73f43f076a9031b376a77c4b00e570ed228338a983887e1e682407228c71701	ThreatFox	2026-12-27	family=osx.amos | confidence=100% threat=payload
+5b692a03bbe66c371d42c4d9435f8adba213cde6ae02ccda80df46be178b2abe	ThreatFox	2026-12-27	family=osx.amos | confidence=100% threat=payload
+0682094ffadd27b0e27f4a50851d5ff7de30d0c8c5a33e3a67bf39378877a556	ThreatFox	2026-12-27	family=osx.amos | confidence=100% threat=payload
+e9cda5ed33b7384bd42fe7281822210b6ddadec3a1db866542e7a22ac5f3f319	ThreatFox	2026-12-27	family=osx.amos | confidence=100% threat=payload
+43558ff4f10d3ae15df2d6efc97936dceef12c8106599ac61c25f240e95742ed	ThreatFox	2026-12-27	family=osx.amos | confidence=100% threat=payload
+9c5735ecde1c13b2bdaabc78af099c56e7f1a33f9e354563b2f75067acd1b4f2	ThreatFox	2026-12-27	family=osx.amos | confidence=100% threat=payload
+b67ff0c1137900cbb86071b37dfd6a53d4f0e4d7cf64ce612bf0ac262a4fdcbe	ThreatFox	2026-12-27	family=osx.amos | confidence=100% threat=payload
+7e98236d5e6e9c105d9f6e775878a2630b03226b0f1991088f975bfe308f8e59	ThreatFox	2026-12-27	family=osx.amos | confidence=100% threat=payload
+04c61120dd04fc45000a8604ad31831edafc348d3c46f01cea11b3d70d4e94c0	ThreatFox	2026-12-26	family=unknown_rat | confidence=96% threat=payload
+ee483bfa70398a16d97ceea1d892c2a15908a7fd5ee409d5e0f36df4be2213e8	ThreatFox	2026-12-26	family=unknown_rat | confidence=95% threat=payload
+d7bbc5d4ef612db143ef9aece42ba239aa7362eb1544f39d007fdfdbfadac25b	ThreatFox	2026-12-26	family=unknown_rat | confidence=95% threat=payload
+f109b1ba191e95ee5bd10d7556582aa9aa6214a914364839b5ad631e3bdaef56	ThreatFox	2026-12-26	family=unknown_loader | confidence=93% threat=payload
+aff2837f4fd05c9f0ab5f1e2d2d0e19730004cda61cb1bf084c16d5bdc889b6a	MalwareBazaar	2026-12-27	family=VShell | filetype=exe md5=01db3192ef7534ab3bd7bac37660cc6d sha1=b9d863736718b714b51925eb517b38cdea66d654
+517144b0ddb308d799d4457e5ee86068ab59643445f947be6636d569a5c7a357	MalwareBazaar	2026-12-27	family=Amadey | filetype=exe md5=c4595bcee10e4eb0f7ffb0c94be2407a sha1=12ca6e3a3c10bfb5954b8f02356970df05c88d32
+e0d08b2232e062c4f3bfaf4be1579acc2a7d9ced2a760dd4b7bec4379a949cec	MalwareBazaar	2026-12-27	family=Meterpreter | filetype=exe md5=9db0f9631b3691a53900719d10359564 sha1=e7e691f6c201091ccfa5fa0d1e009c05ad35b7fc
+f10bdf25639de7d35b21b3ec60097f9086cf616d5e1582a2798f9ba91a90f485	MalwareBazaar	2026-12-27	family=Meterpreter | filetype=exe md5=b52388aefb20ca50c94bc372256c6961 sha1=f66c405b08be84394b4ed64910f15499631d7895
+7d87f98646f963b6e03a9254ce384f93dda911175bd933d99144ee4bbe186717	MalwareBazaar	2026-12-27	family=Meterpreter | filetype=exe md5=2fe9a2907b6970cd2c8ae6314c0688b3 sha1=6a2363b9ccef72b1c8b679d24244b1b09e2b9221
+e036bd674f7d58645fc68097bad2bebb1f7ec91630003e0a0ce301e3684844ef	MalwareBazaar	2026-12-27	family=njrat | filetype=exe md5=d9b7fc653e0223eea93c5dfeeac123c0 sha1=2b766c78efecb9899b8b423a3d43df59644db3a0
+f70ed10756c4240359868c65b25a6cdf598c7fb6e3197a431fb6cbcacd562124	MalwareBazaar	2026-12-27	family=Mirai | filetype=elf md5=b7c4bd9b40e6f3520d6d2353547611dd sha1=c7a31dba22f1a50968550ab2aa6ea6737027da3d
+93c071da49e7746f0ba72472f0f51c642b70ba76fb52d1de21f3822a76d05c05	MalwareBazaar	2026-12-27	family=CoinMiner | filetype=exe md5=5ea267d8547db58cd35257ff292baf57 sha1=cd3e7fae6228c5a05d705d0b3b4f6d85194b6860
+e12c0a4ce676e2d81b507080e35f30b171a4d2f2c34d597d3d6c6ff1809d47c1	MalwareBazaar	2026-12-27	family=Mirai | filetype=elf md5=4bb3211fbf1cbf5bc4f95e4aa90142e6 sha1=1e467c3ac69409758e34e46796831d470d6fda64
+4e4977f4d4f1a1ddecf03342a5ad3d7ef266c31d573cb2ca15c2b28ac95882e2	MalwareBazaar	2026-12-27	family=Mirai | filetype=elf md5=1549642ae9b9ed39ad78efb927bc9bd6 sha1=452fbd81786b2582b9dd429454c47b3d8c0c5965
+47802d665b08e1b6ece6f0ec821818df8a77aa061bf8a2715e70315b87f99313	MalwareBazaar	2026-12-27	family=Mirai | filetype=elf md5=526328ba481694cda596d76318e98c01 sha1=53e91e4794b71002c8b08d8a66dc8d9af7da112b
+376378a4379efa02dbbacadb2d46b572b25d566e1c6d0b3ce2addf75eba14052	MalwareBazaar	2026-12-27	family=Mirai | filetype=elf md5=ead34a9c8f9c26ad3c80fb6e0a31d40c sha1=ecdcf0c352d77c2d6d9be5bb4c5fa98c87ffa736
+bfd93dbb8387e254733720df73fea87fde307db1dd432b24dcf757795db14000	MalwareBazaar	2026-12-27	family=Mirai | filetype=elf md5=5e79de9bdd3743973c17bd6175fd8a41 sha1=b6233a227a886cf441dc5d7fc6e29b1b91b9112b
