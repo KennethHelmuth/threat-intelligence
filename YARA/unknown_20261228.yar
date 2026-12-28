@@ -1,0 +1,69 @@
+rule unknown_20261228
+{
+    meta:
+        description = "Auto-generated stub for unknown based on 65 hashes"
+        author      = "ti-pipeline (auto-generated)"
+        date        = "2026-12-28"
+        version     = "1.0"
+        source      = "ThreatFox"
+        family      = "unknown"
+        hash_count  = "65"
+
+    strings:
+        // Hashes (SHA-256) – reference only; add byte-strings/imphash conditions below
+        // 6db824dc9e16f38da9f396e676de6416fffeee22ec8b5014618a64b2c262b8db
+        // 9e689c80a2aa7d15e7a1ecfb21463285bbaaa2a5796439c498f6c8c1730c24b6
+        // 561aefa69206a1187b1ab5d31d940964aa7f377a48b945c0004a1692a20eac06
+        // 71508dc42e0c6510059c408ae9cd1f84da892f95338b65621243e389d329a8dd
+        // 22f209d0c6d15e56cb4f309df3e8495b54ce4e621b5c2b6a9bb96a203289aec0
+        // 41fa00f9bd3d8cb4bbc52c6593b9423b48c35aeadd0aa0d5f41b3ff5886fcb2f
+        // 5883720b80a755afb436d1ebbd7cde8b95a0693b563d54e2d060f01e382aa857
+        // a945d1d14d7c226dbc121fdf8606b4b137a881a10b2dc4ebebbc92bdec1f57f4
+        // 065f78901db0c4109162b45e5ad87ceead2201007bdd425cfcb88ff65da481fc
+        // 0bda897ff59f5a89dd2473e818e02aa8ba60a7c891b1ad791f194e008ec7ca8b
+        // ee28e40ff49e2c11fbbc9137947afb6a7c752df21ce532ca9f6af60058c24dda
+        // 8d4a1106dc5671baf0b989256751721c65cf733cc6f7f2c2f40cf3e2ce51509c
+        // 5122b143579a77c6e63f14e79621bd25627367fc7f1ece5571d9ba73063b6baf
+        // 4470c8f74eba0aa94dd5865a533fb31158469b11f07774f26edc111e36b307df
+        // 6443d71729f9e9d199756af0f02ed64a0fc18afaf191400408d9417835dc3248
+        // a269fb0a305dd41f5f08838d235857fe943d921ebb2c495031623b40ef4b3be1
+        // 4801d6f6d842e2f5013913a5931820bc64372e3627538214c01f5641e6234334
+        // ca55512a88403582570ec699cd77a9e292944d2b67c98ffb78bce8ee12e24a54
+        // b731e703b33a777fdd9d4f53f502d49b4357a1e1ee373374b4f639dbefdde4bf
+        // 689b20b5ea9cbe45e7c553421691b621912d96e442dfcb9bd27971a76f244994
+        // 2ef35c2ffcffd3a9e034a6dc0d83d8b5ec2b794b1710702c799aeeb16a9893b6
+        // 4a6b5f38107a3cc75b4026a71241b50deb3138e822c181eb9dff8d50a70f4a30
+        // 761b664a137e0d88db174666c2e7cb23a5171709a991772eff60c54eb6bbf856
+        // fedf71c51b491888681e09c0538aaf188fd37cae51eea7293de957aca6b6fa56
+        // 564588bf929492b45d12988b8d1ce776a8457b6ea4b196b9f01c2b0d81df345a
+        // 1fef32a94efe6c47cea1ef05df3fba162eaebe455ade00de33a2404de762d6e5
+        // 91e40a10bcd9a51a7562b43015c185fd7adace00afae67b85dbbccd64e866f26
+        // b3cde211391a1522b9f214e472d4009417f7f3da4b2e8eae5e2462afbf565328
+        // 40cf2c4bf8a27ec3384b856944ae44a34c68ef265797b41ae9475742d89f9160
+        // 989d19ffcccd86feba0dd8c97740bd7c2de5392fc541766dedf7cd1db99afa6b
+        // 04ee2486cfb8fb9a9f3f4c4891e4f588bcca0428bbda32f7eedfe8f42a89f6df
+        // 6e669987c05a007108331c0386f3a59806f78773f1fcf1dd2e8f37f507c92e9f
+        // f74a2b95b4551c7783f2e609138aff6f7aaf3e6ca582e5496e6e48f7d8d1cd8a
+        // f2536ca2744cbe40afc5ff6033b976c28fc6ae58213c9a2e439287f7e1583c2f
+        // de1f7fbc17f0c5119d0600591ad723f0edd1df669504dfec143fd329b26de312
+        // dc8871b2905a96a0a434c4b9d33c725d2588cf8255567247c19b7ba12a337aac
+        // 7cd30ac38618d446316e7c9abae2da84d8f6c13967a0c7a57e497d1156aa96cf
+        // 011ac46acb7727e6d9df00d40630d25476e195f22defdede39a3229312bfc59d
+        // 3ac62cfbb0279a3708dc1bc8101904102eb0a19a058f31b93e929fdaeb882e93
+        // 795ffb8024cd1bfc98e9548b7896d2091567a1d96d1678fa991b29738ea4563b
+        // 523d9e28db8bbbbe3a2c13c6df4a8d59b9221156d974dd55a5be8dc30b4862a3
+        // e31d8b1ebe57e1f250f53dece139df63d68a6415fe9189f6fc8dc6ad0abe2435
+        // 22fa4ffa7dd7971b74b224257753119c839989a472cfcf5a113bb586ea3e9b2d
+        // e06d6c32f1543e7210068006bc63d6371ebf97291996d0762f49f6665c7ed687
+        // e8a0901f93b8191dd2b1b2611b7412fa69737148cb707af219a5c66179b19d51
+        // 825fdafa405f387250dfd2af04dcdf98d5c85327d0cff9f9e200d5f3b64b7f75
+        // 694686b8ff570e4b14f3cd532e1276d4140293eaa7b5ec5dd68b0c39227a1f9a
+        // beaa74abfadc04029bef0db8b46e21ee3cff7636f0f51569096458d5a7555f2e
+        // e6c4f4d459dbca7bae9f1d7e01266cf0f5fc8b61c7d79aec2ec5dd9c94b25ca3
+        // 3f9727afaea497e1e258124190b9184a20b42be03c5d477b37c8b7c5b117f9a5
+
+    condition:
+        // TODO: replace with byte-level strings, pe.imphash(), or hash.sha256() checks
+        // Example: pe.imphash() == "aabbccdd..."
+        false  // stub – analyst must complete this rule
+}
