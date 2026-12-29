@@ -1,0 +1,53 @@
+title: Network Connection to Telegram Infrastructure
+id: ca85e02b-1707-4d7f-9f5d-2a2e8fdd71a2
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Telegram.
+date: 2026-12-29
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - clickfix
+    - credential-theft
+    - cryptocurrency
+    - deepfake
+    - fake-meeting
+    - malware.telegram
+    - powershell
+    - telegram
+    - typo-squatting
+    - web3
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'zoom.un01web.us'
+        - 'zoom.ue01web.us'
+        - 'www.curio.com'
+        - 'uxlink.mslive.us'
+        - 'teams.livesmeets.us'
+        - 'teams.livesmeet.us'
+        - 'support.teams-live.org'
+        - 'pd.uc05web.us'
+        - 'nubit.teams-live.org'
+        - 'bitlayer.teams-meet.us'
+        - 'teams-live.us'
+        - 'teams-live.org'
+        - 'smart-meeting.online'
+        - 'recaptcha.work'
+        - 'ms-live.us'
+        - 'ms-live.com'
+        - 'gmeet.cam'
+        DestinationIp|contains:
+        - '83.136.209.22'
+        - '83.136.208.246'
+        - '188.227.197.32'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

@@ -1,0 +1,47 @@
+title: DNS Query to Telegram Domains
+id: 353726f6-e384-4afc-b597-5f28d02da67d
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Telegram.
+date: 2026-12-29
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - clickfix
+    - credential-theft
+    - cryptocurrency
+    - deepfake
+    - fake-meeting
+    - malware.telegram
+    - powershell
+    - telegram
+    - typo-squatting
+    - web3
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'zoom.un01web.us'
+        - 'zoom.ue01web.us'
+        - 'www.curio.com'
+        - 'uxlink.mslive.us'
+        - 'teams.livesmeets.us'
+        - 'teams.livesmeet.us'
+        - 'support.teams-live.org'
+        - 'pd.uc05web.us'
+        - 'nubit.teams-live.org'
+        - 'bitlayer.teams-meet.us'
+        - 'teams-live.us'
+        - 'teams-live.org'
+        - 'smart-meeting.online'
+        - 'recaptcha.work'
+        - 'ms-live.us'
+        - 'ms-live.com'
+        - 'gmeet.cam'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium

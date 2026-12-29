@@ -1,0 +1,28 @@
+title: Network Connection to Apk.Btmob Infrastructure
+id: c035e631-424b-4a46-8da1-f1dcdf382ff6
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Apk.Btmob.
+date: 2026-12-29
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - Android
+    - BTMOBRAT
+    - PrivaraUnmask
+    - TAJAPPS
+    - malware.apk.btmob
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationIp|contains:
+        - '45.128.234.46'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

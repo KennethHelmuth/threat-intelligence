@@ -35193,3 +35193,212 @@ a91f148d1e98505779172ef63a935d2f0ac390702ec77f6f054ca3302e462502	MalwareBazaar	2
 69d7760771426c1067ab9ba4ae619d3eed87590761aa3e7eea73d283fb2a80c6	MalwareBazaar	2026-12-28	family=Mirai | filetype=elf md5=ebdc04aa3519d3198ae65a17d09eae74 sha1=2d409bdcae76f70457f56c7ff05dc9c2e412fd15
 c3a8bc1f32c6b924d412e8bfdbb5c39c7134c3fc28ce151e1c8205826f09d239	MalwareBazaar	2026-12-28	family=ConnectWise | filetype=msi md5=f5069c7be82b51834542f37d20e638c8 sha1=6486e626a2ca96aff45a49982bb962703e133b18
 558105cad4feec28f4b83039edb2720f7fa2c167da691a69d833bbc61de4cc4f	MalwareBazaar	2026-12-28	family=ConnectWise | filetype=exe md5=e761b8248cb82598884494fe01a09fb4 sha1=b19a54788c70dcdf30b839c46fa22ce79fe1d53c
+804985371db140295ca91e0b37ae259b70122f7eb2c4a27b9cfe824db9468e99	ThreatFox	2026-12-29	family=unknown | confidence=50% threat=payload | vt=26/74
+af74e6cffe8073f5e250a284057d82fe16a2a906986f598af57dd5c048b696a4	ThreatFox	2026-12-29	family=unknown | confidence=50% threat=payload | vt=35/74
+e9fbaa34520af7844724e9ca388d406ecb3e5ac56ec1e96bd18e4afff90dd3ed	MalwareBazaar	2026-12-29	filetype=exe md5=14cfe6bf28062f496acbb5fe5700cfd7 sha1=70cd4e8b7fbb3abe5433e4e3d8e4b149c2d39e86
+666f531f645c9dd5e2afc23d3a188b17b00fbdae66cda054e52337ea553322a8	MalwareBazaar	2026-12-29	filetype=sh md5=18942312873273cd3d02d17307a2685f sha1=7f2915bbdee13500ea35fb8664e7e0022fae8465 | vt=0/74
+1598dcff5b817891383c1e0959d4c8a26cbfc223a1788965753d6419cc47f622	MalwareBazaar	2026-12-29	filetype=elf md5=9606e3f1d9443c976f33d58a17288f31 sha1=bcdbb865327b27973ad6217ed2609010f2176f73
+c10fe42ae7a9d90e67d0116f54c6b84cc676222ded500c452e328d025ef58304	MalwareBazaar	2026-12-29	filetype=elf md5=e66015d9be5ab2e9f5feb49ae970194f sha1=31112e4fc261f1bc20e8f461d32d10f3ed3bcab5 | vt=5/74
+a3f0a181ad5d29abd94737728f08f3eab77b2a0bfc7d11388e74cf64e153a350	MalwareBazaar	2026-12-29	filetype=zip md5=51ed26e9e801634722ea2d54f6b6ce6d sha1=6b7686e3b93bf80644d36290662db1b2da97aee4
+056794295fcc61b3853d40e82de6174d1529f5dbdd9edc37f39fe9ed1266bbe4	MalwareBazaar	2026-12-29	filetype=zip md5=ea276ff14da60c769def1a1f501ddd9b sha1=a5094aecb2af11982dad4a01bb8ec6b1d0d3ae87
+0f48bb6d379cc5bac964434b79724ce9273be99df33916c8d61412f96e020821	MalwareBazaar	2026-12-29	filetype=zip md5=0499ab35ae867cff4eb0cefe4b033589 sha1=82d090dd25f84a87209bb5f80a8f8d3fd2178f4c
+0e1c91c8120ccd8f5bdafd8818fbacc84ea47c9e68318611d77065a2f331cec5	MalwareBazaar	2026-12-29	filetype=zip md5=a1c5d7c99973e2fa8f9f8394a2eeec7d sha1=7a3d66d54b0e34f55cb276a2ed042776e9d00c4d
+b3a35a19a21ea6a3871f75bcb9e4b3cc19311a3749618170fe045189f1ecf14b	MalwareBazaar	2026-12-29	filetype=elf md5=080347e0d8e5bf108a42fd7ac1eb8a29 sha1=f3fd8587dd7692a46a009e570f27b9ab1423ba24 | vt=6/74
+24dad8ab0a71dd6cf15bce892c8867a99a1e2edabd7871e37918f0c846e58f10	MalwareBazaar	2026-12-29	filetype=elf md5=e684dbbb892a9b152cc6cea184554d92 sha1=62610ffb19b423e7599105cd1c8861c62331ad52 | vt=5/74
+10de0a3cf78969df691c96ca4c6e9e15e37b3d773dbd0a8f2be0bbd5f388c82c	MalwareBazaar	2026-12-29	filetype=elf md5=3c3ae18529db91eb707c969a57227b2d sha1=1a510b6418a00052daaf56cf24cf73c48127c44a | vt=8/74
+5cd1d515ff3a0fc332da2d9eef03efe07ad22c8e03eca356a5c27547b86ec293	MalwareBazaar	2026-12-29	filetype=elf md5=c9275690082e18ae83da52faf958d883 sha1=3427158cfb31f7ce37512972927164402363d197 | vt=2/74
+ae2c6b4ac1888c76f6783ce220fab79a434b063685f5ef0c0f7b5609e23346f7	MalwareBazaar	2026-12-29	filetype=elf md5=b883342be4afcdcbd04c0d72dedbcc7a sha1=650980292cc1e9f215650408d1e1bfa4cbe10e35 | vt=2/74
+e7b72f6bad483d3c950886062b0acde2ef406fe7cad9cda35a26d78a8f58d733	MalwareBazaar	2026-12-29	filetype=elf md5=268d4e9e69b35cfcbbee2022e5b4166e sha1=e88d60a5e1f6455ea5289c0f031de788b7c10e21 | vt=0/74
+568e75490d213da4c6ab4076c3c143620e60f72da53edcfe8f269f6c2f908163	MalwareBazaar	2026-12-29	filetype=exe md5=588974188838cd4c89d34f0011d3fb09 sha1=4492a7e12e1669c957a6a7f24dc9bde2d059be88 | vt=47/74
+afbcf80a05312fecfbd001f16488eb28c273dfd3a56c1dbd5ebf3e6b7a8ed98c	MalwareBazaar	2026-12-29	filetype=macho md5=ccdd1ccabbf0c43752c69217a95c2d73 sha1=45869e15eccfc6ea3619738ae5b4c5a8eb4e0b0d | vt=15/74
+98502234bd859c862ff03561a120d8b7af4c44604be3646e33fa404fb9aaab7b	ThreatFox	2026-12-29	family=osx.amos | confidence=100% threat=payload
+41ef9dea1902ae843ffe1caae92babe4f9447bd2b8a64cf97c2fc1daa38dc762	ThreatFox	2026-12-29	family=osx.amos | confidence=100% threat=payload
+ecce17b06846b9856ad35f0afc3ada427938d2fcd0e23934075b3f0e57949b1f	ThreatFox	2026-12-29	family=unknown_loader | confidence=100% threat=payload
+c3b5e5bbf1d845649f7d71cc053ea844167c002d0395cc3a3b4e24f19972c0b3	ThreatFox	2026-12-29	family=unknown_loader | confidence=100% threat=payload
+9ede11fd3b224a1ea2e1e9ea1b78b1a2a8af5134b964acd22e61b99c72486a49	ThreatFox	2026-12-29	family=unknown_stealer | confidence=100% threat=payload
+f703f09648e0419755d2df2e27a66a0bf8b957b38e795395e977a086dc7a9fda	ThreatFox	2026-12-29	family=unknown_stealer | confidence=100% threat=payload
+d22038f0ed000c6c6b6f36f2c89e9159b5ef328ff3b455f443849779448cac78	ThreatFox	2026-12-29	family=unknown_stealer | confidence=100% threat=payload
+b65b982ebed1cbc5193ca1ee4f173c81902edd7e204d1d59d8f80afb71cfa1ab	ThreatFox	2026-12-29	family=unknown_stealer | confidence=100% threat=payload
+1f91e664babc597fdb365df4ebe3b0d888d59ca877d41fc79d391b76639d85d0	ThreatFox	2026-12-29	family=unknown_stealer | confidence=100% threat=payload
+c813918d9fe727e92610f9fa2ac14450322ccaaa89f2cf11a7b53e85e30e9b47	ThreatFox	2026-12-29	family=win.atomsilo | confidence=75% threat=payload
+398bc6c3e90d5d6cbc3479391b08ccdad342c36e9c8c85ce89518966c89719f8	ThreatFox	2026-12-29	family=osx.amos | confidence=100% threat=payload
+1c9759fcdf69136d8e4e8fb3df9c8abf86ef588f23e5b5e054557c86dc18ddc9	ThreatFox	2026-12-29	family=osx.amos | confidence=100% threat=payload
+181ae1f5a584b3984500ad363fc5f65d4a2966949ebea25f6c8b3e32b6938509	ThreatFox	2026-12-29	family=osx.amos | confidence=100% threat=payload
+b9e111144490b912630c91b8f12a9f2bb5d7ebf6d1a8f1686b0dc96da86e41e4	ThreatFox	2026-12-29	family=osx.amos | confidence=100% threat=payload
+4264c298940ad0dfb25bbad0d41ebd977d9c63d2955182080cab39758096bd9a	ThreatFox	2026-12-29	family=osx.amos | confidence=100% threat=payload
+3f6d08030879a43ea40bf8d11d53b27ce8f8f174950bc44ffe783643b54335c7	ThreatFox	2026-12-29	family=osx.amos | confidence=100% threat=payload
+3f2dbb31900036119bae5118dcdd3eea9e70842992bde30a3d8e5fed7b22afa0	ThreatFox	2026-12-29	family=osx.amos | confidence=100% threat=payload
+e5573f3508614e6644df07e92fda90978053eea89f625ab65b56215adf4a6887	ThreatFox	2026-12-29	family=osx.amos | confidence=100% threat=payload
+acb2bd9df32c95cab175706e0f7594fa18cd4b388159115fa80a715b555ac330	ThreatFox	2026-12-29	family=osx.amos | confidence=100% threat=payload
+034b9585dc2c4ae9ffc6c8674caa9c914075448e77983c3e6cf20cdb34d29da9	ThreatFox	2026-12-29	family=osx.amos | confidence=100% threat=payload
+d25c689150f6e3bf40a524b1cd8799f278c741bd257360d2740d64148b025638	ThreatFox	2026-12-29	family=osx.amos | confidence=100% threat=payload
+60b0094d91180496ddf4f272b32246945deaa2a58c7dfeb4573220fe414d0694	ThreatFox	2026-12-29	family=osx.amos | confidence=100% threat=payload
+abf20e5953e2802357b1886d762ef48193653530221f40788ab8ec384a5f45ac	ThreatFox	2026-12-29	family=osx.amos | confidence=100% threat=payload
+0230b2a10194e114dd57f4d455704e2ba8941be0120d1a6a408c918868bc955a	ThreatFox	2026-12-29	family=osx.amos | confidence=100% threat=payload
+d640a3947e7321591af86242dbdc095902f5a4336bd23940759b1083880b2c5b	ThreatFox	2026-12-29	family=osx.amos | confidence=100% threat=payload
+aafc26bfb6c1ff5d73f8f1e5aab8ac3d9bc4bc1ddaa2699b33daefcf04f2d6f5	ThreatFox	2026-12-29	family=osx.amos | confidence=100% threat=payload
+dcf0aac223947bed9bed4c66829a14a2d9516d23f4773d9dc83b9713ec793749	ThreatFox	2026-12-29	family=elf.mirai | confidence=75% threat=payload
+985301b860a5fc80f834f507a8e21b74c0e17d843be189b51f7927191876a7b3	ThreatFox	2026-12-29	family=elf.mirai | confidence=75% threat=payload
+12fa1d33c31fcf6eae18602631448120066133f223345ee51af8be5d2103eb26	ThreatFox	2026-12-29	family=elf.mirai | confidence=75% threat=payload
+8e91027f2b1d3a3f8da066df944655db5c9cb7a1dab470c18edda14bed767543	MalwareBazaar	2026-12-29	family=Mirai | filetype=elf md5=df0ab234ff324632b5b0aea195c479ee sha1=6b73ff6b37c229d90a0e4af602c5f959e98bc4c2
+09133c8ce98dec581b0a72c5b1cf14f20a5df1a77eda0eb724dfd8584d94fb23	MalwareBazaar	2026-12-29	family=Mirai | filetype=elf md5=f7d1ed8653406d26a36dd8ce1cac16ea sha1=39336251e707e14522533aa2a44349fe6b0ef39c
+35c3afd02db530f4acb5cd987b7661d2acf2e2a53f29a374c94ead1259607e3a	MalwareBazaar	2026-12-29	family=Hajime | filetype=elf md5=8e5ccab3ba1558fe53ca93820139af6d sha1=ac3b896450298aee898016000e35bceeb4e8ccd3
+4bf8cb770f4db58ab8a75d5498d7969469fd8fc402f90ca5569e9abe9d93171f	MalwareBazaar	2026-12-29	family=Mirai | filetype=elf md5=4aa9e1c65218c245ea99d6a82a4143cd sha1=dfdcc85e2b551687723aa4be77ecccf2d25338e7
+48b44c861c9c96e003a064bb648b54be4f40dfbbbef7695dea332a02cf96e640	MalwareBazaar	2026-12-29	family=SNOWLIGHT | filetype=macho md5=614652116d40c4c9337fd49b51da1496 sha1=b045b1f35ae289e4cc32ecbedfc9ea1743e8ebd7
+ed5060e7245db9030eb8758371fb096705e311aa80c16eb333785d83ef658174	OTX	2026-12-28	family=apt38 | pulse='Cloverworm: North Korean APT uses AI to Help Compromise More Than 1,900 Crypto and Financial Victims' pulse_id=6b325b70f024d2c9d9e4b77f
+caf34f3757d27ebe8d10c934e2768dcac4d8685ba972fd694733c62037a212cb	OTX	2026-12-28	family=apt38 | pulse='Cloverworm: North Korean APT uses AI to Help Compromise More Than 1,900 Crypto and Financial Victims' pulse_id=6b325b70f024d2c9d9e4b77f
+c0fac99816f83129c252f4388fb182f1f4cb0ca18ffc61b11826105f291881c8	OTX	2026-12-28	family=apt38 | pulse='Cloverworm: North Korean APT uses AI to Help Compromise More Than 1,900 Crypto and Financial Victims' pulse_id=6b325b70f024d2c9d9e4b77f
+be47d4a009cec5f50cd4bd15fd1c2bd7c4391de9df0966b09858abc1ac44bf1d	OTX	2026-12-28	family=apt38 | pulse='Cloverworm: North Korean APT uses AI to Help Compromise More Than 1,900 Crypto and Financial Victims' pulse_id=6b325b70f024d2c9d9e4b77f
+a67f8157cf7c946e1c301e1a1d325fccae83a1106ffba7c4a0c0cdfad5882c75	OTX	2026-12-28	family=apt38 | pulse='Cloverworm: North Korean APT uses AI to Help Compromise More Than 1,900 Crypto and Financial Victims' pulse_id=6b325b70f024d2c9d9e4b77f
+a1109f1d0b297eda0b6161a02c56959e8e26c246a2412b3dba4b3bd16dfd85a2	OTX	2026-12-28	family=apt38 | pulse='Cloverworm: North Korean APT uses AI to Help Compromise More Than 1,900 Crypto and Financial Victims' pulse_id=6b325b70f024d2c9d9e4b77f
+93479fab71b4d60225d502ffc8f18fc00f74bd2e30a7ee70d18c78886d639266	OTX	2026-12-28	family=apt38 | pulse='Cloverworm: North Korean APT uses AI to Help Compromise More Than 1,900 Crypto and Financial Victims' pulse_id=6b325b70f024d2c9d9e4b77f
+7cd0dc1e115c0e17071ffd4e4a51aaccaaa5b1e6bbc31c6f98d286384b21bb41	OTX	2026-12-28	family=apt38 | pulse='Cloverworm: North Korean APT uses AI to Help Compromise More Than 1,900 Crypto and Financial Victims' pulse_id=6b325b70f024d2c9d9e4b77f
+74337d6c0f500cc195d87a8c5f155a7c0736fbcdce4a47f2e2a12191a6a6f492	OTX	2026-12-28	family=apt38 | pulse='Cloverworm: North Korean APT uses AI to Help Compromise More Than 1,900 Crypto and Financial Victims' pulse_id=6b325b70f024d2c9d9e4b77f
+7415e51c3c2074ff1a802449c7e1c0c3b3d95520d110d1e467ff4349eb8251c8	OTX	2026-12-28	family=apt38 | pulse='Cloverworm: North Korean APT uses AI to Help Compromise More Than 1,900 Crypto and Financial Victims' pulse_id=6b325b70f024d2c9d9e4b77f
+70fdb649c40d9bd08a64151b0308827602bbe6733c381e835ca24f933e76652a	OTX	2026-12-28	family=apt38 | pulse='Cloverworm: North Korean APT uses AI to Help Compromise More Than 1,900 Crypto and Financial Victims' pulse_id=6b325b70f024d2c9d9e4b77f
+5e00a393039736afcdd3a724ffd777b1966a68a778738ef784a2ed1d4d3cb2d4	OTX	2026-12-28	family=apt38 | pulse='Cloverworm: North Korean APT uses AI to Help Compromise More Than 1,900 Crypto and Financial Victims' pulse_id=6b325b70f024d2c9d9e4b77f
+5c59372facac655de2245234c5d920421d4ec0246f6e638671627c597d7dce15	OTX	2026-12-28	family=apt38 | pulse='Cloverworm: North Korean APT uses AI to Help Compromise More Than 1,900 Crypto and Financial Victims' pulse_id=6b325b70f024d2c9d9e4b77f
+5a1a2bfba235bee74a42fe208978f17463a63a6638ca8a1c0b53903acc07604b	OTX	2026-12-28	family=apt38 | pulse='Cloverworm: North Korean APT uses AI to Help Compromise More Than 1,900 Crypto and Financial Victims' pulse_id=6b325b70f024d2c9d9e4b77f
+39a356841932c1729d6c59525cc1207a05d54080f1bae2e9768b7ca9a8480b66	OTX	2026-12-28	family=apt38 | pulse='Cloverworm: North Korean APT uses AI to Help Compromise More Than 1,900 Crypto and Financial Victims' pulse_id=6b325b70f024d2c9d9e4b77f
+3295a2ff4f8eeaf28805d0f0713d7be7e6282edc2f9377a19e994f7b201875d4	OTX	2026-12-28	family=apt38 | pulse='Cloverworm: North Korean APT uses AI to Help Compromise More Than 1,900 Crypto and Financial Victims' pulse_id=6b325b70f024d2c9d9e4b77f
+06fbbccea6d160b4e5f88965e577346a7d6c417c51ec6ab481e22f4b9e709049	OTX	2026-12-28	family=apt38 | pulse='Cloverworm: North Korean APT uses AI to Help Compromise More Than 1,900 Crypto and Financial Victims' pulse_id=6b325b70f024d2c9d9e4b77f
+8ec89974e2d671417ff0fb3aee2af945178a87ef	OTX	2026-12-28	family=apt38 | pulse='Cloverworm: North Korean APT uses AI to Help Compromise More Than 1,900 Crypto and Financial Victims' pulse_id=6b325b70f024d2c9d9e4b77f
+ab52c04d1788c082e381b9a29238ab1b	OTX	2026-12-28	family=apt38 | pulse='Cloverworm: North Korean APT uses AI to Help Compromise More Than 1,900 Crypto and Financial Victims' pulse_id=6b325b70f024d2c9d9e4b77f
+edd0301ffb793169b1314c59c0ef3a98d5793c0441dd43a7c484d61deb4f107f	OTX	2026-12-28	family=telegram | pulse='BlueNoroff Uses ClickFix, Fileless PowerShell, and AI-Generated Fake Zoom Meetings to Target Web3 Sector' pulse_id=6b325be0454b25000bb3d11c
+dd1c72823f933952619cbb86aaeaea43057a259e9a0c9e3b11c82225ec3faaa1	OTX	2026-12-28	family=telegram | pulse='BlueNoroff Uses ClickFix, Fileless PowerShell, and AI-Generated Fake Zoom Meetings to Target Web3 Sector' pulse_id=6b325be0454b25000bb3d11c
+db446f0e1d18b43805bfefe1af934ae4b0879e376904635cc7e14eae2d7fc682	OTX	2026-12-28	family=telegram | pulse='BlueNoroff Uses ClickFix, Fileless PowerShell, and AI-Generated Fake Zoom Meetings to Target Web3 Sector' pulse_id=6b325be0454b25000bb3d11c
+a37cb38b178833f15bf13fd5fa622b694c2244230ac0be33e75680c71dc08a08	OTX	2026-12-28	family=telegram | pulse='BlueNoroff Uses ClickFix, Fileless PowerShell, and AI-Generated Fake Zoom Meetings to Target Web3 Sector' pulse_id=6b325be0454b25000bb3d11c
+6030338469819129924c6e01e110145a128ca3d944cd4b696abc7925a1840001	OTX	2026-12-28	family=telegram | pulse='BlueNoroff Uses ClickFix, Fileless PowerShell, and AI-Generated Fake Zoom Meetings to Target Web3 Sector' pulse_id=6b325be0454b25000bb3d11c
+17158cd6490a2b3c672d087f3d69107643d6a6f7c67345461b10ae18f27e28d1	OTX	2026-12-28	family=telegram | pulse='BlueNoroff Uses ClickFix, Fileless PowerShell, and AI-Generated Fake Zoom Meetings to Target Web3 Sector' pulse_id=6b325be0454b25000bb3d11c
+fa41e9479a82742cbcb8a43c94f86384c74eec54edaf417ee5e1eaf629b4f506	OTX	2026-12-28	family=AmcaStealer | pulse='AmcaStealer Analysis: Chrome App-Bound Encryption Bypass' pulse_id=6b3267f6bf97f37cfd662006
+e87c93b927b639e3df361ea6e01edf1d999f2d2ce46bb2526f4ffe5a1d666ca6	OTX	2026-12-28	family=AmcaStealer | pulse='AmcaStealer Analysis: Chrome App-Bound Encryption Bypass' pulse_id=6b3267f6bf97f37cfd662006
+e4befd3eed0ce1d7f6f3614bfd8a9bce060413287727f37b0d5ddcf76c6815ad	OTX	2026-12-28	family=AmcaStealer | pulse='AmcaStealer Analysis: Chrome App-Bound Encryption Bypass' pulse_id=6b3267f6bf97f37cfd662006
+df0f611867b3f673c80e673ce22f7512867b59ce5e7ca1807d8a5c6943984f18	OTX	2026-12-28	family=AmcaStealer | pulse='AmcaStealer Analysis: Chrome App-Bound Encryption Bypass' pulse_id=6b3267f6bf97f37cfd662006
+dbe61f46bef0a4c5db5276f5822fa68e235e37bb6ed2ccc530eb0c4e9705c153	OTX	2026-12-28	family=AmcaStealer | pulse='AmcaStealer Analysis: Chrome App-Bound Encryption Bypass' pulse_id=6b3267f6bf97f37cfd662006
+d1f9544e9b74152083f260e0a1572d9be94c7f92f5e52ae68c373d0307dfa3ec	OTX	2026-12-28	family=AmcaStealer | pulse='AmcaStealer Analysis: Chrome App-Bound Encryption Bypass' pulse_id=6b3267f6bf97f37cfd662006
+d1b4f4317e9919eca4239d0956af969b8ef10c6ee785e2fa1ba20fa1145772bc	OTX	2026-12-28	family=AmcaStealer | pulse='AmcaStealer Analysis: Chrome App-Bound Encryption Bypass' pulse_id=6b3267f6bf97f37cfd662006
+66ef0bdf9093456d761ea9eaa91471b6e4d91e1b78b6107fe6033526ebc0dcb1	OTX	2026-12-28	family=AmcaStealer | pulse='AmcaStealer Analysis: Chrome App-Bound Encryption Bypass' pulse_id=6b3267f6bf97f37cfd662006
+6474498073d57dca2fb1c43aa11a30b9299ab0b6197087ec820b7743efa35fd8	OTX	2026-12-28	family=AmcaStealer | pulse='AmcaStealer Analysis: Chrome App-Bound Encryption Bypass' pulse_id=6b3267f6bf97f37cfd662006
+5a3ac8f041b5e5b1a920db18235aff42d4551ec7edf98cb2ca55a054017fbefb	OTX	2026-12-28	family=AmcaStealer | pulse='AmcaStealer Analysis: Chrome App-Bound Encryption Bypass' pulse_id=6b3267f6bf97f37cfd662006
+4fa4829577e4bb23e5d36d6c0a558abb03fc7dcf402333bcf592afa447c15fd7	OTX	2026-12-28	family=AmcaStealer | pulse='AmcaStealer Analysis: Chrome App-Bound Encryption Bypass' pulse_id=6b3267f6bf97f37cfd662006
+472f0bf859eb05f1bf9507b98b74e52304e32dccfb6dee8beb26bb77c5f48e2c	OTX	2026-12-28	family=AmcaStealer | pulse='AmcaStealer Analysis: Chrome App-Bound Encryption Bypass' pulse_id=6b3267f6bf97f37cfd662006
+43d211c6e217ae423e6084b2d7ad814717126058a21695bfd80ef55ccbfdec7d	OTX	2026-12-28	family=AmcaStealer | pulse='AmcaStealer Analysis: Chrome App-Bound Encryption Bypass' pulse_id=6b3267f6bf97f37cfd662006
+25da78b2397a2fb8c5e0a9cfea8b02ed5000679bedd018a40252b8c4ef3a82f6	OTX	2026-12-28	family=AmcaStealer | pulse='AmcaStealer Analysis: Chrome App-Bound Encryption Bypass' pulse_id=6b3267f6bf97f37cfd662006
+06f45446cb592c2632bdaef5af16022627a07be42622a795ca9423c4ffccfae2	OTX	2026-12-28	family=AmcaStealer | pulse='AmcaStealer Analysis: Chrome App-Bound Encryption Bypass' pulse_id=6b3267f6bf97f37cfd662006
+fd23daa3b138d887e414fe70a04b74e642dba37f	OTX	2026-12-28	family=AmcaStealer | pulse='AmcaStealer Analysis: Chrome App-Bound Encryption Bypass' pulse_id=6b3267f6bf97f37cfd662006
+24cf80906bfda97ddebe5c1f1ba9ee72de930099	OTX	2026-12-28	family=AmcaStealer | pulse='AmcaStealer Analysis: Chrome App-Bound Encryption Bypass' pulse_id=6b3267f6bf97f37cfd662006
+01fcc1c23b31401a3c60898236607058922c8445	OTX	2026-12-28	family=AmcaStealer | pulse='AmcaStealer Analysis: Chrome App-Bound Encryption Bypass' pulse_id=6b3267f6bf97f37cfd662006
+967f401128d8ffca3228ac81ae5e2f86	OTX	2026-12-28	family=AmcaStealer | pulse='AmcaStealer Analysis: Chrome App-Bound Encryption Bypass' pulse_id=6b3267f6bf97f37cfd662006
+4814855e0bf7dac49f5882776c740918	OTX	2026-12-28	family=AmcaStealer | pulse='AmcaStealer Analysis: Chrome App-Bound Encryption Bypass' pulse_id=6b3267f6bf97f37cfd662006
+13ab50d693722a463171dc0cfc795ac9	OTX	2026-12-28	family=AmcaStealer | pulse='AmcaStealer Analysis: Chrome App-Bound Encryption Bypass' pulse_id=6b3267f6bf97f37cfd662006
+927c95b58b5b25793331780480a2845af99578fc	OTX	2026-12-28	family=AmcaStealer | pulse='AmcaStealer Analysis: Chrome App-Bound Encryption Bypass' pulse_id=6b3267f6bf97f37cfd662006
+4c910daa359ec29479e6e3d98882aa2f7f6b0f94	OTX	2026-12-28	family=AmcaStealer | pulse='AmcaStealer Analysis: Chrome App-Bound Encryption Bypass' pulse_id=6b3267f6bf97f37cfd662006
+f86aaa903207427491c4c728049befce7f2dca88824032d42fb983eb286a5ec8	OTX	2026-12-24	family=CorpMDM | pulse='Cargo Hijack: Three-Pronged Attack on European Logistics' pulse_id=6b2d80a1a59087de17962aaf
+e1931b65c2701c6ef4169b80fd9657c3121db261eafcf9401fe64fb07aeec39c	OTX	2026-12-24	family=CorpMDM | pulse='Cargo Hijack: Three-Pronged Attack on European Logistics' pulse_id=6b2d80a1a59087de17962aaf
+da35c8ebc3ff6670b24aba1e04206a01a3ea17c6b045f8fc15f5c37cabfeef7c	OTX	2026-12-24	family=CorpMDM | pulse='Cargo Hijack: Three-Pronged Attack on European Logistics' pulse_id=6b2d80a1a59087de17962aaf
+9ecd2289aad1a8ee6cdd18e0b6b9ae84a9eac46984470d7be183c69abe933cb1	OTX	2026-12-24	family=CorpMDM | pulse='Cargo Hijack: Three-Pronged Attack on European Logistics' pulse_id=6b2d80a1a59087de17962aaf
+61954bab16df91e7a1c940a2bdd5a5cf3c61b529a7c75a5ff21ac78f15c61a86	OTX	2026-12-24	family=CorpMDM | pulse='Cargo Hijack: Three-Pronged Attack on European Logistics' pulse_id=6b2d80a1a59087de17962aaf
+22d19be14c05688b4bb1bc695798ca0e0905390acb13f4c70c0b78b7a0aa744e	OTX	2026-12-24	family=CorpMDM | pulse='Cargo Hijack: Three-Pronged Attack on European Logistics' pulse_id=6b2d80a1a59087de17962aaf
+1b9ca1627746a2530c25d02623c33e61892e9adb3639d1609a3b5dcea5da8a9f	OTX	2026-12-24	family=CorpMDM | pulse='Cargo Hijack: Three-Pronged Attack on European Logistics' pulse_id=6b2d80a1a59087de17962aaf
+c754b6ad199198618a80bfb08ed4a2768ccc5400	OTX	2026-12-24	family=CorpMDM | pulse='Cargo Hijack: Three-Pronged Attack on European Logistics' pulse_id=6b2d80a1a59087de17962aaf
+9ded1092b964b7afe0219053ad61ccfc09d9460c	OTX	2026-12-24	family=CorpMDM | pulse='Cargo Hijack: Three-Pronged Attack on European Logistics' pulse_id=6b2d80a1a59087de17962aaf
+7ebb29c7a4ff4649217251783e4f96904385f005	OTX	2026-12-24	family=CorpMDM | pulse='Cargo Hijack: Three-Pronged Attack on European Logistics' pulse_id=6b2d80a1a59087de17962aaf
+13609a37dcdf699f3c9957aae85d5fd83dc51ad6	OTX	2026-12-24	family=CorpMDM | pulse='Cargo Hijack: Three-Pronged Attack on European Logistics' pulse_id=6b2d80a1a59087de17962aaf
+0bdbeccba55282bd93345120432b14b06d0190ab	OTX	2026-12-24	family=CorpMDM | pulse='Cargo Hijack: Three-Pronged Attack on European Logistics' pulse_id=6b2d80a1a59087de17962aaf
+f30b372d9b0d2159976d0f999f7c22aa	OTX	2026-12-24	family=CorpMDM | pulse='Cargo Hijack: Three-Pronged Attack on European Logistics' pulse_id=6b2d80a1a59087de17962aaf
+e2c348f549e31816a21ba183bc11853b	OTX	2026-12-24	family=CorpMDM | pulse='Cargo Hijack: Three-Pronged Attack on European Logistics' pulse_id=6b2d80a1a59087de17962aaf
+cadb6a434dd1fbbf43b8433b70ae189d	OTX	2026-12-24	family=CorpMDM | pulse='Cargo Hijack: Three-Pronged Attack on European Logistics' pulse_id=6b2d80a1a59087de17962aaf
+bb6fe06a747eaedc43db8f0a6aa58f13	OTX	2026-12-24	family=CorpMDM | pulse='Cargo Hijack: Three-Pronged Attack on European Logistics' pulse_id=6b2d80a1a59087de17962aaf
+0a3da14b6445c2feba95036a4e3d199a	OTX	2026-12-24	family=CorpMDM | pulse='Cargo Hijack: Three-Pronged Attack on European Logistics' pulse_id=6b2d80a1a59087de17962aaf
+dca0207142f74af2158a920d0cd994ccfa929c24a46aeb2f8eb55b81da738efc	OTX	2026-12-25	family=NemesIIS | pulse='One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS' pulse_id=6b2e7e8fd12a4d200da6e12c
+a30e0aa3dc99c1108d1bd79f9b4d3448341b07ac75f827836b2e08d87785553a	OTX	2026-12-25	family=NemesIIS | pulse='One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS' pulse_id=6b2e7e8fd12a4d200da6e12c
+97b813c59e049e1b9b65d006260cae06d919d9d6d5891029e85140b506f299b5	OTX	2026-12-25	family=NemesIIS | pulse='One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS' pulse_id=6b2e7e8fd12a4d200da6e12c
+801da549419de986815f7ae4e2bb2e6b987ee95d673738f33313909c41c6ca67	OTX	2026-12-25	family=NemesIIS | pulse='One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS' pulse_id=6b2e7e8fd12a4d200da6e12c
+7e1d841af127bc30b81db2fd3b368cc742f4a0df9344b22310a540ab6bf08e10	OTX	2026-12-25	family=NemesIIS | pulse='One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS' pulse_id=6b2e7e8fd12a4d200da6e12c
+7ae476e5512cfc5a1b8e43047ffd4e9d04b0e5d4ba80db5e1c0f3c99f655ebfe	OTX	2026-12-25	family=NemesIIS | pulse='One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS' pulse_id=6b2e7e8fd12a4d200da6e12c
+704a34fb8ef86b779877a1880fec1feebb62a189e13c3abf129a3bb0a7df9bee	OTX	2026-12-25	family=NemesIIS | pulse='One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS' pulse_id=6b2e7e8fd12a4d200da6e12c
+5f05525246432df107cb4360e11ad2a0719834b4987f2b9fd9c701fc8d2e5472	OTX	2026-12-25	family=NemesIIS | pulse='One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS' pulse_id=6b2e7e8fd12a4d200da6e12c
+2d21e9a8eb5c3ce00c1e24486c2553aedc05797c79b63dd7be259a5f1aa063ef	OTX	2026-12-25	family=NemesIIS | pulse='One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS' pulse_id=6b2e7e8fd12a4d200da6e12c
+252e15d1ecbe64f51a634a0ce8903021c7c46ac0cae695f6dd86f298da064541	OTX	2026-12-25	family=NemesIIS | pulse='One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS' pulse_id=6b2e7e8fd12a4d200da6e12c
+241e5259ce7f12e1b92d8cd6c60496ddd027bbb089955830415a561a1bb1119f	OTX	2026-12-25	family=NemesIIS | pulse='One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS' pulse_id=6b2e7e8fd12a4d200da6e12c
+0e0853bbaffdca5a82f14d6d9bfaa3122c54c83208f6b9130fa05633d0b1af9f	OTX	2026-12-25	family=NemesIIS | pulse='One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS' pulse_id=6b2e7e8fd12a4d200da6e12c
+0d9b4aab32a14cc860f21d74b98f2bc32c2a02f4fb710a674bd8e26dd105a990	OTX	2026-12-25	family=NemesIIS | pulse='One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS' pulse_id=6b2e7e8fd12a4d200da6e12c
+a9e299eb8285d07e1405a43f05aeb2e28db44321	OTX	2026-12-25	family=NemesIIS | pulse='One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS' pulse_id=6b2e7e8fd12a4d200da6e12c
+b19c187c1781ffaca8b3091a1bb8f390	OTX	2026-12-25	family=NemesIIS | pulse='One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS' pulse_id=6b2e7e8fd12a4d200da6e12c
+6aeb2ce607ae201b4e46501175c17957	OTX	2026-12-25	family=NemesIIS | pulse='One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS' pulse_id=6b2e7e8fd12a4d200da6e12c
+fd31f49c37ee628ea98d18a0130d8dd5c11a8f16149431cc67cea970379f0aa1	OTX	2026-12-28	family=PaperCut | pulse='PartyLine – The card-skimming crew behind PaperCut' pulse_id=6b321f8003c57ed328003c0d
+c502f584207055059f8d867878efad849f2093bece41da2b30d59040dc686077	OTX	2026-12-28	family=PaperCut | pulse='PartyLine – The card-skimming crew behind PaperCut' pulse_id=6b321f8003c57ed328003c0d
+b277973f676bf7b0733c1aa87c55546e3d230552f4031678d8774910e60248f9	OTX	2026-12-28	family=PaperCut | pulse='PartyLine – The card-skimming crew behind PaperCut' pulse_id=6b321f8003c57ed328003c0d
+adb120c7f4d0e5c6e1f45adc2b0b66ee98a06c4d17ac292fb98c13bc24e7ad44	OTX	2026-12-28	family=PaperCut | pulse='PartyLine – The card-skimming crew behind PaperCut' pulse_id=6b321f8003c57ed328003c0d
+8c5dd3705afa36a9eaf2cff33143bf1045645b040eaed0e52f1d80e610cd9d20	OTX	2026-12-28	family=PaperCut | pulse='PartyLine – The card-skimming crew behind PaperCut' pulse_id=6b321f8003c57ed328003c0d
+6eb26be78a5dbf7c9d9e37009bdf1d6d599896c0ec76c5bc42bc23af34cbc1ed	OTX	2026-12-28	family=PaperCut | pulse='PartyLine – The card-skimming crew behind PaperCut' pulse_id=6b321f8003c57ed328003c0d
+39f916a7e1cd1fc56ab9dd51b5f4eda92833ced609411f13c9048dadd004601b	OTX	2026-12-28	family=PaperCut | pulse='PartyLine – The card-skimming crew behind PaperCut' pulse_id=6b321f8003c57ed328003c0d
+2770dcd770fa9496052807c254282f0a3ec1456997e378bb7d8812f54e9b4080	OTX	2026-12-28	family=PaperCut | pulse='PartyLine – The card-skimming crew behind PaperCut' pulse_id=6b321f8003c57ed328003c0d
+1f170f6c87a6ec2845af22aa25cfaf66361cfe590c2e4c1443aab6ad8dddab18	OTX	2026-12-28	family=PaperCut | pulse='PartyLine – The card-skimming crew behind PaperCut' pulse_id=6b321f8003c57ed328003c0d
+f4c5354a7a4818706fc0540bc1cac44afcd99c74	OTX	2026-12-28	family=PaperCut | pulse='PartyLine – The card-skimming crew behind PaperCut' pulse_id=6b321f8003c57ed328003c0d
+c6fa2aea86d2a5ac841327649a498c72f55f72e0	OTX	2026-12-28	family=PaperCut | pulse='PartyLine – The card-skimming crew behind PaperCut' pulse_id=6b321f8003c57ed328003c0d
+e17dad42dfeff0caedc668767a90a05c	OTX	2026-12-28	family=PaperCut | pulse='PartyLine – The card-skimming crew behind PaperCut' pulse_id=6b321f8003c57ed328003c0d
+de897f69157c62676e40e7e1e5f88d1b	OTX	2026-12-28	family=PaperCut | pulse='PartyLine – The card-skimming crew behind PaperCut' pulse_id=6b321f8003c57ed328003c0d
+fb5fab747d41d9efac0e568ee738dfb127b35528f0e8132d0d36aa75043b1eaf	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+f052529ce8aed4222d6838dee44c6792152ecdb012f52346a32e09b717432321	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+e8cc702e17ee91f84b4552abdf8cce85e486e2c48e99cce9648997d74613ad9f	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+d1e732a527af89acfd86a7ed5c6599816e7a11a711a1273bf330f3e7ac42fb11	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+cda892cb335e77f47299db21b95aed57d5ad61a53ce918b72471a3749854d2f8	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+c6f8339d213c8143a3706ed5c774aab58bf3192bb105f6b2b8d326322adef127	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+ba2e93fd37c93991f2f1f61994426db057433868bc409a1c5e75a8d0f70d4915	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+a2f486a2251bb1e860a27d378d7374700eee19d7d27e3efe5d78af7f5d69c533	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+a1643b1b6d5fe58ab8cd1b26c787d85246f269d73bf5bfa23347864180c61a8d	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+946398cb6a3f14f57ef6d54ae8288a0b786d3d07630c1a02f8421d4d3fa79c2d	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+8ac240072c7a45d0fe535c5e2126e847791ee4d715c0a5b6c99eb5e2d5be2667	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+808de8f756b8370aefaba79d456b063636543f78ad5641844e96e16739cb73ba	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+654ee6ab273e2f5941cbc5a94c03ce6293af18926f206a3e3a7d440468d3f570	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+55686afc630fcfb28b4b1d55232dd7aa4683a40a8519ee295f46174ed2710f5d	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+2f51759a23a88d9b9d836390207747d3caf79a18883db81f6d33086fb6104c6e	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+2554b2475c2c8319f7cdd01724cc0830771e383b76b4fa0b5a0e24d07dc250f2	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+1de27621249df09c31a1bd7ad1fc845caaf76e205f388c120a86aefaf0aaeec3	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+1824afac688b3b06e63f2d7ba72438097e3aa44d16e87f37869a028b71d5cd16	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+0bce48fe58068db48f144067cb24e6cd5a393858d54ea83112ceb4eadd740f02	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+09fe2e9031587aaa2b04a985f857f1abca1aba06d81e4c124a5dec8d9686d385	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+08892a44e1536b9a094cbaa95c0b6084ee1bca87b561fb9e6c238aa3f7ed2386	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+02a4071f141a1d0d8a69dfa9d4d52d55ac6ce0d28126f86c3457341cbb8c8f67	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+da97b673829af956ee5580e026803f44145c18e0	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+903882b09a4675d117864b85551b5a376ffe6bcf	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+8ae7e09ccc7283ae846bd9a5e6214d7403a63011	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+6768df0d524a72cdeacb9b905083a8be7b8a3b8f	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+4e8e07db9508524f9a2ac653b032eb48b8861586	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+352a21c6b7e1cd7581732e60f2c6a26763436633	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+25420b154d301e76f441e4745c07c54cdeba3650	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+dc13530a7fd9fe4d7472ad1487dd7af0	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+b0c8fdeb97908a7b79d553c09755b246	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+adf5fcd747f80b2da185efdd57017efc	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+a16818140c782bbde8d25921c1ce67ce	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+9a257c151ff6e7451422dac0e89efa72	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+3d32a4434a29623a163ede9ba622b536	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+1ac0a6e8d62ad1fcc6bdfd4bcf7d83c6	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+f86788a5ea75d8c299e1508dbf2932e21d270f37	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+9b4da480f0a5cd1eed7e32a1a703aecab266dd5f	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+804f2a5394e5ba3130f7a396512105c4ebd1fa67	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+7964f4b5a8cccc03de052d86a7884dc04018fb3f	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+526f3e9bd30a1719da147242733aad3cfa189816	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+45b58065e8cad86599bc537439257fc13fecd4ba	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+28dc23eb7e4a600441d1b0f2b774c005942e8227	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+10c3099c8678a83764757a1a0553b21908e33ba3	OTX	2026-12-28	family=Remcos | pulse='UAC-0184: Goodbye Remcos, Hello ZR Agent' pulse_id=6b321fdaa14489b19e278308
+bc183e2088c4a3874c4048463dc5f6bda91399a6ad958eea3de5ccff49a9541a	OTX	2026-12-28	family=BLINDINGCAN - S0520 | pulse='An almost complete Lazarus attack chain: new Sideloading, rewritten BLINDINGCAN, & Plugins' pulse_id=6b3220516c9de152452d65ac
+b05b306636b59a8e6b615b2c33e420b024f6ed470b02840aa73903e3f409c564	OTX	2026-12-28	family=BLINDINGCAN - S0520 | pulse='An almost complete Lazarus attack chain: new Sideloading, rewritten BLINDINGCAN, & Plugins' pulse_id=6b3220516c9de152452d65ac
+b0589ba662ed62472e8f27a72ee2b7ef0ec093a484b389687f14bf314a6227b4	OTX	2026-12-28	family=BLINDINGCAN - S0520 | pulse='An almost complete Lazarus attack chain: new Sideloading, rewritten BLINDINGCAN, & Plugins' pulse_id=6b3220516c9de152452d65ac
+ad3e15a6ecd1a8170351c160782ebba27be91b5ea7b321ab36eb50210e8ba6dc	OTX	2026-12-28	family=BLINDINGCAN - S0520 | pulse='An almost complete Lazarus attack chain: new Sideloading, rewritten BLINDINGCAN, & Plugins' pulse_id=6b3220516c9de152452d65ac
+91daa436bfef0bb7bd57350a97fa0e67000395ae937a0e1afe4dc264d80e619b	OTX	2026-12-28	family=BLINDINGCAN - S0520 | pulse='An almost complete Lazarus attack chain: new Sideloading, rewritten BLINDINGCAN, & Plugins' pulse_id=6b3220516c9de152452d65ac
+8e666f2a65191c4fe1edd378657022d80992398d4ccdb058bb41499299163d24	OTX	2026-12-28	family=BLINDINGCAN - S0520 | pulse='An almost complete Lazarus attack chain: new Sideloading, rewritten BLINDINGCAN, & Plugins' pulse_id=6b3220516c9de152452d65ac
+78b8e4f228e7742d5f944de97025cdbd20f1294e50def820715048d552e5c123	OTX	2026-12-28	family=BLINDINGCAN - S0520 | pulse='An almost complete Lazarus attack chain: new Sideloading, rewritten BLINDINGCAN, & Plugins' pulse_id=6b3220516c9de152452d65ac
+65d9bad2a743038bf27ed8afde624a5de13cdf8e25fb4539e80e9b98e6aab1d3	OTX	2026-12-28	family=BLINDINGCAN - S0520 | pulse='An almost complete Lazarus attack chain: new Sideloading, rewritten BLINDINGCAN, & Plugins' pulse_id=6b3220516c9de152452d65ac
+6153ee1f6687b88f40d6b41e6885588662f1444360abd3b9f49bf769b2b63d4f	OTX	2026-12-28	family=BLINDINGCAN - S0520 | pulse='An almost complete Lazarus attack chain: new Sideloading, rewritten BLINDINGCAN, & Plugins' pulse_id=6b3220516c9de152452d65ac
+5b2657c7274f5dd9713dc00bda902bfa81b55496c28f800034ee000d102df5f3	OTX	2026-12-28	family=BLINDINGCAN - S0520 | pulse='An almost complete Lazarus attack chain: new Sideloading, rewritten BLINDINGCAN, & Plugins' pulse_id=6b3220516c9de152452d65ac
+5138d7c4a5cd2e934a098bc89af05c77878a73ccc8caf21e2415a81d15eb70a6	OTX	2026-12-28	family=BLINDINGCAN - S0520 | pulse='An almost complete Lazarus attack chain: new Sideloading, rewritten BLINDINGCAN, & Plugins' pulse_id=6b3220516c9de152452d65ac
+3af5231517cab5da9930b0cf5b78c834e7fe854310b1d7fd2609a776abc0d474	OTX	2026-12-28	family=BLINDINGCAN - S0520 | pulse='An almost complete Lazarus attack chain: new Sideloading, rewritten BLINDINGCAN, & Plugins' pulse_id=6b3220516c9de152452d65ac
+34817cd16f40fa603353445b1fcf0ad38349d6eba67305e6b657da60becb2393	OTX	2026-12-28	family=BLINDINGCAN - S0520 | pulse='An almost complete Lazarus attack chain: new Sideloading, rewritten BLINDINGCAN, & Plugins' pulse_id=6b3220516c9de152452d65ac
+2405ae61e0ade76b5054ff91f4d609c50476ae4597da371496bca5572fd3b466	OTX	2026-12-28	family=BLINDINGCAN - S0520 | pulse='An almost complete Lazarus attack chain: new Sideloading, rewritten BLINDINGCAN, & Plugins' pulse_id=6b3220516c9de152452d65ac
+22b5650755037e9b1432e7fdf02eb68b0898796f6b092db9b9e33cb0427cea61	OTX	2026-12-28	family=BLINDINGCAN - S0520 | pulse='An almost complete Lazarus attack chain: new Sideloading, rewritten BLINDINGCAN, & Plugins' pulse_id=6b3220516c9de152452d65ac
+d191aef786a2a5e4ea221121d567e078e333236a	OTX	2026-12-28	family=BLINDINGCAN - S0520 | pulse='An almost complete Lazarus attack chain: new Sideloading, rewritten BLINDINGCAN, & Plugins' pulse_id=6b3220516c9de152452d65ac
+1532cf7344a045768e8f778547d445742b643ae3	OTX	2026-12-28	family=BLINDINGCAN - S0520 | pulse='An almost complete Lazarus attack chain: new Sideloading, rewritten BLINDINGCAN, & Plugins' pulse_id=6b3220516c9de152452d65ac
+dcfd0443ac312707e68be1695761cc0c	OTX	2026-12-28	family=BLINDINGCAN - S0520 | pulse='An almost complete Lazarus attack chain: new Sideloading, rewritten BLINDINGCAN, & Plugins' pulse_id=6b3220516c9de152452d65ac
+60958357769c345dfc93d0ab5880fd22	OTX	2026-12-28	family=BLINDINGCAN - S0520 | pulse='An almost complete Lazarus attack chain: new Sideloading, rewritten BLINDINGCAN, & Plugins' pulse_id=6b3220516c9de152452d65ac

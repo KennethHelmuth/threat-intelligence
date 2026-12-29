@@ -1,0 +1,60 @@
+title: DNS Query to Apt38 Domains
+id: a1e412e9-1f3d-45af-989d-20cd68ce9c89
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Apt38.
+date: 2026-12-29
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - ai-assisted attacks
+    - apt38
+    - bluenoroff
+    - clickfix
+    - cloverworm
+    - cryptocurrency
+    - data theft
+    - malware.apt38
+    - north korea
+    - sapphire sleet
+    - web3
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'zoom.us10web.us'
+        - 'zoom.uc01web.us'
+        - 'yi.amt.land'
+        - 'teams.us02live.com'
+        - 'teams.microsinfos.com'
+        - 'teams.microschats.com'
+        - 'webzoom.us'
+        - 'web01zoom.com'
+        - 'ux01webzoom.us'
+        - 'uu03webzoom.us'
+        - 'ut03webzoom.us'
+        - 'usa03webzoom.us'
+        - 'uq02webzoom.us'
+        - 'ui01webzoom.us'
+        - 'thriddata.com'
+        - 'tezmslives.com'
+        - 'termslivz.com'
+        - 'termsliva.com'
+        - 'teennslieves.com'
+        - 'teemslive.com'
+        - 'teemsliivc.com'
+        - 'tearnsliues.com'
+        - 'teanslive.com'
+        - 'teamslivex.com'
+        - 'teamslive.co'
+        - 'teamslivc.com'
+        - 'teamsliva.com'
+        - 'taennslieve.com'
+        - 'kopiaiagent.com'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium

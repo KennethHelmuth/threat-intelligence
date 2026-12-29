@@ -1,0 +1,31 @@
+title: DNS Query to Papercut Domains
+id: 4cc863f0-0fb4-413a-b992-69f63cdfb7c5
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Papercut.
+date: 2026-12-29
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - card-skimming
+    - chatsdk
+    - cryptocurrency
+    - government-portals
+    - jsdelivr
+    - malware.papercut
+    - papercut
+    - payment-pages
+    - webrtc
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'paymycite.com'
+        - 'fedphoneline.com'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium

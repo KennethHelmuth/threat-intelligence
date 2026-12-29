@@ -1,0 +1,62 @@
+title: Network Connection to Apt38 Infrastructure
+id: fba8c5b2-6095-4bc2-bc89-0b5e683551c9
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Apt38.
+date: 2026-12-29
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - ai-assisted attacks
+    - apt38
+    - bluenoroff
+    - clickfix
+    - cloverworm
+    - cryptocurrency
+    - data theft
+    - malware.apt38
+    - north korea
+    - sapphire sleet
+    - web3
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'zoom.us10web.us'
+        - 'zoom.uc01web.us'
+        - 'yi.amt.land'
+        - 'teams.us02live.com'
+        - 'teams.microsinfos.com'
+        - 'teams.microschats.com'
+        - 'webzoom.us'
+        - 'web01zoom.com'
+        - 'ux01webzoom.us'
+        - 'uu03webzoom.us'
+        - 'ut03webzoom.us'
+        - 'usa03webzoom.us'
+        - 'uq02webzoom.us'
+        - 'ui01webzoom.us'
+        - 'thriddata.com'
+        - 'tezmslives.com'
+        - 'termslivz.com'
+        - 'termsliva.com'
+        - 'teennslieves.com'
+        - 'teemslive.com'
+        - 'teemsliivc.com'
+        - 'tearnsliues.com'
+        - 'teanslive.com'
+        - 'teamslivex.com'
+        - 'teamslive.co'
+        - 'teamslivc.com'
+        - 'teamsliva.com'
+        - 'taennslieve.com'
+        - 'kopiaiagent.com'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

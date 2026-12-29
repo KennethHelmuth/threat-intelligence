@@ -1,0 +1,34 @@
+title: Network Connection to Blindingcan - S0520 Infrastructure
+id: 7ac80cbe-f229-435f-bb9a-d9c9d56bfd30
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Blindingcan - S0520.
+date: 2026-12-29
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - blindingcan
+    - browser-credential-theft
+    - chacha20-encryption
+    - chromelevator
+    - indirect-system-calls
+    - keylogger
+    - malware.blindingcan___s0520
+    - service-hosted-stager
+    - sideloading
+    - x25519
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'directormanage.site'
+        - 'coolinfo.online'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

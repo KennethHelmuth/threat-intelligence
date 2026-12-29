@@ -1,0 +1,56 @@
+title: Network Connection to Corpmdm Infrastructure
+id: 7f64cc98-9fac-4a31-8f47-59d0f4cd56d3
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Corpmdm.
+date: 2026-12-29
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - android spyware
+    - call forwarding
+    - corpmdm
+    - european freight
+    - ggol
+    - logistics targeting
+    - malware.corpmdm
+    - mfa interception
+    - pavinloader
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'web.ceva-access.com'
+        - 'playgoogle.tkw-logistics.com'
+        - 'playgoogle.logisticstkwcargo.com'
+        - 'playgoogle.ceva-app.help'
+        - 'playgoogle.cargolink-europe.com'
+        - 'outlook.registrations-logistics.com'
+        - 'google.registrations-logistics.com'
+        - 'google.registrations-logistic.com'
+        - 'form.ceva-access.com'
+        - 'app.gps-trucking.com'
+        - 'striebiggcatrans.com'
+        - 'registrations-logistics.com'
+        - 'registrations-logistic.com'
+        - 'logistics-carriers.com'
+        - 'gps-trucking.com'
+        - 'gps-route.com'
+        - 'gps-express.help'
+        - 'eurotransportportal.com'
+        - 'claude-protect.help'
+        - 'cevalogistics-transport.help'
+        - 'ceva-access.com'
+        - 'carriers-access.com'
+        - 'cargolink-europe.com'
+        - 'cargo-portal-europe.com'
+        - 'cargo-linke-urope.com'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium
