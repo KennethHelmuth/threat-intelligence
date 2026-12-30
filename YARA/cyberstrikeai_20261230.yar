@@ -1,0 +1,25 @@
+rule cyberstrikeai_20261230
+{
+    meta:
+        description = "Auto-generated stub for cyberstrikeai based on 6 hashes"
+        author      = "ti-pipeline (auto-generated)"
+        date        = "2026-12-30"
+        version     = "1.0"
+        source      = "OTX"
+        family      = "cyberstrikeai"
+        hash_count  = "6"
+
+    strings:
+        // Hashes (SHA-256) – reference only; add byte-strings/imphash conditions below
+        // c49bd35ec9dc0eeadfda744b3eb294743d5d243554cda63d365c203f69e04b4c
+        // 77810cc8245215a9b75595f9199a89b9f1f459d00703f674348498de4f33170d
+        // 765059b5a0849448ac09d5031511881e6a5adb325c5b562db89f93992e62883f
+        // 5f8a70db75616b6dbdf0ed5cad2a7f0f9b243cc9d3b44df253760156158ec891
+        // 48b6daac51377e020e2342583ff69577314d0c5e12079cc7ad1353fa3879762f
+        // 42b73880eaf0e3f8347671205a03fd5ba7f3ed743b37f358b9c7de8a5d0af699
+
+    condition:
+        // TODO: replace with byte-level strings, pe.imphash(), or hash.sha256() checks
+        // Example: pe.imphash() == "aabbccdd..."
+        false  // stub – analyst must complete this rule
+}

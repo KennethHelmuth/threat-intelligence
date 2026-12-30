@@ -1,0 +1,50 @@
+title: Network Connection to Digger Infrastructure
+id: 78a4e06b-9be9-42b6-8daf-b4270f4a1833
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Digger.
+date: 2026-12-30
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - anydesk
+    - credential theft
+    - cryptocurrency mining
+    - digger
+    - digger rat
+    - godzilla
+    - living-off-the-land
+    - malware.digger
+    - rmm abuse
+    - screenconnect
+    - web shells
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'update.tap-vpns.top'
+        - 'support.open-port-vpn.top'
+        - 'support.open-port-online.xyz'
+        - 'safe.trusts-vpns.top'
+        - 'open2.trusts-vpns.top'
+        - 'open.open-port-online.xyz'
+        - 'enter.open-fast-ports.com'
+        - 'enter.fast-ports.com'
+        - 'dl.services-manager.org'
+        - 'dl.ddu.software'
+        - '442.open-fast-ports.com'
+        - '442.fast-ports.com'
+        - '442.bot-ports.com'
+        - '3-shared-ai.theworkpc.com'
+        DestinationIp|contains:
+        - '58.187.49.229'
+        - '145.79.140.47'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium

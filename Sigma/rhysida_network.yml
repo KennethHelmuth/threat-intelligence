@@ -1,0 +1,32 @@
+title: Network Connection to Rhysida Infrastructure
+id: c9e18d91-2563-472d-bff5-9eb64b63036e
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Rhysida.
+date: 2026-12-30
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - ai-assisted-operations
+    - athena
+    - cve-2026-72898
+    - cve-2026-90436
+    - malware.rhysida
+    - ransomware-as-a-service
+    - rhysida
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'licensering.com'
+        DestinationIp|contains:
+        - '62.106.66.187'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium
