@@ -1,0 +1,40 @@
+title: DNS Query to Tzrat Domains
+id: e09338ce-7787-4a15-90c3-0248f4d78f9d
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects DNS queries for domains associated with Tzrat.
+date: 2027-01-01
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - accessibility services abuse
+    - adb exploitation
+    - android rat
+    - credential theft
+    - darksword
+    - financial targeting
+    - malware.tzrat
+    - promptspy
+    - rathat
+    - redhook
+    - scrcpy
+    - screen streaming
+    - thost9
+    - toxicpanda
+    - tzrat
+logsource:
+    category: dns
+detection:
+    selection:
+        QueryName|contains:
+        - 'v5.p9a.xyz'
+        - 'v3.p9a.xyz'
+        - 'v2.p9a.xyz'
+        - '3gi8r.sbs'
+        - '1f46k.sbs'
+    condition: selection
+falsepositives:
+    - Legitimate services using similar domain patterns
+level: medium

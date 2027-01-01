@@ -1,0 +1,42 @@
+title: Network Connection to Tzrat Infrastructure
+id: 93985bae-3d7c-4c45-95ca-645719820767
+status: experimental
+description: |
+    Auto-generated stub — analyst must validate and tune before deployment.
+    Detects network connections to indicators associated with Tzrat.
+date: 2027-01-01
+author: ti-pipeline (auto-generated)
+references:
+    - https://abuse.ch
+tags:
+    - accessibility services abuse
+    - adb exploitation
+    - android rat
+    - credential theft
+    - darksword
+    - financial targeting
+    - malware.tzrat
+    - promptspy
+    - rathat
+    - redhook
+    - scrcpy
+    - screen streaming
+    - thost9
+    - toxicpanda
+    - tzrat
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationHostname|contains:
+        - 'v5.p9a.xyz'
+        - 'v3.p9a.xyz'
+        - 'v2.p9a.xyz'
+        - '3gi8r.sbs'
+        - '1f46k.sbs'
+        Initiated: 'true'
+    condition: selection
+falsepositives:
+    - Legitimate traffic to similar-looking domains (review carefully)
+level: medium
